@@ -40,6 +40,16 @@
     "Categoria": "Mapa Web"
   },
   {
+    "Name": "BlueMap Banners",
+    "Desc": "Adds banners to BlueMap when players place banners in game.",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/rx2aSILw/0d85f96287fbcbe49d5d012f6554dc4c17d3f757.png",
+    "Url": "https://modrinth.com/project/bluemap-banners",
+    "Id": "rx2aSILw",
+    "Contenido": "Mod",
+    "Categoria": "Mapa Web"
+  },
+  {
     "Name": "Bookshelf Inspector",
     "Desc": "Easily tell which books are in your Chiseled Bookshelf by just looking at it! 🕵🏻",
     "Type": "AMBOS",
@@ -130,6 +140,16 @@
     "Categoria": "Optimizacion"
   },
   {
+    "Name": "Floodgate",
+    "Desc": "Hybrid mode mod to allow for connections from Geyser to join online mode servers.",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/bWrNNfkb/851eeb9b5daf37baaebe7e8f25e8437735897c9c_96.webp",
+    "Url": "https://modrinth.com/project/floodgate",
+    "Id": "bWrNNfkb",
+    "Contenido": "Mod",
+    "Categoria": "Bedrock"
+  },
+  {
     "Name": "Footprint",
     "Desc": "Server-side mod to keep world size down by not saving all chunks",
     "Type": "AMBOS",
@@ -138,6 +158,16 @@
     "Id": "1dy7kepT",
     "Contenido": "Mod",
     "Categoria": "Optimizacion"
+  },
+  {
+    "Name": "Geyser",
+    "Desc": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/wKkoqHrH/6e8e781d5669ecef9e19a73b5c2eed060d6f73e7_96.webp",
+    "Url": "https://modrinth.com/project/geyser",
+    "Id": "wKkoqHrH",
+    "Contenido": "Plugin",
+    "Categoria": "Bedrock"
   },
   {
     "Name": "Keep Inventory Orbs",
@@ -210,6 +240,16 @@
     "Categoria": "Funcionalidad"
   },
   {
+    "Name": "Percy's Locator Kit",
+    "Desc": "Personalise your Waypoint Icon! (Realms Compatible)",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/ORzF3s2Q/3519a2cd54b28eaf3f8106ff3bccd59ca10836d7.png",
+    "Url": "https://modrinth.com/project/percys-locator-kit",
+    "Id": "ORzF3s2Q",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
     "Name": "Percy's Sewing Kit",
     "Desc": "An immersive datapack to get custom Items, Armor and Elytra! (Realms Compatible)",
     "Type": "AMBOS",
@@ -230,12 +270,32 @@
     "Categoria": "Optimizacion"
   },
   {
+    "Name": "Skin Restorer",
+    "Desc": "A server-side mod for managing and restoring player skins.",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/ghrZDhGW/f5bc55cd7b07f988b5f28d7d3f0a4c8e9f480bc1_96.webp",
+    "Url": "https://modrinth.com/project/skinrestorer",
+    "Id": "ghrZDhGW",
+    "Contenido": "Mod",
+    "Categoria": "Funcionalidad"
+  },
+  {
     "Name": "Skull [Portable]",
     "Desc": "Obtain and Customize Player Heads in Survival!",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/x5rDcrvh/68af4607afd63a7caac80e4411935e9bd7bc5321_96.webp",
     "Url": "https://modrinth.com/project/skull-portable",
     "Id": "x5rDcrvh",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
+    "Name": "Unfinite Freecam",
+    "Desc": "Spectator Freecam with accurate player figures! ✨     (v2: Now with mannequins)",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/jU81WrzD/0988573e561b5ef235f094dd2489a8a8e9fda325.gif",
+    "Url": "https://modrinth.com/project/unfinite-freecam",
+    "Id": "jU81WrzD",
     "Contenido": "Datapack",
     "Categoria": "Funcionalidad"
   },
