@@ -27,11 +27,38 @@
     "date": "2026"
   },
   {
+    "title": "KattyPortrait",
+    "filename": "https://drive.google.com/thumbnail?id=1VLbnWT4IkpqH-fJMFxZU9xqN7Rgv2dl7&sz=w1200",
+    "category": "Sketch",
+    "render_type": "Base",
+    "background": "None",
+    "body_type": "Fullbody",
+    "date": "2026"
+  },
+  {
     "title": "Kazumi-Tamamo",
     "filename": "https://drive.google.com/thumbnail?id=11bkXvjZtWGpzK4S5B1Ii3mEFwgsSL-1T&sz=w1200",
     "category": "Sketch",
     "render_type": "Base",
     "background": "None",
+    "body_type": "Fullbody",
+    "date": "2026"
+  },
+  {
+    "title": "KattyPortrait",
+    "filename": "https://drive.google.com/thumbnail?id=1zyD36KLynRX-vcBvAo8yWe1J13IjA92i&sz=w1200",
+    "category": "FlatColor",
+    "render_type": "Base",
+    "background": "None",
+    "body_type": "Fullbody",
+    "date": "2026"
+  },
+  {
+    "title": "KattyPortrait",
+    "filename": "https://drive.google.com/thumbnail?id=1HEpBfHYH-qLLIzSsuVat1N94fhp3hzoA&sz=w1200",
+    "category": "FullColor",
+    "render_type": "Render",
+    "background": "SimpleBG",
     "body_type": "Fullbody",
     "date": "2026"
   },
