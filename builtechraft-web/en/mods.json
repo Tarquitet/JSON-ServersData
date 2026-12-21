@@ -32,7 +32,7 @@
   {
     "Name": "BlueMap",
     "Desc": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
-    "Type": "SURVIVAL",
+    "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/swbUV1cr/b9a17ab8c850046101a47e62037225c9b007a2ca_96.webp",
     "Url": "https://modrinth.com/project/bluemap",
     "Id": "swbUV1cr",
@@ -90,16 +90,6 @@
     "Categoria": "Funcionalidad"
   },
   {
-    "Name": "Disconnect Packet Fix",
-    "Desc": "Works around the MC-271325 bug on Fabric and NeoForge servers (fixes \"error sending packet clientbound/minecraft:disconnect\")",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/rd9rKuJT/d80231b72f74b4ed3b6e67ec14d835ee56f3d984.png",
-    "Url": "https://modrinth.com/project/disconnect-packet-fix",
-    "Id": "rd9rKuJT",
-    "Contenido": "Mod",
-    "Categoria": "Funcionalidad"
-  },
-  {
     "Name": "Durability Ping",
     "Desc": "Let the server show you the low durability of your items.",
     "Type": "AMBOS",
@@ -138,36 +128,6 @@
     "Id": "uXXizFIs",
     "Contenido": "Mod",
     "Categoria": "Optimizacion"
-  },
-  {
-    "Name": "Floodgate",
-    "Desc": "Hybrid mode mod to allow for connections from Geyser to join online mode servers.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/bWrNNfkb/851eeb9b5daf37baaebe7e8f25e8437735897c9c_96.webp",
-    "Url": "https://modrinth.com/project/floodgate",
-    "Id": "bWrNNfkb",
-    "Contenido": "Mod",
-    "Categoria": "Bedrock"
-  },
-  {
-    "Name": "Footprint",
-    "Desc": "Server-side mod to keep world size down by not saving all chunks",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/1dy7kepT/370479d1f7eebbe27760981918e9fe9695a41bf6_96.webp",
-    "Url": "https://modrinth.com/project/footprint",
-    "Id": "1dy7kepT",
-    "Contenido": "Mod",
-    "Categoria": "Optimizacion"
-  },
-  {
-    "Name": "Geyser",
-    "Desc": "A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock Edition.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/wKkoqHrH/6e8e781d5669ecef9e19a73b5c2eed060d6f73e7_96.webp",
-    "Url": "https://modrinth.com/project/geyser",
-    "Id": "wKkoqHrH",
-    "Contenido": "Plugin",
-    "Categoria": "Bedrock"
   },
   {
     "Name": "Keep Inventory Orbs",
@@ -220,22 +180,22 @@
     "Categoria": "Funcionalidad"
   },
   {
-    "Name": "No Chat Reports",
-    "Desc": "Makes chat unreportable (where possible)",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/qQyHxfxd/icon.png",
-    "Url": "https://modrinth.com/project/no-chat-reports",
-    "Id": "qQyHxfxd",
-    "Contenido": "Mod",
-    "Categoria": "Seguridad"
-  },
-  {
     "Name": "Percy's Annotation Kit",
     "Desc": "Add lore and formatting to your items! (Realms Compatible)",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/WYgQbja6/d8e72b875eaf432aaf8fff0fa4a735d8ba1ba509.png",
     "Url": "https://modrinth.com/project/percys-annotation-kit",
     "Id": "WYgQbja6",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
+    "Name": "Percy's Display Kit",
+    "Desc": "Immersive and intuitive tools to display your items! (Realms Compatible)",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/cNYh7jUk/c8ce27ec086cab1a2a2758502af1e087fec472cd.png",
+    "Url": "https://modrinth.com/project/percys-display-kit",
+    "Id": "cNYh7jUk",
     "Contenido": "Datapack",
     "Categoria": "Funcionalidad"
   },
@@ -270,32 +230,12 @@
     "Categoria": "Optimizacion"
   },
   {
-    "Name": "Skin Restorer",
-    "Desc": "A server-side mod for managing and restoring player skins.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/ghrZDhGW/f5bc55cd7b07f988b5f28d7d3f0a4c8e9f480bc1_96.webp",
-    "Url": "https://modrinth.com/project/skinrestorer",
-    "Id": "ghrZDhGW",
-    "Contenido": "Mod",
-    "Categoria": "Funcionalidad"
-  },
-  {
     "Name": "Skull [Portable]",
     "Desc": "Obtain and Customize Player Heads in Survival!",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/x5rDcrvh/68af4607afd63a7caac80e4411935e9bd7bc5321_96.webp",
     "Url": "https://modrinth.com/project/skull-portable",
     "Id": "x5rDcrvh",
-    "Contenido": "Datapack",
-    "Categoria": "Funcionalidad"
-  },
-  {
-    "Name": "Unfinite Freecam",
-    "Desc": "Spectator Freecam with accurate player figures! ✨     (v2: Now with mannequins)",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/jU81WrzD/0988573e561b5ef235f094dd2489a8a8e9fda325.gif",
-    "Url": "https://modrinth.com/project/unfinite-freecam",
-    "Id": "jU81WrzD",
     "Contenido": "Datapack",
     "Categoria": "Funcionalidad"
   },
