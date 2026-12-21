@@ -32,7 +32,7 @@
   {
     "Name": "BlueMap",
     "Desc": "Una herramienta de mapeo para Minecraft que crea modelos 3D de tus mundos de Minecraft y los muestra en un visor web.",
-    "Type": "SURVIVAL",
+    "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/swbUV1cr/b9a17ab8c850046101a47e62037225c9b007a2ca_96.webp",
     "Url": "https://modrinth.com/project/bluemap",
     "Id": "swbUV1cr",
@@ -90,16 +90,6 @@
     "Categoria": "Funcionalidad"
   },
   {
-    "Name": "Disconnect Packet Fix",
-    "Desc": "Soluciona el error MC-271325 en los servidores Fabric y NeoForge (corrige el error \"error sending packet clientbound/minecraft:disconnect\").",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/rd9rKuJT/d80231b72f74b4ed3b6e67ec14d835ee56f3d984.png",
-    "Url": "https://modrinth.com/project/disconnect-packet-fix",
-    "Id": "rd9rKuJT",
-    "Contenido": "Mod",
-    "Categoria": "Funcionalidad"
-  },
-  {
     "Name": "Durability Ping",
     "Desc": "Deja que el servidor te muestre la baja durabilidad de tus objetos.",
     "Type": "AMBOS",
@@ -131,43 +121,13 @@
   },
   {
     "Name": "FerriteCore",
-    "Desc": "Optimización del uso de la memoria",
+    "Desc": "Optimizaciones en el uso de la memoria",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
     "Url": "https://modrinth.com/project/ferrite-core",
     "Id": "uXXizFIs",
     "Contenido": "Mod",
     "Categoria": "Optimizacion"
-  },
-  {
-    "Name": "Floodgate",
-    "Desc": "Modificación de modo híbrido para permitir conexiones desde Geyser a servidores en modo online.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/bWrNNfkb/851eeb9b5daf37baaebe7e8f25e8437735897c9c_96.webp",
-    "Url": "https://modrinth.com/project/floodgate",
-    "Id": "bWrNNfkb",
-    "Contenido": "Mod",
-    "Categoria": "Bedrock"
-  },
-  {
-    "Name": "Footprint",
-    "Desc": "Modificación del servidor para reducir el tamaño del mundo al no guardar todos los fragmentos.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/1dy7kepT/370479d1f7eebbe27760981918e9fe9695a41bf6_96.webp",
-    "Url": "https://modrinth.com/project/footprint",
-    "Id": "1dy7kepT",
-    "Contenido": "Mod",
-    "Categoria": "Optimizacion"
-  },
-  {
-    "Name": "Geyser",
-    "Desc": "Un puente/proxy que te permite conectarte a servidores de Minecraft: Java Edition con Minecraft: Bedrock Edition.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/wKkoqHrH/6e8e781d5669ecef9e19a73b5c2eed060d6f73e7_96.webp",
-    "Url": "https://modrinth.com/project/geyser",
-    "Id": "wKkoqHrH",
-    "Contenido": "Plugin",
-    "Categoria": "Bedrock"
   },
   {
     "Name": "Keep Inventory Orbs",
@@ -220,22 +180,22 @@
     "Categoria": "Funcionalidad"
   },
   {
-    "Name": "No Chat Reports",
-    "Desc": "Hace que el chat no se pueda denunciar (siempre que sea posible).",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/qQyHxfxd/icon.png",
-    "Url": "https://modrinth.com/project/no-chat-reports",
-    "Id": "qQyHxfxd",
-    "Contenido": "Mod",
-    "Categoria": "Seguridad"
-  },
-  {
     "Name": "Percy's Annotation Kit",
     "Desc": "¡Añade trasfondo y formato a tus objetos! (Compatible con Realms)",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/WYgQbja6/d8e72b875eaf432aaf8fff0fa4a735d8ba1ba509.png",
     "Url": "https://modrinth.com/project/percys-annotation-kit",
     "Id": "WYgQbja6",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
+    "Name": "Percy's Display Kit",
+    "Desc": "¡Herramientas inmersivas e intuitivas para mostrar tus objetos! (Compatible con Realms)",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/cNYh7jUk/c8ce27ec086cab1a2a2758502af1e087fec472cd.png",
+    "Url": "https://modrinth.com/project/percys-display-kit",
+    "Id": "cNYh7jUk",
     "Contenido": "Datapack",
     "Categoria": "Funcionalidad"
   },
@@ -270,32 +230,12 @@
     "Categoria": "Optimizacion"
   },
   {
-    "Name": "Skin Restorer",
-    "Desc": "Un mod del lado del servidor para administrar y restaurar las apariencias de los jugadores.",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/ghrZDhGW/f5bc55cd7b07f988b5f28d7d3f0a4c8e9f480bc1_96.webp",
-    "Url": "https://modrinth.com/project/skinrestorer",
-    "Id": "ghrZDhGW",
-    "Contenido": "Mod",
-    "Categoria": "Funcionalidad"
-  },
-  {
     "Name": "Skull [Portable]",
     "Desc": "¡Consigue y personaliza cabezas de jugador en Survival!",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/x5rDcrvh/68af4607afd63a7caac80e4411935e9bd7bc5321_96.webp",
     "Url": "https://modrinth.com/project/skull-portable",
     "Id": "x5rDcrvh",
-    "Contenido": "Datapack",
-    "Categoria": "Funcionalidad"
-  },
-  {
-    "Name": "Unfinite Freecam",
-    "Desc": "¡Cámara libre para espectadores con figuras de jugadores precisas! ✨ (v2: Ahora con maniquíes)",
-    "Type": "AMBOS",
-    "Icon": "https://cdn.modrinth.com/data/jU81WrzD/0988573e561b5ef235f094dd2489a8a8e9fda325.gif",
-    "Url": "https://modrinth.com/project/unfinite-freecam",
-    "Id": "jU81WrzD",
     "Contenido": "Datapack",
     "Categoria": "Funcionalidad"
   },
