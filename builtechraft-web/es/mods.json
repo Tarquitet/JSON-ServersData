@@ -121,7 +121,7 @@
   },
   {
     "Name": "FerriteCore",
-    "Desc": "Optimizaciones en el uso de la memoria",
+    "Desc": "Optimización del uso de la memoria",
     "Type": "AMBOS",
     "Icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
     "Url": "https://modrinth.com/project/ferrite-core",
