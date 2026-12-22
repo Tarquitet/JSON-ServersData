@@ -1,0 +1,375 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2025",
+  "items": [
+    {
+      "id": "2025-12-31-anuncio-del-servidor",
+      "date": "2025-12-31",
+      "year": "2025",
+      "month": "2025-12",
+      "title": "Anuncio del servidor",
+      "excerpt": "El servidor estará cerrado por unos días debido a unas celebraciones que tendré con mi familia durante esos días. Regresaré el martes de la próxima semana. Feli…",
+      "html": "<p>El servidor estará cerrado por unos días debido a unas celebraciones que tendré con mi familia durante esos días.</p>\n<p>Regresaré el martes de la próxima semana.</p>\n<p>Feliz 2026 para todos y muchas gracias por su paciencia...</p>"
+    },
+    {
+      "id": "2025-12-21-actualizacion-1-21-11-cambio-de-",
+      "date": "2025-12-21",
+      "year": "2025",
+      "month": "2025-12",
+      "title": "ACTUALIZACIÓN 1.21.11 + CAMBIO DE MODS",
+      "excerpt": "Los servidores ya están actualizados para la última versión del juego. Se ha agregado la posibilidad para los jugadores quienes jueguen en una versión anterior…",
+      "html": "<ul>\n<li>Los servidores ya están actualizados para la última versión del juego.</li>\n<li>Se ha agregado la posibilidad para los jugadores quienes jueguen en una versión anterior a la 1.21.11. No nos haremos responsables de los problemas que ocasionen, siempre se recomendará tener el juego actualizado a la última versión</li>\n<li>Se planea actualizar el modpack para tener menos mods y solo los necesarios (eso no afecta al servidor, se avisará más adelante).</li>\n<li>Se cambiará el mod de minimapa por otro. No afecta en la jugabilidad y tampoco queremos obligar a los jugadores a instalar mods.</li>\n<li>No hay soporte para bedrock.</li>\n</ul>"
+    },
+    {
+      "id": "2025-12-21-anuncio-del-servidor",
+      "date": "2025-12-21",
+      "year": "2025",
+      "month": "2025-12",
+      "title": "Anuncio del servidor",
+      "excerpt": "Cualquier problema, pueden presentarlo en #│chat-general│ o (canal de Discord)",
+      "html": "<p>Cualquier problema, pueden presentarlo en #│chat-general│ o (canal de Discord)</p>"
+    },
+    {
+      "id": "2025-12-11-inactividad-temporal",
+      "date": "2025-12-11",
+      "year": "2025",
+      "month": "2025-12",
+      "title": "INACTIVIDAD TEMPORAL",
+      "excerpt": "Debido a que estaré ausente entre los días 12 al 20 de diciembre con mi familia, y no hay nadie más que supervise los servidores físicamente (recuerden que los…",
+      "html": "<p>Debido a que estaré ausente entre los días 12 al 20 de diciembre con mi familia, y no hay nadie más que supervise los servidores físicamente (recuerden que los servidores se hostean en mi casa). Pues lo más fácil es cerrarlo por esos días.</p>\n<p>Dejo aquí el anuncio por ven los servidores inactivos por esos días.</p>"
+    },
+    {
+      "id": "2025-11-30-modpack-para-builtechraft",
+      "date": "2025-11-30",
+      "year": "2025",
+      "month": "2025-11",
+      "title": "MODPACK PARA BUILTECHRAFT",
+      "excerpt": "Para tener el modpack, deben ir al launcher prism launcher (ya sea elyby o premium) y deben crear una nueva instancia, en nueva instancia deben de ir a importar…",
+      "html": "<p>Para tener el modpack, deben ir al launcher prism launcher (ya sea elyby o premium) y deben crear una nueva instancia, en nueva instancia deben de ir a importar, y en importar deben buscar en donde descargaron el archivo comprimido. Y con eso esperan que se importe para que puedan jugar.</p>\n<p>Si tienen mundos de otra instancia, pueden copiar y mover la carpeta al de la isntancia importada.</p>\n<p><a href=\"https://drive.google.com/file/d/10IZRA7BiB0iKkZyZdrKEvrsAMIZEiKD3/view?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">https://drive.google.com/file/d/10IZRA7BiB0iKkZyZdrKEvrsAMIZEiKD3/view?usp=sharing</a></p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2025-11-30_1444809295488352296.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2025-11-29-java-y-mods-recomendados",
+      "date": "2025-11-29",
+      "year": "2025",
+      "month": "2025-11",
+      "title": "JAVA Y MODS RECOMENDADOS",
+      "excerpt": "Para los que no sepan, el servidor ha sufrido muchos cambios para buscar la mejor jugabilidad fácil y posible para los jugadores. Se ha estado preparando un paq…",
+      "html": "<p>Para los que no sepan, el servidor ha sufrido muchos cambios para buscar la mejor jugabilidad fácil y posible para los jugadores.</p>\n<p>Se ha estado preparando un paquete de mods (modpack) que ayudará como en tener más fps, así como en dar herramientas para ayudarles a crear lo que necesiten.</p>\n<p>Como mímino se va a depender de un mod obligatorio a ser instalado, este es un minimapa que ya viene incluído y configurado en el modapck.</p>\n<p>Claramente, se recomienda tener un teclado con el apartado numérico de la izquierda de las flechas para tener un mejor control, pero pueden cambiar los controles por los que más les gusten.</p>\n<p>El modpack es algo pesado debido a la información que ya tiene:</p>\n<ul>\n<li>Chunks precargados para agilizar la carga del mundo en el servidor.</li>\n<li>Mods que ayudan con la conexión del servidor.</li>\n<li>Mods que ayudan a crear contenido (algunas fáciles, otros no).</li>\n<li>Mod que ayuda a ver el plano de construcción de otros jugadores (solo disponible en el servidor).</li>\n<li>Mod para ver capturas de pantalla (útil por si les da pereza escribir).</li>\n<li>Mod que agrega shaders (no recomendable a los que tengan una patata de gobierno, puede hacerles kkboom).</li>\n<li>Minimapa para ayudar a visualizar algunas zonas del mundo del servidor.</li>\n<li>Algunas ips ya anotadas, entre esos algunos servidores para jugadores no premium y otros para solamente premium.</li>\n<li>Mod para grabar y editar dentro del mismo juego (solo para los que sí lo necesiten, no es fácil de usar para mortales).</li>\n<li>Mod pasra construir rápidamente en mundos un solo jugador (se busca la manera de tenerlo en el servidor, es muy útil).</li>\n<li>Mod para crear decoraciones con armorstands.</li>\n</ul>\n<p>En unos días el modpack podría estar listo. Estén atentos y recuerden que es lo RECOMENDADO.</p>\n<p>El modpack ya está con la última versión del juego. Se recomienda copias de seguridad sus mundos.</p>\n<p>Recuerden que @Jugador Bedrock ya está descartado para el servidor. Si o sí deben buscar la manera de jugar java.</p>"
+    },
+    {
+      "id": "2025-10-24-actualizacion-1-21-10-lista",
+      "date": "2025-10-24",
+      "year": "2025",
+      "month": "2025-10",
+      "title": "ACTUALIZACIÓN 1.21.10 LISTA",
+      "excerpt": "Esto es todo lo que se agregó al servidor para la última actualización: 1. Menos contraseñas - Más seguridad: Ahora los jugadores no necesitarán colocar cada ve…",
+      "html": "<p>Esto es todo lo que se agregó al servidor para la última actualización:</p>\n<p><strong>1. Menos contraseñas - Más seguridad:</strong> Ahora los jugadores no necesitarán colocar cada vez que ingresen al servidor su contraseña en el chat. <em>Cada persona con su cuenta no premium ely.by y los premium de mojang se harán responsables de sus cuentas con su propia contraseña.</em></p>\n<p><strong>2. No premiums con premiums:</strong> Ahora los jugadores no premium que utilicen una cuenta ely.by podrán entrar al mismo servidor premium como los jugadores de Mojang!!! (no lo he visto en otro servidor).</p>\n<p><strong>2.1 Explicación:</strong> Para los que no sepan, tener un servidor solamente para los no premium afecta también a los premium de mojang permitiendo que entren personas con su mismo nombre de usuario</p>\n<p><strong>3. Sistema de skins mejorado:</strong> Ahora los jugadores no premium podrán ver tanto sus skins como las de los jugadores premium. Pero los premium de Mojang no podrán ver sus skins. Esto se soluciona usando una vez el comando <code>/skin elyby &lt;su_usuario&gt;</code>.</p>\n<p><strong>4. Mods innecesarios:</strong> Se han retirado varios mods que se han considerado innecesarios, esto es porque no se les estaba dando uso o bien, se puede usar de otra manera más fácil y accesible para todos. Entre esos mods retirados están.</p>\n<p><strong>4.1. Lista de mods retirados:</strong></p>\n<ul>\n<li>Bluemap: El mapa web 3d del servidor. Nadie lo estaba usando y su espacio en disco estaab creciendo exponencialmente (tampoco era para tanto).</li>\n<li>Voice chat mod: Chat de voz en el servidor, nada malo, no tiene nada de malo. Pero, si se va a usar cada rato los grupos para evitar la disminución de la voz cuando se alejan... Discord ya lo soluciona.</li>\n<li>GeyserMC: Permitía bedrock jugar en java.</li>\n</ul>\n<p><strong>5. Bedrock a Java</strong> Los @Jugador Bedrock ya no podrán entrar al servidor por inactividad de sus cuentas (no pierden sus progresos, tranquilos). Solo lo volveré activar si veo interés, de lo contrario, no.</p>\n<p><strong>6. Drop 1.21.10:</strong> Servidor actualizado a la última versión 1.21.10.</p>"
+    },
+    {
+      "id": "2025-10-24-recuerden-entrar-con-la-unica-ip",
+      "date": "2025-10-24",
+      "year": "2025",
+      "month": "2025-10",
+      "title": "Recuerden entrar con la única ip en #│ip-server│",
+      "excerpt": "Cualquier problema o duda en (canal de Discord) Guías y tutoriales (desactualizados) en (canal de Discord)",
+      "html": "<p>Cualquier problema o duda en (canal de Discord)</p>\n<p>Guías y tutoriales (desactualizados) en (canal de Discord)</p>"
+    },
+    {
+      "id": "2025-10-19-actualizacion-1-21-10",
+      "date": "2025-10-19",
+      "year": "2025",
+      "month": "2025-10",
+      "title": "Actualización 1.21.10",
+      "excerpt": "Como he retirado varias cosas innecesarias del servidor, facilita demasiado actualizar el servidor. Aquí hay algunos puntos a considerar: 1. Se recomienda a los…",
+      "html": "<p>Como he retirado varias cosas innecesarias del servidor, facilita demasiado actualizar el servidor. Aquí hay algunos puntos a considerar:</p>\n<ol>\n<li>Se recomienda a los jugadores con launchers custom como el llamado prism launcher en actualizar a la última versión, la 1.21.10 haciendo una copia duplicada de la 1.21.8. Luego de duplicarlo, pueden actualizar tanto la versión, como los mods para jugar sin problemas.</li>\n<li>Si necesitan un mapa para ver su ubicación en el mundo, les aconsejo descargar un mod de minimapa. Hay dos opciones útiles: Journeymap o Voxelmap. El primero es muy bueno, pero muy pesado al guardar la información. El segundo es similar, algo limitado, pero muy ligero y no ocupa mucho espacio. Digamos que un mapa grande como el survival de builtechraft en journeymap ocupa unas +3GB. Con Voxelmap, puede ocupar menos de 1GB aproximadamente.</li>\n<li>Tamaño del mapa del servidor: se ha buscado e ingeniado una manera de optimizar espacio en el disco que guarda el servidor. Literalmente, de +7GB de tamaño del mundo, ahora tenemos menos de 2GB. Eso es bueno porque se ha eliminado chunks innecesarios o nunca tocados por un jugador.</li>\n<li>Copias de seguridad inteligentes: Hay dos métodos para guardar copias de seguridad. La primera es la clásica compresión tipo .zip, el problema es que ocupa mucho espacio porque guarda archivos duplicados. Otro es llamado snapshots, es un método de respaldo de datos que solamente guarda los datos que fueron cambiados, distribuyendo su información en un menor tamaño. Por lo tanto, tenemos dos métodos de respaldo cada hora. Se planea dejarlo casa 15 o 30 min, pero eso se revisará con las pruebas.</li>\n<li>Mods recomendados: Si tienen un launcher para jugar con mods, se recomienda jugar con mods qué les ayudan tanto a optimizar el juego, como algún minimapa si gustan, y otro mod útil para construir rapido (opcional).</li>\n</ol>"
+    },
+    {
+      "id": "2025-10-19-posdata-la-actualizacion-se-pued",
+      "date": "2025-10-19",
+      "year": "2025",
+      "month": "2025-10",
+      "title": "Posdata: la actualización se puede realizar en los próximos días.",
+      "excerpt": "Y si o si, buscar la manera de jugar en la última versión, se ha detectado un bug que expulsa a los jugadores de versiones anteriores a la actual del servidor c…",
+      "html": "<p>Y si o si, buscar la manera de jugar en la última versión, se ha detectado un bug que expulsa a los jugadores de versiones anteriores a la actual del servidor cuando caen en la tierra y genera partículas.</p>\n<p>Aparte que esos mods tampoco hacen mucho si hay personas que juegan en una versión cercana a la última del servidor.</p>\n<p>Si les interesa, pueden instalarse el mod viafabricplus y con eso pueden entrar en versiones anteriores de servidores. Pero no a versiones posteriores de la suya.</p>"
+    },
+    {
+      "id": "2025-09-30-1-21-9-copper-age-drop",
+      "date": "2025-09-30",
+      "year": "2025",
+      "month": "2025-09",
+      "title": "1.21.9 - COPPER AGE DROP",
+      "excerpt": "Hace unos minutos salió la última actualización de Minecraft, el drop 1.21.9: El que agrega todo lo nuevo relacionado con el cobre y algunas optimizaciones para…",
+      "html": "<p>Hace unos minutos salió la última actualización de Minecraft, el drop 1.21.9: El que agrega todo lo nuevo relacionado con el cobre y algunas optimizaciones para el juego en sí.</p>\n<p>Somo siempre, toca esperar mímino 1 semana, a 1 mes para que se actualicen correctamente los mods que se utilizan para el servidor. Si se actualizan antes, cool. Si no, a esperar pues.</p>\n<p>Por mi parte, estoy trabajando todo lo posible para trasladar los mods a datapacks (más vanilla), y con eso reducir la cantidad de mods (menos tiempo de espera para actualizar). Así que aparte de ser pacientes, pues necesitaré hacer otras pruebas para revisar que agregar o que es muy bruh para quitarlo. Les estaré comentando próximamente.</p>\n<p>Posdata: NO ACTUALICEN SUS VERSIONES BENDITOS DE BEDROCK, NO ESTÁ DISPONIBLE AÚN LA COMPATIBILIDAD ENTRE JAVA Y BEDROCK. Aparte. el servidor no está actualizado aún.</p>\n<p>Recuerden @Jugador Bedrock buscar la manera de jugar el minecraft java porque en futuras versiones, se dejará de dar soporte a bedrock (sacan muchas versiones, que pereza actualizar cada rato xd).</p>"
+    },
+    {
+      "id": "2025-09-23-anuncio-del-servidor",
+      "date": "2025-09-23",
+      "year": "2025",
+      "month": "2025-09",
+      "title": "Anuncio del servidor",
+      "excerpt": "El servidor estará en mantenimiento desde el día de mañana hasta el domingo.",
+      "html": "<p>El servidor estará en mantenimiento desde el día de mañana hasta el domingo.</p>"
+    },
+    {
+      "id": "2025-07-24-servidores-1-21-8",
+      "date": "2025-07-24",
+      "year": "2025",
+      "month": "2025-07",
+      "title": "SERVIDORES 1.21.8",
+      "excerpt": "Aparte de haberse actualizado a la última versión, se agregaron cositas... Cabezas personalizadas mediante libros y uso de bots. Optimización de redstone. Coman…",
+      "html": "<p>Aparte de haberse actualizado a la última versión, se agregaron cositas...</p>\n<ul>\n<li>Cabezas personalizadas mediante libros y uso de bots.</li>\n<li>Optimización de redstone.</li>\n<li>Comando para generar jugadores tipo bots para akf o realizar pequeñas tareas.</li>\n<li>Futuros tradeos personalizados.</li>\n<li>Shulkerception¿</li>\n<li>Los relojes dan señal de redstone a partir de su hora del mundo.</li>\n<li>Nuevos waystones más vanilla reciclando el uso de los lodestones y los compases (al menos para dar uso de ese pobre bloque y las bundles).</li>\n<li>Nuevo sistema de bloqueo de comandos.</li>\n<li>Técnicamente compatible con las últimas versiones de bedrock.</li>\n</ul>"
+    },
+    {
+      "id": "2025-07-02-servidores-nuevamente-en-linea",
+      "date": "2025-07-02",
+      "year": "2025",
+      "month": "2025-07",
+      "title": "SERVIDORES NUEVAMENTE EN LÍNEA",
+      "excerpt": "Los servidores de survival y creativo ya están de vuelta y actualizados a la versión 1.21.6. Cualquier problema (canal de Discord) Revisar ip para entrar #│ip-s…",
+      "html": "<p>Los servidores de survival y creativo ya están de vuelta y actualizados a la versión 1.21.6.</p>\n<p>Cualquier problema (canal de Discord)</p>\n<p>Revisar ip para entrar #│ip-server│</p>\n<p><em>Posdata:</em></p>\n<ul>\n<li>Tenemos mapas web. Son mapas en línea donde muestra los jugadores y el mapa en tiempo casi real. Si no le veo utilidad a futuro, será removido.</li>\n</ul>\n<p><strong>Mapa web creativo:</strong></p>\n<p><a href=\"http://executive-cedar.gl.at.ply.gg:44132/#world01500:0:0:0:0:perspective\" target=\"_blank\" rel=\"noopener noreferrer\">executive-cedar.gl.at.ply.gg:44132</a></p>\n<p><strong>Mapa web survival:</strong></p>\n<p><a href=\"http://mind-qld.gl.at.ply.gg:36124/#world:-1906:01500:0:0:0:0:perspective\" target=\"_blank\" rel=\"noopener noreferrer\">mind-qld.gl.at.ply.gg:36124</a></p>"
+    },
+    {
+      "id": "2025-07-02-los-mapas-se-pueden-ver-tanto-en",
+      "date": "2025-07-02",
+      "year": "2025",
+      "month": "2025-07",
+      "title": "Los mapas se pueden ver tanto en pc como en móvil.",
+      "excerpt": "Tienen dos modos: La vista plana, el clásico 2d + Un modo 3d, es un modo simple, al menos con eso pueden admirar la altura de x contrucción o parte del mundo.",
+      "html": "<p>Tienen dos modos: La vista plana, el clásico 2d + Un modo 3d, es un modo simple, al menos con eso pueden admirar la altura de x contrucción o parte del mundo.</p>"
+    },
+    {
+      "id": "2025-06-26-actualizacion-de-mods",
+      "date": "2025-06-26",
+      "year": "2025",
+      "month": "2025-06",
+      "title": "ACTUALIZACIÓN DE MODS",
+      "excerpt": "Se han actualizado los mods que utilizan los servidores de Builtechraft en menos de 1 mes (nuevo record). Si les interesa saber cuales son, aquí les dejo un exc…",
+      "html": "<p>Se han actualizado los mods que utilizan los servidores de Builtechraft en menos de 1 mes (nuevo record).</p>\n<p>Si les interesa saber cuales son, aquí les dejo un excel de google drive dónde está expuesta esa información tanto de los mods cómo el control de actualizaciones de los mods.</p>\n<p><a href=\"https://docs.google.com/spreadsheets/d/1Iz5vklWMbVcgOCYRVN5NOEBX91VLfOCkHtI5ilxut-c/edit?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">https://docs.google.com/spreadsheets/d/1Iz5vklWMbVcgOCYRVN5NOEBX91VLfOCkHtI5ilxut-c/edit?usp=sharing</a></p>"
+    },
+    {
+      "id": "2025-06-23-mantenimiento-del-hardware-de-lo",
+      "date": "2025-06-23",
+      "year": "2025",
+      "month": "2025-06",
+      "title": "MANTENIMIENTO DEL HARDWARE DE LOS SERVIDORES",
+      "excerpt": "Los servidores estarán cerrados por un tiempo para hacerle un correcto mantenimiento a la laptop que estoy utilizando para mantenerlos activos. Se avisará si oc…",
+      "html": "<p>Los servidores estarán cerrados por un tiempo para hacerle un correcto mantenimiento a la laptop que estoy utilizando para mantenerlos activos.</p>\n<p>Se avisará si ocurre algo y, recuerden que los bots en este servidor indica cuando un servidor está activo o no.</p>"
+    },
+    {
+      "id": "2025-06-17-si-hace-6-horas-salio-la-version",
+      "date": "2025-06-17",
+      "year": "2025",
+      "month": "2025-06",
+      "title": "Si, hace 6 horas salió la versión 1.21.6 para java.",
+      "excerpt": "Ser pacientes para que se actualicen los mods necesarios para así, actualizar el servidor tanto creativo como survival. Como mímino, 1 mes para evitar versiones…",
+      "html": "<p>Ser pacientes para que se actualicen los mods necesarios para así, actualizar el servidor tanto creativo como survival. Como mímino, 1 mes para evitar versiones beta o de pruebas para esa versión.</p>"
+    },
+    {
+      "id": "2025-05-19-servidor-creativo-en-linea",
+      "date": "2025-05-19",
+      "year": "2025",
+      "month": "2025-05",
+      "title": "SERVIDOR CREATIVO EN LÍNEA",
+      "excerpt": "Se sigue trabajando en el cambio de los homes del servidor survival, aunque ya me está dando pereza y solo quiero dejar el survival sin los homes y cada quien v…",
+      "html": "<p>Se sigue trabajando en el cambio de los homes del servidor survival, aunque ya me está dando pereza y solo quiero dejar el survival sin los homes y cada quien verá que hace jsjsjs</p>\n<p>(canal de Discord)</p>\n<p>(canal de Discord)</p>"
+    },
+    {
+      "id": "2025-05-15-servidores-y-mudanza",
+      "date": "2025-05-15",
+      "year": "2025",
+      "month": "2025-05",
+      "title": "SERVIDORES Y MUDANZA",
+      "excerpt": "Como sabrán, soy el encargado de mantener estos servidores, survival y creativo. Pero, debido a una situación de fuerza mayor, debo moverme de una casa a otra.…",
+      "html": "<p>Como sabrán, soy el encargado de mantener estos servidores, survival y creativo. Pero, debido a una situación de fuerza mayor, debo moverme de una casa a otra. El día de la mudanza es el 16 de Mayo. Esto lo aviso porque, claramente no hay internet en esa nueva casa... y hasta que lleguen esas personas a instalar la internet... bla bla bla...</p>\n<p>Posiblemente ya tenga internet el 19 de Mayo, si no, se estima que como máximo, una semana donde los servidores estarán sin conexión durante ese traslado (hasta el 23 supongo¿).</p>"
+    },
+    {
+      "id": "2025-04-30-como-podran-ver",
+      "date": "2025-04-30",
+      "year": "2025",
+      "month": "2025-04",
+      "title": "Como podrán ver.",
+      "excerpt": "Los bots Creativo-Construyemeesta y Survival-Construyemeesta están inactivos debido a un corto de la misma internet que hubo en una zona externa a los edificios…",
+      "html": "<p>Los bots <strong>Creativo-Construyemeesta</strong> y <strong>Survival-Construyemeesta</strong> están inactivos debido a un corto de la misma internet que hubo en una zona externa a los edificios donde vivo (recuerden que yo mismo hosteo el server)</p>\n<p>Por lo tanto. Ser pacientes, que más se puede hacer?</p>"
+    },
+    {
+      "id": "2025-04-23-despierten-damas-y-caballeros",
+      "date": "2025-04-23",
+      "year": "2025",
+      "month": "2025-04",
+      "title": "DESPIERTEN DAMAS Y CABALLEROS!!!!",
+      "excerpt": "Ya están las guias de como moverse tanto en el servidor de discord como en los servidores de survival y creativo de Builtechraft. Pueden encontrarlos en (canal…",
+      "html": "<p>Ya están las guias de como moverse tanto en el servidor de discord como en los servidores de survival y creativo de Builtechraft.</p>\n<p>Pueden encontrarlos en (canal de Discord)</p>\n<p>Cualquier duda en (canal de Discord)</p>"
+    },
+    {
+      "id": "2025-04-04-cambios-en-el-discord",
+      "date": "2025-04-04",
+      "year": "2025",
+      "month": "2025-04",
+      "title": "Cambios en el Discord",
+      "excerpt": "Se hicieron unos cambios en el servidor de Discord para mantenerlo un poco más limpio, y también, manejar mejor el uso del as herramientas de la comunidad por p…",
+      "html": "<p>Se hicieron unos cambios en el servidor de Discord para mantenerlo un poco más limpio, y también, manejar mejor el uso del as herramientas de la comunidad por parte del mismo Discord.</p>\n<p>Más adelante se van hacer unas guías para que sepan como utilizar todo lo que se va agregando para el servidor survival y a futuro, un servidor un poquito más privado, uno en creativo de construcciones y experimentos/futuras novedades o mods.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2025-04-04_1357845444885221476.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2025-04-04-se-agrego-el-canal-de-foro-prese",
+      "date": "2025-04-04",
+      "year": "2025",
+      "month": "2025-04",
+      "title": "Se agregó el canal de foro #│presentaciones│",
+      "excerpt": "Donde claramente, pueden hacer su presentación y decir quienes son.",
+      "html": "<p>Donde claramente, pueden hacer su presentación y decir quienes son.</p>"
+    },
+    {
+      "id": "2025-04-02-control-de-mods-actualizado",
+      "date": "2025-04-02",
+      "year": "2025",
+      "month": "2025-04",
+      "title": "Control de mods actualizado",
+      "excerpt": "Porcentaje de progreso pendiente para actualizar a la siguiente versión. Categoría por mods. Se agregaron unos nuevos mods a la lista, siguen en pruebas. Descri…",
+      "html": "<ul>\n<li>Porcentaje de progreso pendiente para actualizar a la siguiente versión.</li>\n<li>Categoría por mods.</li>\n<li>Se agregaron unos nuevos mods a la lista, siguen en pruebas.</li>\n<li>Descripción de las reglas para el mundo survival.</li>\n<li>Nuevo link y actualizado.</li>\n</ul>\n<p><a href=\"https://docs.google.com/spreadsheets/d/1Iz5vklWMbVcgOCYRVN5NOEBX91VLfOCkHtI5ilxut-c/edit?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">https://docs.google.com/spreadsheets/d/1Iz5vklWMbVcgOCYRVN5NOEBX91VLfOCkHtI5ilxut-c/edit?usp=sharing</a></p>"
+    },
+    {
+      "id": "2025-04-01-mini-ayuda",
+      "date": "2025-04-01",
+      "year": "2025",
+      "month": "2025-04",
+      "title": "Mini ayuda",
+      "excerpt": "Si esos bots no están en línea, es porque los servidores no tienen acceso a internet. Simple",
+      "html": "<p>Si esos bots no están en línea, es porque los servidores no tienen acceso a internet. Simple</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2025-04-01_1356635478090186815.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2025-03-30-buenas-noches-mis-estimados",
+      "date": "2025-03-30",
+      "year": "2025",
+      "month": "2025-03",
+      "title": "Buenas noches mis estimados...",
+      "excerpt": "Se ha actualizado el documento de excel para que puedan ver tando las reglas que trae el mundo, más adelante se explica que hace cada una en el mismo documento…",
+      "html": "<p>Se ha actualizado el documento de excel para que puedan ver tando las reglas que trae el mundo, más adelante se explica que hace cada una en el mismo documento de excel. En ese documento van a encontrar dos listas.</p>\n<p><strong>1. Reglas en el mundo:</strong> Estas son unas reglas especiales que permiten agregar alguna que otra funcionalidad al servidor sin la necesidad de instalar mods extra. Algunos son interesantes, otros meh, y otros super rotos que ni quiero agregarlos o son demasiado xd para el survival.</p>\n<p><strong>2. Lista de mods:</strong> Hago publica la lista de mods del survival java para que puedan ver cuales estan actualizados para actualizar el servidor a su proxima version, esto ya depende del autor/res del mod/mods. Así mismo, se agrega la lista de ideas o mods en pruebas para ver si es posible agregarlo en un futuro al survival, o tal vez no.</p>\n<p>Postada: Algo extraño esta ocurriendo con los servidores de minecraft, tanto en bedrock como en java, hay un lag rarísimo, tengan cuidado porque puede ser por parte de mojang o de mi misma internet, pero a la vez tampoco es... es raro...</p>\n<p>Se va a colocar el servidor del modo dificil a normal, pero se siguen evaluando algunas novedades.</p>"
+    },
+    {
+      "id": "2025-03-26-control-de-actualizaciones",
+      "date": "2025-03-26",
+      "year": "2025",
+      "month": "2025-03",
+      "title": "Control de actualizaciones",
+      "excerpt": "Hace poco se hizo un cambio al servidor de Builtechraft, de plugins a mods. Una pequeña ventaja que se tiene con eso esta en que se puede actualizar más rápido…",
+      "html": "<p>Hace poco se hizo un cambio al servidor de Builtechraft, de plugins a mods.</p>\n<p>Una pequeña ventaja que se tiene con eso esta en que se puede actualizar más rápido que los servidores de plugins. Así que... decidí hacer pública la información de los mods que se están utilizando en el servidor. Recuerden que es java y no es bedrock, no es lo mismo un addon que un mod/datapack.</p>\n<p>Claramente, aquí se podrá encontrar la información de los mods que se están utilizando en el servidor. Así mismo, podrán recibir los cambios cuando el servidor agregue o quite algún mod, ya sea para probar o experimentar cosas.</p>\n<p>La idea es que tengan la información cuando el servidor esté listo para actualizarse a una futura versión.</p>\n<p><a href=\"https://docs.google.com/spreadsheets/d/1N3MsjvwpCCcO-q-XiTukvd707IYA2dGc/edit?usp=sharing&amp;ouid=108569943805036672728&amp;rtpof=true&amp;sd=true\" target=\"_blank\" rel=\"noopener noreferrer\">https://docs.google.com/spreadsheets/d/1N3MsjvwpCCcO-q-XiTukvd707IYA2dGc/edit?usp=sharing&amp;ouid=108569943805036672728&amp;rtpof=true&amp;sd=true</a></p>"
+    },
+    {
+      "id": "2025-03-18-anuncio-del-servidor",
+      "date": "2025-03-18",
+      "year": "2025",
+      "month": "2025-03",
+      "title": "Anuncio del servidor",
+      "excerpt": "Ya se ha trasladado el mundo de builtechraft con sus dimensiones y progresos de los jugadores al servidor de mods. Sinceramente, se nota una diferencia de rendi…",
+      "html": "<p>Ya se ha trasladado el mundo de builtechraft con sus dimensiones y progresos de los jugadores al servidor de mods. Sinceramente, se nota una diferencia de rendimiento eh? Pero solo queda que ustedes lo prueben y opinen. Pero creo que ya es un buen avance respecto a ese tema de lag.</p>\n<p>Por otra parte, haré mi esfuerzo en migrar sus datos de homes y contraseñas. Eso sí, como aquí ya se utilizan unos sistemas mas complejos para la lectura de los datos, no sé si pueda trasladar todo, pero haré mi mejor esfuerzo.</p>\n<p>Si por algún motivo, no logro migrar sus contraseñas, pues cuando se vuelvan a conectar, se registran con esa misma contraseña o si quieren usar una diferente, pos... adelante no?</p>\n<p>Respecto a los homes, tienen ahora una ligera ventaja y es que pueden editar tanto su nombre, como sus coordenadas, descripciones, etc... eso es gracias a otro mod. No estoy seguro si migrar todos ya que, si lo necesitan, les puedo pasar la información de sus homes y cada quien migra cada home editandolo. Crean sus homes en su misma posición, cambian sus nombres, y editan las coordenadas... no lo sé. Si no consigo migrar sus homes (o me da pereza hacerlo), tendré que optar por esa decisión que considero yo que sería la más conveniente.</p>\n<p>El servidor estará en pausa temporalmente hasta que haya migrado esa información faltante.</p>"
+    },
+    {
+      "id": "2025-03-18-servidor-actualizado-en-la-1-21-",
+      "date": "2025-03-18",
+      "year": "2025",
+      "month": "2025-03",
+      "title": "Servidor actualizado en la 1.21.4",
+      "excerpt": "Servidor optimizado para no tener problemas al interactuar en el mundo. Posiblemente el único lag que va haber, es la carga de chunks... aunque eso ya es por el…",
+      "html": "<p>Servidor optimizado para no tener problemas al interactuar en el mundo. Posiblemente el único lag que va haber, es la carga de chunks... aunque eso ya es por el procesador de la pc que utilizo para hostear el servidor...</p>\n<p>El servidor ya tiene los homes. El problema radica en que, como esos chunks en ese nuevo servidor no están \"cargados\", no los puede teletansportar, deberían de ir hasta su home y volverlo a colocar o editarlo con relocate. Es mi consejo.</p>\n<p>El servidor tiene otras características, que, confiando en que a futuro siguan actualizando esos mods, se puedan mantener en el servidor. Pero esos cambios se los explicaré en otro momento.</p>\n<p>Caulquier problema (canal de Discord)</p>"
+    },
+    {
+      "id": "2025-03-17-re-haciendo-y-optimizando-cosita",
+      "date": "2025-03-17",
+      "year": "2025",
+      "month": "2025-03",
+      "title": "Re haciendo y optimizando cositas...",
+      "excerpt": "Debido a los problemas que han habido para anteriores jugadores con el lag, he decidido mover el servidor a uno de mods mas tecnicos y de optimizacion para ayud…",
+      "html": "<p>Debido a los problemas que han habido para anteriores jugadores con el lag, he decidido mover el servidor a uno de mods mas tecnicos y de optimizacion para ayudar a ese mismo tema del lag.</p>\n<p>Una desventaja que no me gusta es que no podré hacer los cambios que tenía propuestos antes para el servidor ya que el entorno de desarrollo es diferente, Pero prefiero priorizar la mejor experiencia vanilla con el menor problema de lag y la mejor estabilidad posible.</p>\n<p>Aparte, sabian que esos servidores de plugins rompen demasiado los mecanismos vanilla?</p>\n<p>Literalmente, rompen datapacks, comandos... y al final, no es lo que yo busco.</p>\n<p>Así que sí, esta es una BETA, no estan todas las dimensiones agregadas aún, lo ire haciendo poco a poco e incluso aprender a programar un datapack o mod para el mismo servidor. Ya que si quisiera agregar alguna que otra caracterrística.</p>\n<ul>\n<li>Temporalmente no hay contraseñas ni tampoco homes. Se agregarán más adelante.</li>\n</ul>"
+    },
+    {
+      "id": "2025-02-24-se-me-olvido",
+      "date": "2025-02-24",
+      "year": "2025",
+      "month": "2025-02",
+      "title": "ª se me olvidó.",
+      "excerpt": "El servidor ya estaba activo desde sábado al medio día Se aumento la ram a 6GB, a ver que pasa... se libero la cpu de otros procesos haber si eso ayuda un poco.",
+      "html": "<p>El servidor ya estaba activo desde sábado al medio día</p>\n<p>Se aumento la ram a 6GB, a ver que pasa... se libero la cpu de otros procesos haber si eso ayuda un poco.</p>"
+    },
+    {
+      "id": "2025-02-04-resumen-explicacion-de-las-noved",
+      "date": "2025-02-04",
+      "year": "2025",
+      "month": "2025-02",
+      "title": "RESUMEN + EXPLICACIÓN DE LAS NOVEDADES CONSTRUIDAS PARA BUILTECHRAFT",
+      "excerpt": "En este video explico mediante un breve resumen todo lo que he hecho para este servidor.",
+      "html": "<p>En este video explico mediante un breve resumen todo lo que he hecho para este servidor.</p>\n<div class=\"my-4 aspect-video w-full overflow-hidden rounded-lg border border-theme-1\"><iframe src=\"https://www.youtube.com/embed/eUJsiQjBEJo\" class=\"w-full h-full\" frameborder=\"0\" allowfullscreen loading=\"lazy\"></iframe></div>"
+    },
+    {
+      "id": "2025-02-03-mini-update-de-seguridad-another",
+      "date": "2025-02-03",
+      "year": "2025",
+      "month": "2025-02",
+      "title": "MINI UPDATE DE SEGURIDAD - ANOTHER LOCATION FIX",
+      "excerpt": "Sobre un bug antiguo Hace años ocurre un bug dentro del juego llamado \"Another Location\". Esto ocurre cuando un jugador del mismo nombre ya está en línea, pero…",
+      "html": "<p>Sobre un bug antiguo</p>\n<p>Hace años ocurre un bug dentro del juego llamado \"Another Location\".</p>\n<p>Esto ocurre cuando un jugador del mismo nombre ya está en línea, pero llega otro de una ubicación distinta o computadora. ¿Qué ocurre?</p>\n<p>Pues, asumiendo que el jugador de ese nombre, quién está dentro del servidor es el verdadero jugador, otro podría ser troll y sacarlo del servidor.</p>\n<p>Por milagro, tenemos el sistema de seguridad por contraseñas, lo cual impide que ahora no le hagan nada a tu progreso. Y así mismo, si un jugador de nombre x está en línea, si otro intenta entrar desde otra parte o computadora, y tiene el mismo nombre de ese jugador que está en línea. No podrá sacar al que ya está en línea ni tampoco dejará entrar al que intenta entrar con ese mismo nombre de usuario.</p>\n<p>Más adelante haré un video explicando todos los cambios hechos al servidor. Sé que es poco, pero esto me ayuda a resolver problemas sin depender de terceros (me gusta experimentar, sorry). Y eso que no saben lo que tengo planeado para más adelante...</p>"
+    },
+    {
+      "id": "2025-02-03-otra-vez-otra-mini-update-de-seg",
+      "date": "2025-02-03",
+      "year": "2025",
+      "month": "2025-02",
+      "title": "OTRA VEZ... OTRA MINI UPDATE DE SEGURIDAD",
+      "excerpt": "Se ha corregido un bug que contaba el tiempo faltante para que los usuarios colocaran su contraseña: En vez de ser por jugador, era para todos. Sigue siendo de…",
+      "html": "<ul>\n<li>Se ha corregido un bug que contaba el tiempo faltante para que los usuarios colocaran su contraseña: En vez de ser por jugador, era para todos. Sigue siendo de 60 segundos para todos.</li>\n<li>Hemos bajado de utilizar de 36... a 24... de 24 a 13... de 13 a 10 plugins solamente!! Sep, todo lo que ven en el servidor se ha logrado con pocas cosas y mucho ingenio</li>\n<li>Se ha removido la función de discord link, permite sincronizar los nombres de sus cuentas de juego con las del discord (no se veo utilidad alguna, al menos no por el momento).</li>\n<li>Se han ocultado comandos innecesarios.</li>\n<li>Retorno de mensaje de error cuando alguien intenta poner un comando que no \"existe\" o no debe de utilizar.</li>\n<li>Se ha reducido el lag al momento de intentar moverse y hacer tp al jugador en la misma posición en la que se desconectó la última vez cuando va hacer login. El jugador está en modo espectador por seguridad e impide que se mueva hasta que no ponga su contraseña.</li>\n<li>No se ha removido el lag.</li>\n</ul>\n<p>Dudas, ayuda o reportes &gt;&gt; (canal de Discord)</p>\n<p>Ip e info del servidor &gt;&gt; #│ip-server│</p>"
+    },
+    {
+      "id": "2025-02-02-mini-update-de-seguridad",
+      "date": "2025-02-02",
+      "year": "2025",
+      "month": "2025-02",
+      "title": "MINI UPDATE DE SEGURIDAD",
+      "excerpt": "Buenas noches mis estimados. Aquí trayéndoles noticias pequeñas sobre el servidor. Sobre sistema de logueo Se mejoró las condiciones de seguridad para cambiar c…",
+      "html": "<p>Buenas noches mis estimados.</p>\n<p>Aquí trayéndoles noticias pequeñas sobre el servidor.</p>\n<p><strong>Sobre sistema de logueo</strong></p>\n<ul>\n<li>Se mejoró las condiciones de seguridad para cambiar contraseñas mediante /changepass.</li>\n<li>Retorno de mensajes indicando los errores al momento de intentar cambiar la contraseña mediante /changepass.</li>\n<li>Se agregó la condición de seguridad <strong>last_password</strong>, esta impide que no se repita la contraseña que se utilizó anteriormente para evitar confusiones o repeticiones innecesarias. Pueden cambiarla si hacen el cambio de contraseña unas 2-3 veces.</li>\n<li>Se agregó tiempo de registro y logueo: Ahora tendrán 60 segundos para colocar su contraseña, de lo contrario, serán kickeados del servidor pero podrán volver a entrar. Recuerden ser rápidos</li>\n<li>Se agregó unos indicadores en el chat para ayudar a los jugadores si no saben que hacer o que poner al momento de ingresar al servidor/loguearse (se visualiza mejor en java que en bedrock).</li>\n</ul>\n<p><strong>Sobre los homes</strong></p>\n<p>Los homes ahora tendrán unas condiciones para sus nombres que eligan:</p>\n<ul>\n<li>Utilizar carácteres como números o letras o _.</li>\n<li>El nombre puede tener entre 4 hasta 20 carácteres.</li>\n<li>Los que ya tenían anteriormente nombres más largos o más cortos, no pasa nada que sigue funcionando.</li>\n</ul>\n<p><strong>Actualización de versión</strong></p>\n<ul>\n<li>Esperando la versión <strong>1.21.4</strong> del servidor que estoy utilizando... no es Spigot ni PaperMC o esos populares que piensan.</li>\n</ul>\n<p><strong>Sobre el lag</strong></p>\n<ul>\n<li>Estaba mirando unos bonitos hostings para mejorar el servidor, pero no hay plata gente..</li>\n<li>El lag no ha sido removido aún.</li>\n</ul>\n<p>Dudas, reportes o ayuda &gt;&gt; (canal de Discord)</p>\n<p>Ip del servidor &gt;&gt; #│ip-server│</p>"
+    },
+    {
+      "id": "2025-01-30-mini-update-de-seguridad",
+      "date": "2025-01-30",
+      "year": "2025",
+      "month": "2025-01",
+      "title": "MINI UPDATE DE SEGURIDAD",
+      "excerpt": "Buenos días mis estimados Se hicieron algunas modificaciones para la seguridad de contraseñas del servidor. El comando /changepass no cambiaba la contraseña cor…",
+      "html": "<p>Buenos días mis estimados</p>\n<p>Se hicieron algunas modificaciones para la seguridad de contraseñas del servidor.</p>\n<ul>\n<li>El comando /changepass no cambiaba la contraseña correctamente. Changepass tiene algunos defectos, pues esta en \"beta\" esa función. Se sigue trabajando para corregir esos detalles.</li>\n<li>Se agregaron más condiciones de seguridad para ayudar en caso que el jugador haga alguna bobada.</li>\n<li>El comando /login, en teoría, debe de indicarle al jugador que es lo que debe poner en el chat luego de poner la contraseña.</li>\n<li>El comando /register hace lo mismo para /login.</li>\n</ul>\n<p>Consejo para la vida. <strong>LEAN POR FAVOR.. LEAN!!!</strong></p>\n<p>Cualquier cosa, pueden reportarlo en &gt;&gt; (canal de Discord)</p>\n<p>Información y dirección IP del servidor &gt;&gt; #│ip-server│</p>\n<p>Así que meh, ahí vamos...</p>"
+    },
+    {
+      "id": "2025-01-16-mini-actualizacion-de-seguridad",
+      "date": "2025-01-16",
+      "year": "2025",
+      "month": "2025-01",
+      "title": "MINI ACTUALIZACIÓN DE SEGURIDAD",
+      "excerpt": "Se ha agregado algunas condiciones básicas para algunos comandos al momento de hacer /login o /register si es la primera vez para el jugador. Más adelante se co…",
+      "html": "<ul>\n<li>Se ha agregado algunas condiciones básicas para algunos comandos al momento de hacer /login o /register si es la primera vez para el jugador.</li>\n<li>Más adelante se corregira con otros comandos, con esto ya se puede defender.</li>\n<li>Comando para crear bots implementado (experimental).</li>\n</ul>\n<p>IP &gt;&gt; #│ip-server│</p>\n<p>AYUDA &gt;&gt; (canal de Discord)</p>\n<p>Los homes de DaiHappy ya fueron encontrados y ubicados.</p>"
+    },
+    {
+      "id": "2025-01-16-mini-update-de-seguridad",
+      "date": "2025-01-16",
+      "year": "2025",
+      "month": "2025-01",
+      "title": "MINI UPDATE DE SEGURIDAD",
+      "excerpt": "Buenas noches mis estimados... Hice una pequeña actualización que trae lo siguiente: La asignación de nuevos jugadores por whitelist se realizará desde la conso…",
+      "html": "<p>Buenas noches mis estimados...</p>\n<p>Hice una pequeña actualización que trae lo siguiente:</p>\n<ul>\n<li>La asignación de nuevos jugadores por whitelist se realizará desde la consola en discord</li>\n<li>Técnicamente, pueden guardar los homes normalmente.</li>\n</ul>\n<p>Se invita a los jugadores a leer muy bien el funcionamiento, cualquier duda en (canal de Discord)</p>\n<p>Información de IP &gt;&gt; #│ip-server│</p>\n<p>Próximamente intentaré hacer un video explicando los cambios actuales y para el futuro del servidor.</p>"
+    },
+    {
+      "id": "2025-01-14-servidor-actualizado-a-la-1-21-3",
+      "date": "2025-01-14",
+      "year": "2025",
+      "month": "2025-01",
+      "title": "SERVIDOR ACTUALIZADO A LA 1.21.3",
+      "excerpt": "Cualquier problema, pedir ayuda por (canal de Discord) Información de IP en #│ip-server│ Los homes de DayHappi, ya casi están listos",
+      "html": "<p>Cualquier problema, pedir ayuda por (canal de Discord)</p>\n<p>Información de IP en #│ip-server│</p>\n<p>Los homes de DayHappi, ya casi están listos</p>"
+    },
+    {
+      "id": "2025-01-11-no-me-he-rendido",
+      "date": "2025-01-11",
+      "year": "2025",
+      "month": "2025-01",
+      "title": "NO ME HE RENDIDO",
+      "excerpt": "Buenas tardes a todos Espero estén bien, como ya sabrán. Este es un servidor humilde que hace lo posible de mantenerse a flote. Ahora mismo, hice una humilde ac…",
+      "html": "<p>Buenas tardes a todos</p>\n<p>Espero estén bien, como ya sabrán.</p>\n<p>Este es un servidor humilde que hace lo posible de mantenerse a flote.</p>\n<p>Ahora mismo, hice una humilde actualización para agregar más cositas a futuro al servidor.</p>\n<p>Por el momento tenemos:</p>\n<ul>\n<li>Sistema de whitelist (ahora si o sí necesitan de mi permiso para poder entrar).</li>\n<li>Sistema de autentificación (No es lo mejor, pero permite impedir a los usuarios interactuar con el mundo al entrar, necesitan registrarse en el servidor con una contraseña para poder entrar)</li>\n<li>Sistema de homes (El plugin de EssentialsX es un asco, es kk, así que hice mi propio sistema de homes que gracias a Dios, está funcionando al menos para lo básico).</li>\n<li>Cambios a jugadores de bedorck (Antes entraban con su nombre de usuario iniciando con la raya al piso. Si quieren su inventario de regreso porque por solo una letra diferente o símbolo diferente a su nombre, cambia el guardado del progreso del jugador, me lo pueden pedir y se los doy).</li>\n</ul>\n<p>Intentaré hacer un video enseñando las novedades de esta pequeña actualización, pero seguramente útil porque ya me cansé de esos jugadores irrespetuosos y pendejos.</p>\n<p>Información de la ip en #│ip-server│</p>\n<p>Que tengan una bonita semana. Cualquier duda &gt;&gt; (canal de Discord)</p>"
+    }
+  ]
+}
