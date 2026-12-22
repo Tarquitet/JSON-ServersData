@@ -1,0 +1,114 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2023",
+  "items": [
+    {
+      "id": "2023-10-10-jugador-bedrock",
+      "date": "2023-10-10",
+      "year": "2023",
+      "month": "2023-10",
+      "title": "@Jugador Bedrock",
+      "excerpt": "CROSSOVER CON BEDROCK RETIRADO Ya no me importa bedrock. No tengo solucion para el problema con la ip. Me da igual los jugadores de bedorck ahora. Suerte encont…",
+      "html": "<p><strong>CROSSOVER CON BEDROCK RETIRADO</strong></p>\n<p>Ya no me importa bedrock. No tengo solucion para el problema con la ip. Me da igual los jugadores de bedorck ahora.</p>\n<p>Suerte encontrando otro server que no tenga tantos problemas como el mío y que sea más activo.</p>\n<p>Les doy la opcion de pasarse a ser jugadores de java y les ayudo a mover las cosas de su invesntario y progresos. Pero no prometo nada más. Bye.</p>"
+    },
+    {
+      "id": "2023-09-06-mantenimiento-al-servidor-mientr",
+      "date": "2023-09-06",
+      "year": "2023",
+      "month": "2023-09",
+      "title": "Mantenimiento al servidor mientras estudio... Zzz",
+      "excerpt": "No sé cuando vuelva el servidor, pero me preocupa la ip para los de bedorck. Así que intentaré solucionar el problema de paso.",
+      "html": "<p>No sé cuando vuelva el servidor, pero me preocupa la ip para los de bedorck.</p>\n<p>Así que intentaré solucionar el problema de paso.</p>"
+    },
+    {
+      "id": "2023-08-21-mini-mantenimiento-nuevos-plugin",
+      "date": "2023-08-21",
+      "year": "2023",
+      "month": "2023-08",
+      "title": "Mini mantenimiento - Nuevos plugins - Cambio de IP",
+      "excerpt": "Hola a todos! o a los pocos que quedan... :'D Estoy tratando de mejorar el servidor todo lo posible y más que todo con el tema del timed out (no deja conectar a…",
+      "html": "<p>Hola a todos! o a los pocos que quedan... :'D</p>\n<p>Estoy tratando de mejorar el servidor todo lo posible y más que todo con el tema del timed out (no deja conectar al jugador) y tambien con la ip.</p>\n<p>Se estará agregando una nueva ip para probar la conexión con el servidor, aunque ya son temas que salen de mis manos debido a que yo no controlo el router ni mucho menos la internet por fuera de mi casa. Esas limitaciones ya son por parte del proveedor :(</p>\n<p>Por otro lado, estoy tratando que los jugadores de bedorck puedan conectarse sin problemas ya que hace unos días tuve el reporte de que un jugador no podía conectarse, y en mis pruebas si pude conectarme desde bedrock. Así que... a volver a trabajar... vaya.</p>\n<p>Aparte que es para decirles que estaré probando esa nueva ip para que los jugadores de java y bedorck se puedan conectar son 1 sola ip, la misma será para el mapa web del servidor y así mismo, canales de voz desde discord al juego (eso significa que con un mod para los de java, podran hablar con los que esten en discord y viceversa).</p>\n<p>Que tengan un bonito día!</p>"
+    },
+    {
+      "id": "2023-07-12-intentandolo-de-nuevo-btc-update",
+      "date": "2023-07-12",
+      "year": "2023",
+      "month": "2023-07",
+      "title": "INTENTÁNDOLO DE NUEVO - ?BTC UPDATE¿ - PARTE 1",
+      "excerpt": "Una parte del trabajo que he estado realizando durante estos meses ha sido completado y agregado al servidor. Esto lo hacía en mis ratos libres una vez había ad…",
+      "html": "<p>Una parte del trabajo que he estado realizando durante estos meses ha sido completado y agregado al servidor. Esto lo hacía en mis ratos libres una vez había adelantado o terminado un trabajo de mi carrera.</p>\n<p><strong>Lo que se ha agregado es lo siguiente:</strong></p>\n<ol>\n<li>Cambio en los homes (No se garantiza la pérdida o mal posicionamiento del jugador, ya que estos datos fueron movidos uno a uno a mano de un plugin a otro).</li>\n<li>Intento de texture pack.</li>\n</ol>\n<p>2.1. Intento de nuevos rangos con texturas propias para java y bedrock (debe funcionar y cargar rápido, no pesa más de 5mb).</p>\n<ol>\n<li>Intento de items custom.</li>\n</ol>\n<p>3.1. Guarda 10 puntos de experiencia por si quieres almacenarla: Debes tomar una botella de cristal e ir a una mesa de encantamientos para hacer click derecho o bien, interactuar con la mesa.</p>\n<ol>\n<li>Los jugadores de bedrock podrán vincular su progreso a una de java o viceversa (sigue en fase beta, pero en teoría esta joya ). Comando <strong>/comounir</strong>.</li>\n<li>Intento de reducción de lag (se hace lo posible, muchachos... lo he intentado ).</li>\n<li>Intento de incremento de ram de 4 a 8gb.</li>\n<li>Solución temporal de ip en ⁠#│ip-server│</li>\n<li>Vinculación de cuentas de minecraft a discord.</li>\n</ol>"
+    },
+    {
+      "id": "2023-07-12-anuncio-del-servidor",
+      "date": "2023-07-12",
+      "year": "2023",
+      "month": "2023-07",
+      "title": "Anuncio del servidor",
+      "excerpt": "Posdata, el servidor aún no se va a actualizar a la 1.20",
+      "html": "<p>Posdata, el servidor aún no se va a actualizar a la 1.20</p>"
+    },
+    {
+      "id": "2023-06-25-builtechraft-smp-update-neoplugi",
+      "date": "2023-06-25",
+      "year": "2023",
+      "month": "2023-06",
+      "title": "Builtechraft SMP - Update >> Neoplugins & first custom objects - Parte 1",
+      "excerpt": "Ya estoy terminando de arreglar la ip por parte de los jugadores @Jugador Java , los de @Jugador Bedrock deben poder entrar sin problemas. En el canal #│ip-serv…",
+      "html": "<p>Ya estoy terminando de arreglar la ip por parte de los jugadores @Jugador Java , los de @Jugador Bedrock deben poder entrar sin problemas.</p>\n<p>En el canal #│ip-server│ Estarán las instrucciones de como entrar ya que se hizo unos ajustes para estas nuevas ips.</p>\n<p><strong>Por otro lado, quieren que actualice el servidor a la 1.20?</strong></p>\n<p>Puedo preparar todo para actualizarlo en unos días si es posible.</p>"
+    },
+    {
+      "id": "2023-04-11-una-disculpa-espero-que-la-esper",
+      "date": "2023-04-11",
+      "year": "2023",
+      "month": "2023-04",
+      "title": "UNA DISCULPA, ESPERO QUE LA ESPERA VALGA LA PENA...",
+      "excerpt": "Claramente pueden pensar que el servidor está muerto, para mí no lo está. Lo que he estado preparando es lo siguiente: Nuevos crafteos. Personalización única en…",
+      "html": "<p>Claramente pueden pensar que el servidor está muerto, para mí no lo está.</p>\n<p>Lo que he estado preparando es lo siguiente:</p>\n<ul>\n<li>Nuevos crafteos.</li>\n<li>Personalización única en el servidor con rangos con texturas compatibles entre minecraft java y bedrock.</li>\n<li>Rangos y tienda.</li>\n<li>Guardar XP por parte de los jugadores.</li>\n<li>Reducción de plugins.</li>\n<li>Cambio de IP para evitar lag.</li>\n<li>Pruebas de lag.</li>\n<li>Cambios manuales (escribir de un lado a otro) cada configuración del jugador como inventario, logros, homes, etc...</li>\n</ul>\n<p><em>||(los crafteos funcionaran sin depender de algún mod)||</em></p>\n<p>Y ahora, viene la parte más aburrida:</p>\n<ul>\n<li><strong>Mover cada home de cada jugador manualmente:</strong> Copiar y escribir las coordenadas de cada home por cada jugador conectado.</li>\n<li>Para los jugadores de @Jugador Bedrock se les dará un aviso para que entren a un servidor de pruebas con una IP por separado para que ejecuten un comando para mover sus homes de un plugin a otro... y eso es todo.</li>\n</ul>\n<p>Si eso funciona, puede ser que el servidor regrese rápido, de lo contrario, tendré que reescribir cada home de cada jugador de bedrock a mano y es algo muy tardado ya que son demasiados números.</p>\n<p><strong>Advertencia:</strong></p>\n<p>No se garantiza la posición correcta de la ultima vez que se conectó el jugador o de los homes. Solamente escribo lo que está guardado en el servidor por parte de los jugadores.</p>"
+    },
+    {
+      "id": "2023-03-29-anuncio-del-servidor",
+      "date": "2023-03-29",
+      "year": "2023",
+      "month": "2023-03",
+      "title": "Anuncio del servidor",
+      "excerpt": "Probando nuevos crafteos en mis ratos libres para el servidor (futura novedad)",
+      "html": "<p>Probando nuevos crafteos en mis ratos libres para el servidor (futura novedad)</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2023-03-29_1090835938961268798.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2023-02-09-se-viene",
+      "date": "2023-02-09",
+      "year": "2023",
+      "month": "2023-02",
+      "title": "SE VIENE...",
+      "excerpt": "He estado estas semanas adelantando poco a poco y cuando tengo tiempo libre algunas cositas para ir mejorando el survival, entre esas está la prueba de una nuev…",
+      "html": "<p>He estado estas semanas adelantando poco a poco y cuando tengo tiempo libre algunas cositas para ir mejorando el survival, entre esas está la prueba de una nueva IP, ya que me molesta que haya jugadores que no puedan conectarse.</p>\n<p>Pero no los culpo, es un problema de la empresa que me brinda la internet &gt;:c</p>"
+    },
+    {
+      "id": "2023-01-24-advertencia-bedrock",
+      "date": "2023-01-24",
+      "year": "2023",
+      "month": "2023-01",
+      "title": "ADVERTENCIA BEDROCK",
+      "excerpt": "¡AL FIN! Y después de varios días se logró detectar el fallo de la conexión al servidor. Posiblemente se haga algún cambio de ip y que el servidor este apagado…",
+      "html": "<p>¡AL FIN! Y después de varios días se logró detectar el fallo de la conexión al servidor.</p>\n<p>Posiblemente se haga algún cambio de ip y que el servidor este apagado por algún tiempo mientras se hacen pruebas hasta solucionar el problema.</p>\n<p>Cualquier caso, se estará reportando por acá.</p>\n<p>Cualquier problema, pueden contactar a en (canal de Discord)</p>"
+    },
+    {
+      "id": "2023-01-07-servidor-abierto",
+      "date": "2023-01-07",
+      "year": "2023",
+      "month": "2023-01",
+      "title": "SERVIDOR ABIERTO",
+      "excerpt": "Solucionado el problema de kickeos a jugadores externos: No podían permanecer mucho tiempo en el servidor. Copia de seguridad de la 1.19.2. Preparando servidor…",
+      "html": "<ul>\n<li>Solucionado el problema de kickeos a jugadores externos: No podían permanecer mucho tiempo en el servidor.</li>\n<li>Copia de seguridad de la <strong>1.19.2</strong>.</li>\n<li>Preparando servidor para la <strong>1.19.3</strong>.</li>\n</ul>\n<p><strong>Problemas pendientes de solucionar:</strong></p>\n<ul>\n<li>Lag masivo a jugadores externos: Hay algo de lag al momento de interactuar en el mundo, pero ya no expulsa a los jugadores de otras regiones/países.</li>\n</ul>\n<p>Cualquier duda o problema, contactar a en (canal de Discord)</p>"
+    },
+    {
+      "id": "2023-01-06-anuncio-del-servidor",
+      "date": "2023-01-06",
+      "year": "2023",
+      "month": "2023-01",
+      "title": "Anuncio del servidor",
+      "excerpt": "Servidor cerrado temporalmente mientras se soluciona problemas de kickeo + timed out",
+      "html": "<p>Servidor cerrado temporalmente mientras se soluciona problemas de kickeo + timed out</p>"
+    }
+  ]
+}
