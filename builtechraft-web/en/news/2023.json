@@ -1,0 +1,114 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2023",
+  "items": [
+    {
+      "id": "2023-10-10-jugador-bedrock",
+      "date": "2023-10-10",
+      "year": "2023",
+      "month": "2023-10",
+      "title": "@Jugador Bedrock",
+      "excerpt": "BEDROCK CROSSPLAY REMOVED I no longer care about Bedrock. I have no solution for the IP issue. Good luck finding another server that doesn't have as many issues…",
+      "html": "<p><strong>BEDROCK CROSSPLAY REMOVED</strong></p>\n<p>I no longer care about Bedrock. I have no solution for the IP issue.</p>\n<p>Good luck finding another server that doesn't have as many issues as mine and is more active.</p>\n<p>I'm giving you the option to switch to Java, and I'll help move your inventory and progress over. Can't promise anything else. Bye.</p>"
+    },
+    {
+      "id": "2023-09-06-server-maintenance-while-i-study",
+      "date": "2023-09-06",
+      "year": "2023",
+      "month": "2023-09",
+      "title": "Server maintenance while I study... Zzz",
+      "excerpt": "Not sure when the server will be back, but I'm worried about the IP for Bedrock players. I'll try to fix that issue along the way.",
+      "html": "<p>Not sure when the server will be back, but I'm worried about the IP for Bedrock players.</p>\n<p>I'll try to fix that issue along the way.</p>"
+    },
+    {
+      "id": "2023-08-21-mini-maintenance-new-plugins-ip-",
+      "date": "2023-08-21",
+      "year": "2023",
+      "month": "2023-08",
+      "title": "Mini maintenance - New plugins - IP change",
+      "excerpt": "Hello everyone! Or the few who are still around... :'D I'm trying to improve the server as much as possible, especially regarding the timed out issue (not letti…",
+      "html": "<p>Hello everyone! Or the few who are still around... :'D</p>\n<p>I'm trying to improve the server as much as possible, especially regarding the timed out issue (not letting players connect) and the IP.</p>\n<p>A new IP will be added to test server connections, though some of these issues are out of my hands since I don't control the router or the internet outside my house—those limitations are on the ISP's side :(</p>\n<p>On the other hand, I'm trying to get Bedrock players connecting smoothly since someone reported not being able to join a few days ago, even though it worked in my own tests. So... back to work.</p>\n<p>I'm also testing this new single IP so both Java and Bedrock players can connect with the same address, which will also be used for the server's web map and Discord-to-game voice channels (meaning Java players with a mod will be able to talk to people on Discord and vice versa).</p>\n<p>Have a great day!</p>"
+    },
+    {
+      "id": "2023-07-12-trying-again-btc-update-part-1",
+      "date": "2023-07-12",
+      "year": "2023",
+      "month": "2023-07",
+      "title": "TRYING AGAIN - ?BTC UPDATE¿ - PART 1",
+      "excerpt": "Part of the work I've been doing over the past few months is now complete and added to the server. I worked on this in my free time between university assignmen…",
+      "html": "<p>Part of the work I've been doing over the past few months is now complete and added to the server. I worked on this in my free time between university assignments.</p>\n<p><strong>Here is what was added:</strong></p>\n<ol>\n<li>Homes migration (no guarantees against lost or misplaced homes, as these were moved manually one by one from one plugin to another).</li>\n<li>Resource pack attempt.</li>\n</ol>\n<p>2.1. New ranks with custom textures for Java and Bedrock (should load fast, under 5MB).</p>\n<ol>\n<li>Custom items attempt.</li>\n</ol>\n<p>3.1. Store 10 XP points: take a glass bottle and right-click/interact with an enchanting table.</p>\n<ol>\n<li>Bedrock players can now link their progress to a Java account or vice versa (still in beta, but works great in theory). Command: <strong>/comounir</strong>.</li>\n<li>Lag reduction attempt (doing my best, guys... I've tried).</li>\n<li>RAM upgrade attempt from 4GB to 8GB.</li>\n<li>Temporary IP fix in #│ip-server│.</li>\n<li>Minecraft-to-Discord account linking.</li>\n</ol>"
+    },
+    {
+      "id": "2023-07-12-server-announcement",
+      "date": "2023-07-12",
+      "year": "2023",
+      "month": "2023-07",
+      "title": "Server Announcement",
+      "excerpt": "PS: The server is not updating to 1.20 just yet.",
+      "html": "<p>PS: The server is not updating to 1.20 just yet.</p>"
+    },
+    {
+      "id": "2023-06-25-builtechraft-smp-update-neoplugi",
+      "date": "2023-06-25",
+      "year": "2023",
+      "month": "2023-06",
+      "title": "Builtechraft SMP - Update >> Neoplugins & first custom objects - Part 1",
+      "excerpt": "I'm almost done fixing the IP for @Jugador Java players; @Jugador Bedrock players should be able to join without issues. Check #│ip-server│ for instructions on…",
+      "html": "<p>I'm almost done fixing the IP for @Jugador Java players; @Jugador Bedrock players should be able to join without issues.</p>\n<p>Check #│ip-server│ for instructions on how to join since a few adjustments were made for these new IPs.</p>\n<p><strong>On another note, do you want me to update the server to 1.20?</strong></p>\n<p>I can prepare everything to update it in a few days if possible.</p>"
+    },
+    {
+      "id": "2023-04-11-an-apology-i-hope-the-wait-is-wo",
+      "date": "2023-04-11",
+      "year": "2023",
+      "month": "2023-04",
+      "title": "AN APOLOGY, I HOPE THE WAIT IS WORTH IT...",
+      "excerpt": "You might think the server is dead, but to me it isn't. Here is what I've been preparing: New crafting recipes. Unique server customization with textured ranks…",
+      "html": "<p>You might think the server is dead, but to me it isn't.</p>\n<p>Here is what I've been preparing:</p>\n<ul>\n<li>New crafting recipes.</li>\n<li>Unique server customization with textured ranks compatible with both Java and Bedrock.</li>\n<li>Ranks and shop.</li>\n<li>XP storage for players.</li>\n<li>Fewer plugins.</li>\n<li>IP change to reduce lag.</li>\n<li>Lag testing.</li>\n<li>Manual migration of player data (inventory, advancements, homes, etc.).</li>\n</ul>\n<p><em>||(crafting recipes will work without needing any mods)||</em></p>\n<p>And now comes the boring part:</p>\n<ul>\n<li><strong>Manually moving every player's homes:</strong> copying and typing out the coordinates for each player's homes.</li>\n<li>@Jugador Bedrock players will be notified to join a separate test server IP to run a command that transfers their homes from one plugin to another... and that's it.</li>\n</ul>\n<p>If that works, the server could be back quickly; otherwise, I'll have to manually rewrite every Bedrock player's homes, which takes a long time since there are so many numbers.</p>\n<p><strong>Warning:</strong></p>\n<p>Exact last logout positions or home coordinates are not guaranteed. I am only copying what is currently saved on the server.</p>"
+    },
+    {
+      "id": "2023-03-29-server-announcement",
+      "date": "2023-03-29",
+      "year": "2023",
+      "month": "2023-03",
+      "title": "Server Announcement",
+      "excerpt": "Testing new crafting recipes for the server in my free time (upcoming feature).",
+      "html": "<p>Testing new crafting recipes for the server in my free time (upcoming feature).</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2023-03-29_1090835938961268798.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2023-02-09-it-s-coming",
+      "date": "2023-02-09",
+      "year": "2023",
+      "month": "2023-02",
+      "title": "IT'S COMING...",
+      "excerpt": "Over the past few weeks I've been gradually working in my free time on a few things to improve Survival, including testing a new IP since it bothers me that som…",
+      "html": "<p>Over the past few weeks I've been gradually working in my free time on a few things to improve Survival, including testing a new IP since it bothers me that some players can't connect.</p>\n<p>I don't blame them though—it's an issue with my ISP &gt;:c</p>"
+    },
+    {
+      "id": "2023-01-24-bedrock-warning",
+      "date": "2023-01-24",
+      "year": "2023",
+      "month": "2023-01",
+      "title": "BEDROCK WARNING",
+      "excerpt": "FINALLY! After several days, we managed to identify the server connection issue. There may be an IP change and the server might be offline for a while during te…",
+      "html": "<p>FINALLY! After several days, we managed to identify the server connection issue.</p>\n<p>There may be an IP change and the server might be offline for a while during testing until the problem is resolved.</p>\n<p>Any updates will be posted here.</p>\n<p>For any issues, you can reach out in (Discord channel).</p>"
+    },
+    {
+      "id": "2023-01-07-server-open",
+      "date": "2023-01-07",
+      "year": "2023",
+      "month": "2023-01",
+      "title": "SERVER OPEN",
+      "excerpt": "Fixed the issue where external players were getting kicked and couldn't stay online for long. 1.19.2 backup created. Preparing the server for 1.19.3. Pending is…",
+      "html": "<ul>\n<li>Fixed the issue where external players were getting kicked and couldn't stay online for long.</li>\n<li><strong>1.19.2</strong> backup created.</li>\n<li>Preparing the server for <strong>1.19.3</strong>.</li>\n</ul>\n<p><strong>Pending issues to fix:</strong></p>\n<ul>\n<li>Heavy lag for external players: there's still some lag when interacting with the world, though players from other regions/countries are no longer being kicked.</li>\n</ul>\n<p>For any questions or issues, reach out in (Discord channel).</p>"
+    },
+    {
+      "id": "2023-01-06-server-announcement",
+      "date": "2023-01-06",
+      "year": "2023",
+      "month": "2023-01",
+      "title": "Server Announcement",
+      "excerpt": "Server temporarily closed while fixing kick + timed out issues.",
+      "html": "<p>Server temporarily closed while fixing kick + timed out issues.</p>"
+    }
+  ]
+}
