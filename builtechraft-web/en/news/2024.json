@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2024",
+  "items": [
+    {
+      "id": "2024-11-11-server-announcement",
+      "date": "2024-11-11",
+      "year": "2024",
+      "month": "2024-11",
+      "title": "Server Announcement",
+      "excerpt": "Due to a stupid attack by some random users + someone impersonating my account via non-premium access, I will be implementing a temporary whitelist by linking D…",
+      "html": "<p>Due to a stupid attack by some random users + someone impersonating my account via non-premium access, I will be implementing a temporary whitelist by linking Discord accounts to in-game accounts through this server. I didn't want to do this, but they forced my hand.</p>\n<p>So yes, being in the Discord server will be mandatory, and players will only be able to join using a login command.</p>\n<p>We'll start with classic user-chosen passwords, and later I may assign passwords per account.</p>\n<p>Bedrock will be temporarily excluded while these two systems are tested.</p>\n<p>If things get worse, I'll have no choice but to make the server premium-only.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2024-11-11_1305719367295828051.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2024-09-13-get-ready-for-the-laaagggg",
+      "date": "2024-09-13",
+      "year": "2024",
+      "month": "2024-09",
+      "title": "GET READY FOR THE LAAAGGGG!!!!",
+      "excerpt": "I opened the server again in case anyone wants to hop on. Bedrock is back with the classic lag as usual. I'll look into improving the server soon... More upcomi…",
+      "html": "<p>I opened the server again in case anyone wants to hop on.</p>\n<p>Bedrock is back with the classic lag as usual.</p>\n<p>I'll look into improving the server soon...</p>\n<p>More upcoming news and improvements later. Enjoy!</p>"
+    },
+    {
+      "id": "2024-06-07-hello-again",
+      "date": "2024-06-07",
+      "year": "2024",
+      "month": "2024-06",
+      "title": "HELLO AGAIN?",
+      "excerpt": "Hello to the folks still alive in this half-dead server! I've been away dealing with life stuff, but whenever I have free time I dedicate it to preparing new th…",
+      "html": "<p>Hello to the folks still alive in this half-dead server!</p>\n<p>I've been away dealing with life stuff, but whenever I have free time I dedicate it to preparing new things for the server—focused on vanilla-friendly, slightly customized gameplay.</p>\n<p>This humble server will be back online as soon as I fix a few IP issues (a classic). Remember Builtechraft is a humble project aiming to build an epic world; I don't mind if we're a tiny community, I'm not letting my dream die that easily.</p>\n<p>Once the server is up and running, I'll gradually add improvements aimed at:</p>\n<ul>\n<li>A DECENT, WORKING IP.</li>\n<li>Reducing wait times for server updates.</li>\n<li>Fewer plugins, more content.</li>\n<li>Giant building ideas to fill the world with builds.</li>\n<li>Testing new features, which could include:</li>\n</ul>\n<ol>\n<li>||Decorative blocks.||</li>\n<li>||Custom nicknames.||</li>\n<li>||A more vanilla, less OP teleport system.||</li>\n<li>||Bots or players spawned via commands.||</li>\n<li>||Username-based whitelist system.||</li>\n<li>||Custom armor stands.||</li>\n<li>||Not sure about NPCs... don't know what purpose to give them (likely scrapped).||</li>\n<li>||Improved, customized nametags.||</li>\n<li>||Emojis in chat, books, signs, item names, etc.||</li>\n</ol>\n<p>And the list goes on.</p>"
+    }
+  ]
+}
