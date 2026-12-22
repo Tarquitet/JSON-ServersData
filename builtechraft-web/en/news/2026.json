@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:46:08.677Z",
+  "updatedAt": "2026-12-22T22:55:33.785Z",
   "year": "2026",
   "items": [
     {
@@ -216,7 +216,7 @@
       "month": "2026-06",
       "title": "Server Announcement",
       "excerpt": "Extra: Enjoy the World Cup. I'm not really into football, but hope you all enjoy it!",
-      "html": "<p>Extra: Enjoy the World Cup. I'm not really into football, but hope you all enjoy it!</p>"
+      "html": "<p>Extra: Enjoy the World Cup. I'm not really into football, but hope you all enjoy it!</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-06-11_1514703971888009247.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
     },
     {
       "id": "2026-06-10-minor-internal-server-changes-ha",
@@ -252,7 +252,7 @@
       "month": "2026-06",
       "title": "Server Announcement",
       "excerpt": "Adjusted so the time displays in each user's local timezone.",
-      "html": "<p>Adjusted so the time displays in each user's local timezone.</p>"
+      "html": "<p>Adjusted so the time displays in each user's local timezone.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-06-04_1512296268536483960.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
     },
     {
       "id": "2026-05-27-not-so-new-news",
