@@ -30,6 +30,36 @@
     "Categoria": "Funcionalidad"
   },
   {
+    "Name": "BlueMap",
+    "Desc": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/swbUV1cr/b9a17ab8c850046101a47e62037225c9b007a2ca_96.webp",
+    "Url": "https://modrinth.com/project/bluemap",
+    "Id": "swbUV1cr",
+    "Contenido": "Plugin",
+    "Categoria": "Mapa Web"
+  },
+  {
+    "Name": "BlueMap Banners",
+    "Desc": "Adds banners to BlueMap when players place banners in game.",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/rx2aSILw/0d85f96287fbcbe49d5d012f6554dc4c17d3f757.png",
+    "Url": "https://modrinth.com/project/bluemap-banners",
+    "Id": "rx2aSILw",
+    "Contenido": "Mod",
+    "Categoria": "Mapa Web"
+  },
+  {
+    "Name": "Bookshelf Inspector",
+    "Desc": "Easily tell which books are in your Chiseled Bookshelf by just looking at it! 🕵🏻",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/hI6pAf86/9f58c96af0225ac873df0dcc853b40c6aa7e7d2b_96.webp",
+    "Url": "https://modrinth.com/project/gm4-bookshelf-inspector",
+    "Id": "hI6pAf86",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
     "Name": "Carpet",
     "Desc": "Take full control over your vanilla game",
     "Type": "AMBOS",
@@ -160,6 +190,26 @@
     "Categoria": "Funcionalidad"
   },
   {
+    "Name": "Percy's Display Kit",
+    "Desc": "Immersive and intuitive tools to display your items! (Realms Compatible)",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/cNYh7jUk/c8ce27ec086cab1a2a2758502af1e087fec472cd.png",
+    "Url": "https://modrinth.com/project/percys-display-kit",
+    "Id": "cNYh7jUk",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
+    "Name": "Percy's Locator Kit",
+    "Desc": "Personalise your Waypoint Icon! (Realms Compatible)",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/ORzF3s2Q/3519a2cd54b28eaf3f8106ff3bccd59ca10836d7.png",
+    "Url": "https://modrinth.com/project/percys-locator-kit",
+    "Id": "ORzF3s2Q",
+    "Contenido": "Datapack",
+    "Categoria": "Funcionalidad"
+  },
+  {
     "Name": "Percy's Sewing Kit",
     "Desc": "An immersive datapack to get custom Items, Armor and Elytra! (Realms Compatible)",
     "Type": "AMBOS",
@@ -170,6 +220,16 @@
     "Categoria": "Funcionalidad"
   },
   {
+    "Name": "Servux",
+    "Desc": "Servux is a server-side mod that provides support for some client-side mods, such as sending structure bounding boxes for MiniHUD",
+    "Type": "AMBOS",
+    "Icon": "https://cdn.modrinth.com/data/zQhsx8KF/57cebce8838ddc7b27b46eb98abd7f2fb0b87105_96.webp",
+    "Url": "https://modrinth.com/project/servux",
+    "Id": "zQhsx8KF",
+    "Contenido": "Mod",
+    "Categoria": "Optimizacion"
+  },
+  {
     "Name": "Skull [Portable]",
     "Desc": "Obtain and Customize Player Heads in Survival!",
     "Type": "AMBOS",
@@ -178,5 +238,15 @@
     "Id": "x5rDcrvh",
     "Contenido": "Datapack",
     "Categoria": "Funcionalidad"
+  },
+  {
+    "Name": "WorldEdit",
+    "Desc": "A Minecraft Map Editor... that runs in-game!\nWith selections, schematics, copy and paste, brushes, and scripting.\nUse it in creative, or use it temporarily in survival.",
+    "Type": "CREATIVO",
+    "Icon": "https://cdn.modrinth.com/data/1u6JkXh5/30698991048ced77e60c4e8284007d3782f2e6a3_96.webp",
+    "Url": "https://modrinth.com/project/worldedit",
+    "Id": "1u6JkXh5",
+    "Contenido": "Plugin",
+    "Categoria": "Construcción"
   }
 ]
