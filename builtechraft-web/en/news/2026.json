@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "updatedAt": "2026-12-22T22:46:08.677Z",
   "year": "2026",
   "items": [
+    {
+      "id": "2026-12-22-yearly-news-archive-unified-sync",
+      "date": "2026-12-22",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "Yearly news archive, unified sync, and web improvements",
+      "excerpt": "All of today's changes to the web app, historical archive, and publishing scripts are now live to test the full caching, commit, and notification flow. News arc…",
+      "html": "<p>All of today's changes to the web app, historical archive, and publishing scripts are now live to test the full caching, commit, and notification flow.</p>\n<ul>\n<li>News archive split by year (2021–2026) with an index.json in ES and EN, keeping past history accessible.</li>\n<li>Astro news UI (News.astro and sheetsClient.js) updated to load the index and latest year first, fetching older years on demand with session caching.</li>\n<li>Discord historical archive migrated with local images stored in news-images/ and served via jsDelivr.</li>\n<li>Google Docs publisher (Code.gs) with incremental merge by date and title, inline pasted image extraction, and single batch commits (Git Data API).</li>\n<li>Google Sheets sync (api.gs) unified into a single batch commit for config, players, staff, mods, roadmap, and rules, with automatic jsDelivr cache purging.</li>\n<li>CDN propagation check before triggering the Discord webhook notification.</li>\n</ul>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-12-22_1797979551972_1.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-12-22_1797979552520_2.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
     {
       "id": "2026-12-21-miembro-btc",
       "date": "2026-12-21",

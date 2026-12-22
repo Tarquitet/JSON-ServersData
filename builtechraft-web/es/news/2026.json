@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "updatedAt": "2026-12-22T22:46:08.677Z",
   "year": "2026",
   "items": [
+    {
+      "id": "2026-12-22-nuevo-archivo-de-noticias-por-an",
+      "date": "2026-12-22",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "Nuevo archivo de noticias por año, sincronización unificada y mejoras en la web",
+      "excerpt": "Ya están activos todos los cambios de hoy en la web, el archivo histórico y los scripts de publicación para probar el flujo completo de caché, commits y avisos.…",
+      "html": "<p>Ya están activos todos los cambios de hoy en la web, el archivo histórico y los scripts de publicación para probar el flujo completo de caché, commits y avisos.</p>\n<ul>\n<li>Archivo de noticias modularizado por año (2021–2026) con index.json en ES y EN, manteniendo el historial anterior accesible.</li>\n<li>Interfaz de noticias en Astro (News.astro y sheetsClient.js) actualizada para cargar primero el índice y el año reciente, trayendo años anteriores bajo demanda con caché en sesión.</li>\n<li>Migración del archivo histórico de Discord con imágenes locales alojadas en news-images/ y servidas vía jsDelivr.</li>\n<li>Motor de publicación en Google Docs (Code.gs) con fusión incremental por fecha y título, extracción de imágenes pegadas y commit único por lotes (Git Data API).</li>\n<li>Sincronización desde Google Sheets (api.gs) unificada en un solo commit por lotes para config, players, staff, mods, roadmap y reglas, con purga automática de caché en jsDelivr.</li>\n<li>Verificación de propagación en CDN antes de disparar el aviso por webhook a Discord.</li>\n</ul>"
+    },
     {
       "id": "2026-12-21-miembro-btc",
       "date": "2026-12-21",
