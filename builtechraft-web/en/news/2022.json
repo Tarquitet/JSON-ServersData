@@ -1,0 +1,708 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2022",
+  "items": [
+    {
+      "id": "2022-12-31-server-announcement",
+      "date": "2022-12-31",
+      "year": "2022",
+      "month": "2022-12",
+      "title": "Server Announcement",
+      "excerpt": "The server will be temporarily closed for maintenance. Also, belated Merry Christmas and early Happy New Year!",
+      "html": "<p>The server will be temporarily closed for maintenance. Also, belated Merry Christmas and early Happy New Year!</p>"
+    },
+    {
+      "id": "2022-12-09-minecraft-1-19-3",
+      "date": "2022-12-09",
+      "year": "2022",
+      "month": "2022-12",
+      "title": "MINECRAFT 1.19.3",
+      "excerpt": "This version came out just a few days ago and brings some changes to the game, including changes on the server side. We'll have to wait at least 1 week to get s…",
+      "html": "<p>This version came out just a few days ago and brings some changes to the game, including changes on the server side.</p>\n<p>We'll have to wait at least <strong>1 week</strong> to get <strong>stable</strong> updates for the server and the plugins currently in use.</p>\n<p>On the other hand, both Java players on 1.19.3 and Bedrock players on the latest versions for their platform should already be able to connect without any issues.</p>\n<p>Any updates regarding the server will be posted here.</p>\n<p>Happy December!</p>"
+    },
+    {
+      "id": "2022-11-24-server-announcement",
+      "date": "2022-11-24",
+      "year": "2022",
+      "month": "2022-11",
+      "title": "Server Announcement",
+      "excerpt": "Please post your usernames in #│chat-general│—a whitelist has been enabled for players who want to join. Make sure to state whether you are premium or non-premi…",
+      "html": "<p>Please post your usernames in #│chat-general│—a whitelist has been enabled for players who want to join.</p>\n<ul>\n<li>Make sure to state whether you are premium or non-premium.</li>\n<li>If you're on Bedrock, include <code>_</code> at the beginning of your username.</li>\n</ul>"
+    },
+    {
+      "id": "2022-10-27-server-announcement",
+      "date": "2022-10-27",
+      "year": "2022",
+      "month": "2022-10",
+      "title": "Server Announcement",
+      "excerpt": "If anyone wants to stick around to build or explore game mechanics, go right ahead. If you don't want to stay anymore, you're free to leave. Just remember this…",
+      "html": "<p>If anyone wants to stick around to build or explore game mechanics, go right ahead.</p>\n<p>If you don't want to stay anymore, you're free to leave. Just remember this happens on every server—I know from experience on several servers I've played on.</p>"
+    },
+    {
+      "id": "2022-10-27-why-didn-t-the-server-come-back-",
+      "date": "2022-10-27",
+      "year": "2022",
+      "month": "2022-10",
+      "title": "Why didn't the server come back to life when it had \"a lot of people\"?",
+      "excerpt": "Simple... lack of creativity, and very few appreciated what was being offered.",
+      "html": "<p>Simple... lack of creativity, and very few appreciated what was being offered.</p>"
+    },
+    {
+      "id": "2022-09-29-server-temporarily-closed-due-to",
+      "date": "2022-09-29",
+      "year": "2022",
+      "month": "2022-09",
+      "title": "SERVER TEMPORARILY CLOSED DUE TO MALWARE",
+      "excerpt": "Reports have surfaced in server and plugin communities about malware going around. I will likely have to reinstall everything as a precaution. HOWEVER, neither…",
+      "html": "<p>Reports have surfaced in server and plugin communities about malware going around. I will likely have to reinstall everything as a precaution. HOWEVER, neither the world nor player progress will be lost.</p>"
+    },
+    {
+      "id": "2022-09-18-new-channels-added-discord-chann",
+      "date": "2022-09-18",
+      "year": "2022",
+      "month": "2022-09",
+      "title": "New channels added: (Discord channel) (Discord channel)",
+      "excerpt": "You can talk about topics other than just the Minecraft server or Minecraft itself, since let's be honest, it can get repetitive. I'm trusting you all not to do…",
+      "html": "<p>You can talk about topics other than just the Minecraft server or Minecraft itself, since let's be honest, it can get repetitive.</p>\n<p>I'm trusting you all not to do anything crazy in those channels.</p>"
+    },
+    {
+      "id": "2022-08-31-changes-to-teleports-and-homes",
+      "date": "2022-08-31",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "CHANGES TO TELEPORTS AND HOMES",
+      "excerpt": "Players who have homes set: please visit each home and write down its coordinates. You have a limited time to save your home coordinates; further notices will b…",
+      "html": "<p>Players who have homes set: please visit each home and write down its coordinates.</p>\n<p>You have a limited time to save your home coordinates; further notices will be posted here.</p>\n<p>There will be no going back after the next announcement regarding <em>teleports and homes</em>.</p>\n<p><em>PS: Teleports and homes are not being removed, just adjusted to be better balanced.</em></p>\n<p><em>You can start saving them today.</em></p>\n<p><strong>SERVER IP:</strong> #│ip-server│</p>\n<p>If you need help, reach out via (Discord channel).</p>"
+    },
+    {
+      "id": "2022-08-15-creating-server-backup",
+      "date": "2022-08-15",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "Creating server backup",
+      "excerpt": "Backup + server updates + Windows update (ugh)",
+      "html": "<p>Backup + server updates + Windows update (ugh)</p>"
+    },
+    {
+      "id": "2022-08-13-the-server-is-updating-to-versio",
+      "date": "2022-08-13",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "The server is updating to version 1.19.2",
+      "excerpt": "Testing on a separate server confirmed compatibility with 1.18.2 / 1.19 / 1.19.1.",
+      "html": "<ul>\n<li>Testing on a separate server confirmed compatibility with 1.18.2 / 1.19 / 1.19.1.</li>\n</ul>"
+    },
+    {
+      "id": "2022-08-13-mojang-announcements",
+      "date": "2022-08-13",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "MOJANG ANNOUNCEMENTS",
+      "excerpt": "Everyone can now receive notifications from the official Minecraft Discord server for every new update for @Jugador Java and @Jugador Bedrock. (Discord channel)…",
+      "html": "<ul>\n<li>Everyone can now receive notifications from the official Minecraft Discord server for every new update for @Jugador Java and @Jugador Bedrock.</li>\n</ul>\n<p>(Discord channel)</p>\n<p>(Discord channel)</p>"
+    },
+    {
+      "id": "2022-08-13-mini-update",
+      "date": "2022-08-13",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "Mini update",
+      "excerpt": "Fixed Some plugins were not updated properly. Classic console open (sometimes causes lag, capped at 512MB RAM). RAM increased from 512MB to 6GB. Server updated…",
+      "html": "<p><strong>Fixed</strong></p>\n<ul>\n<li>Some plugins were not updated properly.</li>\n<li>Classic console open (sometimes causes lag, capped at 512MB RAM).</li>\n<li>RAM increased from 512MB to 6GB.</li>\n<li>Server updated to PAPER 1.19.2-R0.1-SNAPSHOT.</li>\n<li>Upgraded Java JDK from 17.0.1 to 17.0.2.</li>\n</ul>\n<p><strong>Extra</strong></p>\n<ul>\n<li>1.18.2 backup saved in case of emergency.</li>\n</ul>"
+    },
+    {
+      "id": "2022-08-13-test-server-status",
+      "date": "2022-08-13",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "Test: Server Status",
+      "excerpt": "The MC status bot will report server activity every 10 minutes, including: Online/offline status. Player count.",
+      "html": "<ul>\n<li>The <strong>MC status</strong> bot will report server activity every 10 minutes, including:</li>\n<li>Online/offline status.</li>\n<li>Player count.</li>\n</ul>"
+    },
+    {
+      "id": "2022-08-10-minor-server-changes",
+      "date": "2022-08-10",
+      "year": "2022",
+      "month": "2022-08",
+      "title": "MINOR SERVER CHANGES",
+      "excerpt": "Removed tablist decorations, scoreboard, teams, nicknames/tags, MOTD, and welcome message. Ranks have been removed. All server permissions will be reworked. Min…",
+      "html": "<ul>\n<li>Removed tablist decorations, scoreboard, teams, nicknames/tags, MOTD, and welcome message.</li>\n<li>Ranks have been removed. All server permissions will be reworked.</li>\n<li>Minor changes to mob spawning (more adjustments may follow).</li>\n</ul>\n<p><strong>Coming soon:</strong></p>\n<p>||- Creating a <em>Survival Test</em> copy of the server to test lag, new versions, plugins, and farms before rolling them out to the main server.||</p>"
+    },
+    {
+      "id": "2022-07-22-jugador-java",
+      "date": "2022-07-22",
+      "year": "2022",
+      "month": "2022-07",
+      "title": "@Jugador Java",
+      "excerpt": "I made a Fabric modpack containing several mods that get higher FPS than OptiFine. You can still use some OptiFine-dependent resource packs, though a few mods m…",
+      "html": "<p><a href=\"https://www.curseforge.com/minecraft/modpacks/g-o-u-g-good-optimize-util-mods-for-your-game\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.curseforge.com/minecraft/modpacks/g-o-u-g-good-optimize-util-mods-for-your-game</a></p>\n<p>I made a Fabric modpack containing several mods that get higher FPS than OptiFine. You can still use some OptiFine-dependent resource packs, though a few mods may prevent them from displaying properly.</p>\n<p>This modpack is focused on players looking to boost their FPS.</p>"
+    },
+    {
+      "id": "2022-07-16-minecraft-bedrock-ui-on-java-pc",
+      "date": "2022-07-16",
+      "year": "2022",
+      "month": "2022-07",
+      "title": "Minecraft Bedrock UI on Java PC",
+      "excerpt": "This mod modifies the game's interface to look similar to Bedrock (currently for Fabric Loader only). No, it doesn't work on Bedrock—JAVA only.",
+      "html": "<p>This mod modifies the game's interface to look similar to Bedrock (currently for Fabric Loader only).</p>\n<p>No, it doesn't work on Bedrock—JAVA only.</p>\n<p><a href=\"https://www.curseforge.com/minecraft/mc-mods/bedrockify\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.curseforge.com/minecraft/mc-mods/bedrockify</a></p>"
+    },
+    {
+      "id": "2022-07-10-rolling-back",
+      "date": "2022-07-10",
+      "year": "2022",
+      "month": "2022-07",
+      "title": "ROLLING BACK",
+      "excerpt": "I feel a bit bad saying this, but... I tried adding extra security to the server—account protection, anti-DDoS, anti-bot, anti-cheat, etc.—and linking it into a…",
+      "html": "<p>I feel a bit bad saying this, but...</p>\n<p>I tried adding extra security to the server—account protection, anti-DDoS, anti-bot, anti-cheat, etc.—and linking it into a BungeeCord network, but it ran poorly, so I decided to keep the server as you've always known it.</p>\n<p>For now I'll focus on improving teleports and homes in the future—save your coordinates just in case. I'll announce when the homes system changes.</p>\n<p>#│ip-server│</p>"
+    },
+    {
+      "id": "2022-07-09-bedrock-players-temporarily-unab",
+      "date": "2022-07-09",
+      "year": "2022",
+      "month": "2022-07",
+      "title": "Bedrock players temporarily unable to join",
+      "excerpt": "Lately there have been timed out issues, so Bedrock access is paused until it's fixed to keep the issue from spreading.",
+      "html": "<p>Lately there have been <em>timed out</em> issues, so Bedrock access is paused until it's fixed to keep the issue from spreading.</p>"
+    },
+    {
+      "id": "2022-07-05-server-ip",
+      "date": "2022-07-05",
+      "year": "2022",
+      "month": "2022-07",
+      "title": "SERVER IP",
+      "excerpt": "If you know people who aren't in the Discord server, let them know about the IP change. #│ip-server│",
+      "html": "<p>If you know people who aren't in the Discord server, let them know about the IP change.</p>\n<p>#│ip-server│</p>"
+    },
+    {
+      "id": "2022-07-01-for-those-who-want-to-avoid-or-m",
+      "date": "2022-07-01",
+      "year": "2022",
+      "month": "2022-07",
+      "title": "For those who want to avoid (or mitigate) the 1.19.1 chat reporting issue:",
+      "excerpt": "",
+      "html": "<p><a href=\"https://www.curseforge.com/minecraft/mc-mods/no-chat-reports\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.curseforge.com/minecraft/mc-mods/no-chat-reports</a></p>"
+    },
+    {
+      "id": "2022-06-29-server-announcement",
+      "date": "2022-06-29",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "A reason to NEVER update to 1.19 or 1.19.1: changes to the chat system in both singleplayer and multiplayer",
+      "html": "<p><strong>A reason to NEVER update to 1.19 or 1.19.1: changes to the chat system in both singleplayer and multiplayer</strong></p>\n<div class=\"my-4 aspect-video w-full overflow-hidden rounded-lg border border-theme-1\"><iframe src=\"https://www.youtube.com/embed/aBJziHv1vgA\" class=\"w-full h-full\" frameborder=\"0\" allowfullscreen loading=\"lazy\"></iframe></div>"
+    },
+    {
+      "id": "2022-06-28-server-online",
+      "date": "2022-06-28",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server online",
+      "excerpt": "Dynmap (web map) has been removed due to internal errors with the server console: error loading updated chunks on mobile devices UI and button errors bug in the…",
+      "html": "<p><em><strong>Dynmap (web map) has been removed due to internal errors with the server console:</strong></em></p>\n<ul>\n<li>error loading updated chunks on mobile devices</li>\n<li>UI and button errors</li>\n<li>bug in the web map chat</li>\n<li>security flaw on the website port</li>\n<li>it was way too heavy... +2GB of just pixelated 240p images</li>\n</ul>\n<p><em><strong>Updated IP:</strong></em></p>\n<ul>\n<li>Only changed 39002 <strong>--&gt;</strong> 39003</li>\n</ul>\n<p>You can see the changes in #│ip-server│</p>"
+    },
+    {
+      "id": "2022-06-27-server-temporarily-closed",
+      "date": "2022-06-27",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server temporarily closed",
+      "excerpt": "Reason: IP port change (a somewhat slow process). The IP address remains the same.",
+      "html": "<p>Reason: IP port change (a somewhat slow process).</p>\n<ul>\n<li><em>The IP address remains the same.</em></li>\n</ul>"
+    },
+    {
+      "id": "2022-06-23-server-under-maintenance",
+      "date": "2022-06-23",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server under maintenance",
+      "excerpt": "Corrupted backups error (unsaved chunks) Update for Bedrock players Fixing databases and player data. Skins plugin update. Modded server update (separate server…",
+      "html": "<ul>\n<li>Corrupted backups error (unsaved chunks)</li>\n<li>Update for Bedrock players</li>\n<li>Fixing databases and player data.</li>\n<li>Skins plugin update.</li>\n<li>Modded server update (separate server) and maintenance for upcoming servers (lobby - Waterfall/Velocity).</li>\n</ul>\n<p>The server will likely be offline for a while... hope you understand the situation.</p>"
+    },
+    {
+      "id": "2022-06-23-server-online-apology",
+      "date": "2022-06-23",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server online + apology",
+      "excerpt": "I am truly sorry for the issues that have happened on the server. First, regarding the connection: When it rains, the risk of the PC shutting off or the interne…",
+      "html": "<p>I am truly sorry for the issues that have happened on the server.</p>\n<p><strong>First, regarding the connection:</strong></p>\n<p>When it rains, the risk of the PC shutting off or the internet going out is pretty high... so that's why the server sometimes hangs.</p>\n<p>Yes! It's hosted at home, so what!</p>\n<p><strong>Optimization:</strong></p>\n<p>It's 1.18 for goodness' sake... obviously it requires more resources, and it's not easy to optimize resources that also have to be split with secondary servers.</p>\n<p><strong>Physical PC:</strong></p>\n<ul>\n<li>Right now I'm running a PC with an Intel i5-5th gen, 12GB RAM, and a 1000GB HDD.</li>\n</ul>\n<p>So please be patient with the server—sometimes it runs great, sometimes not so much...</p>\n<p><strong>Frequent maintenance:</strong></p>\n<ul>\n<li>The reason is simple: emergency updates to prevent internal failures or bug fixes for some plugins.</li>\n</ul>\n<p><strong>Corrupted backups:</strong></p>\n<ul>\n<li>It's weird, but it's true. Over 20GB of backups were lost due to disk space and machine optimization—and that's even with the server only making backups when players actually make changes in the world.</li>\n</ul>\n<p><strong>Internet</strong></p>\n<ul>\n<li>I have over 300Mbps internet... so no idea why others are lagging :/</li>\n</ul>\n<p><strong>Time</strong></p>\n<ul>\n<li>It's not that I don't know how to manage a server; it just gets slow and time-consuming as the world grows larger...</li>\n</ul>\n<p>backups, maintenance, emergency updates, Bedrock support...</p>\n<p>part 1</p>"
+    },
+    {
+      "id": "2022-06-23-bedrock",
+      "date": "2022-06-23",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Bedrock",
+      "excerpt": "GeyserMC is the plugin used so Bedrock players on phones and PC can play on the Java server, with consoles planned for the future. It's the first plugin to achi…",
+      "html": "<ul>\n<li>GeyserMC is the plugin used so Bedrock players on phones and PC can play on the Java server, with consoles planned for the future.</li>\n</ul>\n<p>It's the first plugin to achieve this and is very easy to configure on a server or network, so if there are issues it's just because the plugin has its own bugs.</p>\n<p>THE MINECRAFT COMMUNITY JUST ACHIEVED SOMETHING MOJANG HASN'T BEEN ABLE TO DO IN YEARS!</p>\n<p><strong>Upgrading the PC to improve the server</strong></p>\n<ul>\n<li>Yes, in the future I'll have to set up donations because it's not easy to maintain a server on a basic PC...</li>\n</ul>\n<p>No offense to anyone, I just don't have the budget to upgrade the server yet. I can still keep it running, though I'm worried about the lag from newer updates.</p>\n<p><strong>Updates</strong></p>\n<p>The server runs Paper, and we're waiting for a stable release to update both the world and plugins smoothly.</p>\n<p>Now... do you think it's easy to run a server all by yourself?</p>\n<p>If you don't like what you see here and the effort behind it, you're free to leave. I don't mind having a small group of people who actually want to play.</p>\n<p>part 2</p>"
+    },
+    {
+      "id": "2022-06-23-server-announcement",
+      "date": "2022-06-23",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "Enjoy the server. Have a wonderful day :\"D",
+      "html": "<p>Enjoy the server. Have a wonderful day :\"D</p>"
+    },
+    {
+      "id": "2022-06-18-server-announcement",
+      "date": "2022-06-18",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "Server stopped for a security update.",
+      "html": "<p>Server stopped for a security update.</p>"
+    },
+    {
+      "id": "2022-06-18-update-complete-server-online",
+      "date": "2022-06-18",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Update complete - Server online",
+      "excerpt": "Web panel for managing the server updated. Java updated from 17.0 -> 17.2. Permissions plugin and databases updated. Plugin allowing Bedrock players to join upd…",
+      "html": "<p>Web panel for managing the server updated.</p>\n<p>Java updated from 17.0 -&gt; 17.2.</p>\n<p>Permissions plugin and databases updated.</p>\n<p>Plugin allowing Bedrock players to join updated.</p>\n<p>Databases updated.</p>\n<p>In the end, previously created <code>/homes</code> could not be recovered due to the plugin error—my apologies in advance.</p>"
+    },
+    {
+      "id": "2022-06-17-teleport-plugin-error",
+      "date": "2022-06-17",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Teleport plugin error",
+      "excerpt": "Due to an update to the teleport plugin, player home data was lost.",
+      "html": "<p>Due to an update to the teleport plugin, player home data was lost.</p>"
+    },
+    {
+      "id": "2022-06-16-server-offline-due-to-a-rain-rel",
+      "date": "2022-06-16",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server offline due to a rain-related outage.",
+      "excerpt": "This is out of my hands, sorry.",
+      "html": "<p>This is out of my hands, sorry.</p>"
+    },
+    {
+      "id": "2022-06-16-server-announcement",
+      "date": "2022-06-16",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "Reason for the delay: Waiting for the internet to come back and updating the databases.",
+      "html": "<p>Reason for the delay: Waiting for the internet to come back and updating the databases.</p>"
+    },
+    {
+      "id": "2022-06-15-server-announcement",
+      "date": "2022-06-15",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "Final part of server maintenance and update to the online web management platform. Only the web map is left... those are the heaviest .png images I've ever seen…",
+      "html": "<p>Final part of server maintenance and update to the online web management platform.</p>\n<p>Only the web map is left... those are the heaviest <code>.png</code> images I've ever seen.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2022-06-15_986797291593695272.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2022-06-14-server-announcement",
+      "date": "2022-06-14",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "Suggestion regarding 1.19 testing in (Discord channel).",
+      "html": "<p>Suggestion regarding 1.19 testing in (Discord channel).</p>"
+    },
+    {
+      "id": "2022-06-10-server-announcement",
+      "date": "2022-06-10",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "Please, if you want to stay a bit more informed, read these messages (they are short). (Discord channel) (Discord channel)",
+      "html": "<p>Please, if you want to stay a bit more informed, read these messages (they are short).</p>\n<p>(Discord channel)</p>\n<p>(Discord channel)</p>"
+    },
+    {
+      "id": "2022-06-08-server-online",
+      "date": "2022-06-08",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server online",
+      "excerpt": "The server now only supports Bedrock versions above 1.19. If you're on 1.18.X, you'll need to update. Java players on 1.19 can now join the server (still in bet…",
+      "html": "<ul>\n<li>The server now only supports Bedrock versions above 1.19. If you're on <em>1.18.X</em>, you'll need to update.</li>\n<li>Java players on 1.19 can now join the server (still in beta).</li>\n<li>The server world remains on 1.18.2.</li>\n</ul>"
+    },
+    {
+      "id": "2022-06-07-server-announcement",
+      "date": "2022-06-07",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "The server will be offline for a while while the first part of the 1.19 update is applied.",
+      "html": "<p>The server will be offline for a while while the first part of the <strong>1.19</strong> update is applied.</p>"
+    },
+    {
+      "id": "2022-06-07-update-1-19",
+      "date": "2022-06-07",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "UPDATE 1.19",
+      "excerpt": "A quick note about server updates. Normally, when a new Minecraft update drops, we have to wait a few days for Mojang's official server, then Spigot (plugins),…",
+      "html": "<p>A quick note about server updates.</p>\n<p>Normally, when a new Minecraft update drops, we have to wait a few days for Mojang's official server, then Spigot (plugins), and then Paper.</p>\n<p>We also have to wait for updates to the plugins we use (22 plugins in total).</p>\n<p>I never update the server to beta builds to avoid world or command bugs.</p>\n<p>Regarding Bedrock:</p>\n<p>The Bedrock compatibility plugin is already updated, but that build is still very unstable. It's better to wait a few days for a stable release.</p>\n<p>It's all about patience, folks.</p>"
+    },
+    {
+      "id": "2022-06-07-1-19-plugins",
+      "date": "2022-06-07",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "1.19 PLUGINS",
+      "excerpt": "Let's start step by step. The first update will be applied so players on 1.19 can play on 1.18.2. The world itself won't be updated yet.",
+      "html": "<p>Let's start step by step.</p>\n<p>The first update will be applied so players on 1.19 can play on 1.18.2.</p>\n<p>The world itself won't be updated yet.</p>"
+    },
+    {
+      "id": "2022-06-06-how-to-view-the-server-ip",
+      "date": "2022-06-06",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "HOW TO VIEW THE SERVER IP",
+      "excerpt": "The server IP depends on whether you are a @Jugador Java or @Jugador Bedrock player. Therefore, there will be separate channels: #│ip-server│ (Discord channel)…",
+      "html": "<p>The server <strong>IP</strong> depends on whether you are a @Jugador Java or @Jugador Bedrock player.</p>\n<p>Therefore, there will be separate channels:</p>\n<p>#│ip-server│</p>\n<p>(Discord channel)</p>\n<p>To learn more about Discord: (Discord channel)</p>\n<p>To learn more about the server: (Discord channel)</p>\n<p>Server rules: (Discord channel)</p>\n<p>If you have questions or issues, let us know in (Discord channel).</p>"
+    },
+    {
+      "id": "2022-06-05-server-announcement",
+      "date": "2022-06-05",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "Server Announcement",
+      "excerpt": "A change will be made to the server join message. It will be easier for everyone.",
+      "html": "<p>A change will be made to the server join message. It will be easier for everyone.</p>"
+    },
+    {
+      "id": "2022-06-04-mini-server-improvement",
+      "date": "2022-06-04",
+      "year": "2022",
+      "month": "2022-06",
+      "title": "MINI SERVER IMPROVEMENT",
+      "excerpt": "The server is being optimized for Bedrock players on mobile: Faster login times when joining the server. Lowered compressed network package threshold to optimiz…",
+      "html": "<p>The server is being optimized for Bedrock players on mobile:</p>\n<ul>\n<li>Faster login times when joining the server.</li>\n<li>Lowered <em>compressed network package</em> threshold to optimize for slower connections.</li>\n<li>Remember the rest depends on the player's ping and internet connection.</li>\n<li>The server now restarts, backs up, updates, and boots back up in under 10 minutes (down from 15–20 min).</li>\n<li>New parameters added to the server flags.</li>\n<li>RAM increased from 4GB to 6GB; the server will use what it needs.</li>\n</ul>"
+    },
+    {
+      "id": "2022-05-28-everyone",
+      "date": "2022-05-28",
+      "year": "2022",
+      "month": "2022-05",
+      "title": "Everyone",
+      "excerpt": "Please, if you have any issues, ask for help in (Discord channel) That way we avoid cluttering public chats.",
+      "html": "<p>Please, if you have any issues, ask for help in (Discord channel)</p>\n<p>That way we avoid cluttering public chats.</p>"
+    },
+    {
+      "id": "2022-05-25-server-rules",
+      "date": "2022-05-25",
+      "year": "2022",
+      "month": "2022-05",
+      "title": "Server rules.",
+      "excerpt": "Obviously there are more... But I think I can trust the players enough not to be too strict :D (Discord channel)",
+      "html": "<p>Obviously there are more...</p>\n<p>But I think I can trust the players enough not to be too strict :D</p>\n<p>(Discord channel)</p>"
+    },
+    {
+      "id": "2022-05-24-server-announcement",
+      "date": "2022-05-24",
+      "year": "2022",
+      "month": "2022-05",
+      "title": "Server Announcement",
+      "excerpt": "The server spawn will be moved to another part of the world to gather resources and work on the lobby. The change will take place tomorrow.",
+      "html": "<p>The server spawn will be moved to another part of the world to gather resources and work on the lobby.</p>\n<p>The change will take place tomorrow.</p>"
+    },
+    {
+      "id": "2022-05-23-server-teleports",
+      "date": "2022-05-23",
+      "year": "2022",
+      "month": "2022-05",
+      "title": "SERVER TELEPORTS",
+      "excerpt": "Tutorial on how to use the commands to teleport between players or your own custom waypoints. (Discord channel)",
+      "html": "<ul>\n<li>Tutorial on how to use the commands to teleport between players or your own custom waypoints.</li>\n</ul>\n<p>(Discord channel)</p>"
+    },
+    {
+      "id": "2022-05-23-maintenance-complete",
+      "date": "2022-05-23",
+      "year": "2022",
+      "month": "2022-05",
+      "title": "MAINTENANCE COMPLETE",
+      "excerpt": "+ SERVER CHANGES Verification channel removed. Entering a verification code is no longer required; it is now optional via the /discord link command. Players who…",
+      "html": "<p><strong>+ SERVER CHANGES</strong></p>\n<ul>\n<li>Verification channel removed.</li>\n<li>Entering a verification code is no longer required; it is now optional via the <strong>/discord link</strong> command. Players who verified previously don't lose anything and remain registered on Discord.</li>\n<li>Server optimized using <strong>Aikar Flags</strong> and by removing unnecessary plugins.</li>\n<li>Server status channel removed; players can see who's online directly when joining.</li>\n<li>You must be in the Discord server to view the IPs depending on whether you are @Jugador Java or @Jugador Bedrock.</li>\n<li>Being in the Discord server is no longer 100% mandatory to play.</li>\n<li>Staff can assist players if they type a message in the in-game chat.</li>\n<li>Lowered the resolution of (Discord channel) to save resources.</li>\n<li>Server IP change: removed <strong>es.</strong> from the main IP <strong>builtechraft.tk</strong>.</li>\n<li>Herobrine removed.</li>\n</ul>\n<p><strong>ATTENTION</strong></p>\n<ul>\n<li>From now on, the server is not responsible for lost player accounts or items.</li>\n<li>Lost items will not be restored except in specific cases like Nether lava or the End void.</li>\n<li>If a player's base or house is griefed, staff may intervene depending on the severity: for minor damage, admins won't do much; for major damage, admins can step in using commands.</li>\n<li>If there are issues with the server IP, report them in (Discord channel).</li>\n</ul>"
+    },
+    {
+      "id": "2022-05-15-welcome-new-players",
+      "date": "2022-05-15",
+      "year": "2022",
+      "month": "2022-05",
+      "title": "WELCOME NEW PLAYERS",
+      "excerpt": "This is a humble server aiming to be a bit different from the rest. For now, please read the information in (Discord channel)—it explains step by step what to d…",
+      "html": "<p>This is a humble server aiming to be a bit different from the rest.</p>\n<p>For now, please read the information in (Discord channel)—it explains step by step what to do.</p>\n<p>If you have questions, reach out in: (Discord channel)</p>\n<p>If you have suggestions, check: (Discord channel)</p>\n<p>If you want a skin on the server: (Discord channel)</p>\n<p>Server web map: (Discord channel)</p>"
+    },
+    {
+      "id": "2022-04-28-fix-for-custom-skins-not-showing",
+      "date": "2022-04-28",
+      "year": "2022",
+      "month": "2022-04",
+      "title": "FIX FOR CUSTOM SKINS NOT SHOWING",
+      "excerpt": "There was a bug in the skins plugin update where only Steve and Alex skins were visible. It has now been fixed.",
+      "html": "<p>There was a bug in the skins plugin update where only Steve and Alex skins were visible.</p>\n<p>It has now been fixed.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2022-04-28_969276719359983717.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2022-04-03-discord-changes",
+      "date": "2022-04-03",
+      "year": "2022",
+      "month": "2022-04",
+      "title": "Discord Changes",
+      "excerpt": "Clearer explanation on how to use tickets in (Discord channel). New, much simpler way to submit suggestions in (Discord channel). Server status ON OFF in (Disco…",
+      "html": "<ul>\n<li>Clearer explanation on how to use tickets in (Discord channel).</li>\n<li>New, much simpler way to submit suggestions in (Discord channel).</li>\n<li>Server status <strong>ON | OFF</strong> in (Discord channel).</li>\n<li>Databases updated.</li>\n<li>New emojis for this server :D</li>\n</ul>"
+    },
+    {
+      "id": "2022-04-01-about-daily-restarts-and-backups",
+      "date": "2022-04-01",
+      "year": "2022",
+      "month": "2022-04",
+      "title": "ABOUT DAILY RESTARTS AND BACKUPS",
+      "excerpt": "The server will now restart on Wednesdays and Saturdays at 6 AM. Backups will run daily at 4 AM, only if there have been changes in the world.",
+      "html": "<ul>\n<li>The server will now restart on Wednesdays and Saturdays at 6 AM.</li>\n<li>Backups will run daily at 4 AM, only if there have been changes in the world.</li>\n</ul>"
+    },
+    {
+      "id": "2022-03-29-discord-roles-updated",
+      "date": "2022-03-29",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "DISCORD ROLES UPDATED",
+      "excerpt": "For more information, read the message in (Discord channel).",
+      "html": "<p>For more information, read the message in (Discord channel).</p>"
+    },
+    {
+      "id": "2022-03-27-databases",
+      "date": "2022-03-27",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "DATABASES",
+      "excerpt": "In theory, this should help optimize the server regarding plugin and player data. Feel free to hop on and share your feedback on server performance. I'll be lis…",
+      "html": "<p>In theory, this should help optimize the server regarding plugin and player data.</p>\n<p>Feel free to hop on and share your feedback on server performance.</p>\n<p>I'll be listening!</p>\n<p>If you're new or interested in trying out the server, read the instructions in (Discord channel).</p>"
+    },
+    {
+      "id": "2022-03-25-proximity-voice-chat-between-pla",
+      "date": "2022-03-25",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "PROXIMITY VOICE CHAT BETWEEN PLAYERS",
+      "excerpt": "You can now use proximity voice chat if you'd like to play that way. Otherwise, the regular voice channels (CANAL 1-5) are still available. Tutorial on how to u…",
+      "html": "<p>You can now use proximity voice chat if you'd like to play that way. Otherwise, the regular voice channels (CANAL 1-5) are still available.</p>\n<p>Tutorial on how to use proximity voice chat <strong>--&gt;</strong> (Discord channel)</p>\n<p>Web voice chat won't be used since it's too complex for @Jugador Bedrock users.</p>\n<p><strong>Coming soon</strong></p>\n<ul>\n<li>Databases.</li>\n</ul>"
+    },
+    {
+      "id": "2022-03-24-coming-soon",
+      "date": "2022-03-24",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Coming soon",
+      "excerpt": "Proximity voice chat via Discord. Web voice chat. Database (helps optimize the server).",
+      "html": "<p>Proximity voice chat via Discord.</p>\n<p>Web voice chat.</p>\n<p>Database (helps optimize the server).</p>"
+    },
+    {
+      "id": "2022-03-23-updates",
+      "date": "2022-03-23",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "UPDATES",
+      "excerpt": "Clearer message in (Discord channel)—that's where you can get the role to interact on Discord. Select your roles in (Discord channel). You can now indicate whet…",
+      "html": "<p>Clearer message in (Discord channel)—that's where you can get the role to interact on Discord.</p>\n<p>Select your roles in (Discord channel).</p>\n<p>You can now indicate whether you're premium or non-premium, as well as the launcher you use, in (Discord channel).</p>\n<p>Learn more about the server in (Discord channel).</p>\n<p><strong>Coming soon</strong></p>\n<p>Automated server commands</p>\n<p>Nicer welcome messages in Minecraft</p>\n<p>Temporary commands</p>\n<p>Proximity voice chat</p>"
+    },
+    {
+      "id": "2022-03-20-minor-discord-changes",
+      "date": "2022-03-20",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Minor Discord changes",
+      "excerpt": "All information is now summarized in (Discord channel). Coming soon Music bots. Anti-bot system. PIN or password login. Proximity voice chat. Better explanation…",
+      "html": "<p>All information is now summarized in (Discord channel).</p>\n<p><strong>Coming soon</strong></p>\n<ul>\n<li>Music bots.</li>\n<li>Anti-bot system.</li>\n<li>PIN or password login.</li>\n<li>Proximity voice chat.</li>\n<li>Better explanation for (Discord channel).</li>\n</ul>"
+    },
+    {
+      "id": "2022-03-19-server-online",
+      "date": "2022-03-19",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "SERVER ONLINE",
+      "excerpt": "Sorry, I forgot to mention it! Changes made 1. Emoji reaction to access the Discord server—see (Discord channel). 2. Channel to log Minecraft server updates: (D…",
+      "html": "<p>Sorry, I forgot to mention it!</p>\n<p><strong>Changes made</strong></p>\n<ol>\n<li>Emoji reaction to access the Discord server—see (Discord channel).</li>\n<li>Channel to log Minecraft server updates: (Discord channel).</li>\n<li>Server World Web Map: (Discord channel).</li>\n<li><strong>IP</strong> change for all players.</li>\n<li>You will now see your <strong>IP</strong> by selecting @Jugador Java or @Jugador Bedrock in (Discord channel).</li>\n<li>Server status with less delay in (Discord channel).</li>\n<li>Clearer guide on how to set skins with images and examples in (Discord channel).</li>\n<li>Improved ban/unban system synced with Discord in (Discord channel).</li>\n<li>Staff will have better oversight of player activity via Discord without needing to log into the server directly.</li>\n<li>Direct maintenance mode on the server: players will be kicked with a maintenance notice.</li>\n<li>Forms to apply for staff or the technical team managing the servers.</li>\n<li>You can pick roles based on your platform and what you like to do in Minecraft in (Discord channel).</li>\n</ol>\n<p><strong>Issues NOT being fixed</strong></p>\n<ol>\n<li>Still investigating a strange bug with biome generation and slime chunks.</li>\n<li>Ping: players' connection quality now depends on their own internet.</li>\n</ol>"
+    },
+    {
+      "id": "2022-03-19-coming-soon",
+      "date": "2022-03-19",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Coming soon",
+      "excerpt": "Music bots. Discord-based login. Proximity voice chat.",
+      "html": "<ul>\n<li>Music bots.</li>\n<li>Discord-based login.</li>\n<li>Proximity voice chat.</li>\n</ul>"
+    },
+    {
+      "id": "2022-03-17-possible-and-upcoming-server-cha",
+      "date": "2022-03-17",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Possible and upcoming server changes",
+      "excerpt": "Better explanation on using commands to get a skin on the server. Attempt to set up a server web map. User login system (will be explained in a separate channel…",
+      "html": "<ul>\n<li>Better explanation on using commands to get a skin on the server.</li>\n<li>Attempt to set up a server web map.</li>\n<li>User login system (will be explained in a separate channel).</li>\n<li>Java flags will be used to start the server faster.</li>\n<li>Server updated to version 1.18.2.</li>\n</ul>"
+    },
+    {
+      "id": "2022-03-14-server-offline",
+      "date": "2022-03-14",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "SERVER OFFLINE",
+      "excerpt": "The server is temporarily offline due to a power outage at the ISP's central hub. I'll let you know when it's back. Thanks for your patience.",
+      "html": "<p>The server is temporarily offline due to a power outage at the ISP's central hub.</p>\n<p>I'll let you know when it's back.</p>\n<p>Thanks for your patience.</p>"
+    },
+    {
+      "id": "2022-03-13-how-to-get-the-ip-ip-change",
+      "date": "2022-03-13",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "How to get the IP - IP change",
+      "excerpt": "Some changes have been made regarding the IP. How do I join the server or get the IP? There's a new way to get the IP—instead of everything in one channel, you…",
+      "html": "<p>Some changes have been made regarding the IP.</p>\n<p><strong>How do I join the server or get the IP?</strong></p>\n<p>There's a new way to get the IP—instead of everything in one channel, you react to a message in (Discord channel) to choose which platform's IP and instructions you want to see.</p>\n<p><strong>The IP I'm using doesn't work or gives me issues</strong></p>\n<p>At the bottom of that message, there's an alternative option available by reacting.</p>\n<p><strong>es.builtechraft.tk no longer works</strong></p>\n<p>Due to an IP change, if you're using <strong>es.builtechraft.tk</strong>, simply remove <strong>es.</strong> and use <strong>builtechraft.tk</strong>.</p>\n<p>Have a great start to the week, everyone!</p>"
+    },
+    {
+      "id": "2022-03-11-server-online",
+      "date": "2022-03-11",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "SERVER ONLINE",
+      "excerpt": "Server maintenance is complete. Enjoy a world where the goal is to build something epic (which takes time).",
+      "html": "<p>Server maintenance is complete. Enjoy a world where the goal is to build something epic (which takes time).</p>"
+    },
+    {
+      "id": "2022-03-11-mini-poll-in-discord-channel",
+      "date": "2022-03-11",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Mini poll in (Discord channel)",
+      "excerpt": "If you're interested in making a suggestion for the server, the instructions are in (Discord channel).",
+      "html": "<p>If you're interested in making a suggestion for the server, the instructions are in (Discord channel).</p>"
+    },
+    {
+      "id": "2022-03-11-minor-server-changes",
+      "date": "2022-03-11",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Minor server changes",
+      "excerpt": "(Discord channel) explains how to join the server. (Discord channel) lets you react to a message to get the IP and join instructions. Coming soon (Discord chann…",
+      "html": "<p>(Discord channel) explains how to join the server.</p>\n<p>(Discord channel) lets you react to a message to get the IP and join instructions.</p>\n<p><strong>Coming soon</strong></p>\n<p>(Discord channel) --&gt; Better explanation for custom skin commands + examples.</p>\n<ul>\n<li>A Discord channel just for uploading images to make URL skins easier.</li>\n<li>Additional Discord-based security system—say goodbye to annoying passwords ;)</li>\n</ul>\n<p><strong>Possibly</strong></p>\n<ul>\n<li>Builtechraft web map accessible via a link.</li>\n</ul>"
+    },
+    {
+      "id": "2022-03-06-server-under-maintenance",
+      "date": "2022-03-06",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "SERVER UNDER MAINTENANCE",
+      "excerpt": "We'll let you know when we're back. Thanks for your patience :)",
+      "html": "<p>We'll let you know when we're back. Thanks for your patience :)</p>"
+    },
+    {
+      "id": "2022-03-01-minor-changes",
+      "date": "2022-03-01",
+      "year": "2022",
+      "month": "2022-03",
+      "title": "Minor changes",
+      "excerpt": "There will be a slight security change, which will be announced soon. Also, moving from place to place via commands will be removed because some people were abu…",
+      "html": "<p>There will be a slight security change, which will be announced soon.</p>\n<p>Also, moving from place to place via commands will be removed because some people were abusing it.</p>\n<p>Just a reminder that this is a TECHNICAL survival server, and all player actions are monitored from Discord—staff will notice what happens.</p>\n<p>If you don't like it, you're free to leave. If you want chaos and trolling, wait until I launch an anarchy server.</p>"
+    },
+    {
+      "id": "2022-02-14-server-is-back",
+      "date": "2022-02-14",
+      "year": "2022",
+      "month": "2022-02",
+      "title": "SERVER IS BACK",
+      "excerpt": "We are back online. Both Java and Bedrock players can join using the new server IP. The new IP is in (Discord channel). If you were already registered before, y…",
+      "html": "<p>We are back online.</p>\n<p>Both <strong>Java</strong> and <strong>Bedrock</strong> players can join using the new server IP.</p>\n<p>The new IP is in (Discord channel).</p>\n<p>If you were already registered before, you don't need to register again on Discord.</p>\n<p>For anything else, post in (Discord channel)—we won't provide support in other channels or DMs.</p>"
+    },
+    {
+      "id": "2022-02-12-temporary-server-workaround-abou",
+      "date": "2022-02-12",
+      "year": "2022",
+      "month": "2022-02",
+      "title": "TEMPORARY SERVER WORKAROUND + ABOUT BEDROCK",
+      "excerpt": "Please read everything before asking questions. Thank you. Added the !2ip command. Use it if you want to join the server. For now, only Java players can join. B…",
+      "html": "<p><em>Please read everything before asking questions. Thank you.</em></p>\n<ul>\n<li>Added the <strong>!2ip</strong> command. Use it if you want to join the server.</li>\n<li>For now, only <strong>Java</strong> players can join.</li>\n<li><strong>Bedrock</strong> players still <strong>CANNOT</strong> join due to IP issues.</li>\n<li>We're working on improving lag since this emergency IP isn't ideal and won't guarantee the best gameplay.</li>\n<li>We're still waiting on a response from the ISP, as they are the reason we haven't been able to use the main IP again.</li>\n</ul>"
+    },
+    {
+      "id": "2022-02-05-about-the-server",
+      "date": "2022-02-05",
+      "year": "2022",
+      "month": "2022-02",
+      "title": "ABOUT THE SERVER",
+      "excerpt": "First of all: NO, the server is not shutting down or being canceled. I just need time... The issue is with the new internet provider and their terrible customer…",
+      "html": "<p>First of all: NO, the server is not shutting down or being canceled.</p>\n<p>I just need time...</p>\n<p>The issue is with the new internet provider and their terrible customer service.</p>\n<p>Because of that, I haven't been able to resolve the issue—the server is offline. It runs fine locally on the PC, just not publicly online.</p>\n<p>All I can do is wait on the provider. I apologize for making you wait, and I hope you understand this is out of my hands. I didn't expect switching networks to take this long, so I miscalculated.</p>\n<p>I just hope the long wait is worth it.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2022-02-05_939601276151414864.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2022-01-30-quick-tip-about-free-discord-nit",
+      "date": "2022-01-30",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "QUICK TIP ABOUT \"FREE\" DISCORD NITRO",
+      "excerpt": "For those who don't know, some people believe paid Nitro can be obtained for free... When accounts send those links, it's not actually them—their account was co…",
+      "html": "<p>For those who don't know, some people believe paid Nitro can be obtained for free...</p>\n<p>When accounts send those links, it's not actually them—their account was compromised. You need to know how to tell what's real and what's a scam. Nothing in life is free.</p>\n<p>Here's a thread to help you stay safe from \"free\" Discord Nitro scams, and remember to enable 2-step verification on your accounts:</p>\n<p><a href=\"https://twitter.com/kittyhana/status/1450195962710855681?s=20&amp;t=cPkWHqmvTYbnrNOrxqqOSw\" target=\"_blank\" rel=\"noopener noreferrer\">https://twitter.com/kittyhana/status/1450195962710855681?s=20&amp;t=cPkWHqmvTYbnrNOrxqqOSw</a></p>"
+    },
+    {
+      "id": "2022-01-29-network-upgrade",
+      "date": "2022-01-29",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "NETWORK UPGRADE",
+      "excerpt": "We are making some changes to the server's internet network, which may take until Tuesday. We expect up to a 200% improvement in internet speed with the new pla…",
+      "html": "<p>We are making some changes to the server's internet network, which may take until Tuesday.</p>\n<p>We expect up to a 200% improvement in internet speed with the new plan.</p>\n<p>Until further notice.</p>"
+    },
+    {
+      "id": "2022-01-18-trouble-connecting-to-the-server",
+      "date": "2022-01-18",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "TROUBLE CONNECTING TO THE SERVER? - CONNECTION TIMED OUT",
+      "excerpt": "Sometimes Java or Bedrock players experience trouble joining a server. You might think it's the server's fault—and sure, that can happen, even on huge servers l…",
+      "html": "<p>Sometimes Java or Bedrock players experience trouble joining a server.</p>\n<p>You might think it's the server's fault—and sure, that can happen, even on huge servers like Hypixel.</p>\n<p>However, looking closer, the real issue is often <strong>your own internet</strong> not receiving a response from the server, which can happen when your router, ISP, or antivirus blocks the connection or when the signal is slow (especially on WiFi).</p>\n<p><strong>Solutions?</strong></p>\n<p>For PC players, there are several fixes (besides restarting your PC) in the guide below.</p>\n<p>For mobile players, the usual fix is waiting a few minutes or restarting your device.</p>\n<p><a href=\"https://latecnologiaatualcance.com/como-arreglar-el-error-de-tiempo-de-espera-de-la-conexion-del-servidor-de-minecraft-en-windows/\" target=\"_blank\" rel=\"noopener noreferrer\">https://latecnologiaatualcance.com/como-arreglar-el-error-de-tiempo-de-espera-de-la-conexion-del-servidor-de-minecraft-en-windows/</a></p>\n<p>I'll keep looking for more info for Bedrock players.</p>"
+    },
+    {
+      "id": "2022-01-18-changes-to-user-verification-ser",
+      "date": "2022-01-18",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "Changes to user verification / server login",
+      "excerpt": "Joining the server is now easier. Instructions are shown in (Discord channel). Enter the numbers shown when joining in (Discord channel).",
+      "html": "<ul>\n<li>Joining the server is now easier.</li>\n<li>Instructions are shown in (Discord channel).</li>\n<li>Enter the numbers shown when joining in (Discord channel).</li>\n</ul>"
+    },
+    {
+      "id": "2022-01-17-discord-server-changes",
+      "date": "2022-01-17",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "Discord server changes",
+      "excerpt": "Added (Discord channel) in case you need help from staff. (Discord channel) now shows server status: online/offline, player count, etc. Suggestions channel: (Di…",
+      "html": "<ul>\n<li>Added (Discord channel) in case you need help from staff.</li>\n<li>(Discord channel) now shows server status: online/offline, player count, etc.</li>\n<li>Suggestions channel: (Discord channel). How to submit suggestions in (Discord channel).</li>\n</ul>\n<p><strong>Minecraft server changes:</strong></p>\n<ul>\n<li>Added a surprise plugin for admins.</li>\n<li>Removed the server resource pack; a Discord channel with several resource packs for Java players will be added soon.</li>\n<li>Added a plugin that logs all player actions so staff can check history and recover stolen items.</li>\n</ul>\n<p><strong>Coming soon</strong></p>\n<ul>\n<li>Extra optional security measure for players.</li>\n<li>Music channels on Discord.</li>\n<li>Memes channel (maybe).</li>\n<li>Improved Minecraft server updates.</li>\n<li>Better player teleports: <code>/home</code>, <code>/warps</code>, and <code>/tpa &lt;player&gt;</code>.</li>\n<li>Voluntary donations page to support the server.</li>\n</ul>"
+    },
+    {
+      "id": "2022-01-16-server-under-maintenance",
+      "date": "2022-01-16",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "SERVER UNDER MAINTENANCE",
+      "excerpt": "We'll be back online shortly. Just making a few changes and updating some plugins.",
+      "html": "<p>We'll be back online shortly.</p>\n<p>Just making a few changes and updating some plugins.</p>"
+    },
+    {
+      "id": "2022-01-06-channel-for-builds-other-servers",
+      "date": "2022-01-06",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "CHANNEL FOR BUILDS - OTHER SERVERS",
+      "excerpt": "A new channel has been added to share videos, images, and coordinate builds or ideas with other players. The new channel is --> #│media│ A channel for sharing o…",
+      "html": "<p>A new channel has been added to share videos, images, and coordinate builds or ideas with other players.</p>\n<p>The new channel is <strong>--&gt;</strong> #│media│</p>\n<p>A channel for sharing other Discord servers was also added <strong>--&gt;</strong> (Discord channel).</p>"
+    },
+    {
+      "id": "2022-01-01-server-restarted-after-unexpecte",
+      "date": "2022-01-01",
+      "year": "2022",
+      "month": "2022-01",
+      "title": "SERVER RESTARTED AFTER UNEXPECTED CRASH",
+      "excerpt": "The server shut down unexpectedly, but don't worry—it restarts automatically when that happens. It's back online now.",
+      "html": "<p>The server shut down unexpectedly, but don't worry—it restarts automatically when that happens.</p>\n<p>It's back online now.</p>"
+    }
+  ]
+}
