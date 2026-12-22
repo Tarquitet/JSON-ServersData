@@ -1,0 +1,429 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2026",
+  "items": [
+    {
+      "id": "2026-12-21-miembro-btc",
+      "date": "2026-12-21",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "@Miembro BTC",
+      "excerpt": "Whitelist desde la web Los jugadores ahora pueden consultar su estado en el servidor: Whitelist Baneado Pendiente Que tipo de cuenta tienen. Y también pueden de…",
+      "html": "<p><strong>Whitelist desde la web</strong></p>\n<p>Los jugadores ahora pueden consultar su estado en el servidor:</p>\n<ul>\n<li>Whitelist</li>\n<li>Baneado</li>\n<li>Pendiente</li>\n<li>Que tipo de cuenta tienen.</li>\n<li>Y también pueden descubrir la existencia de otros launchers.</li>\n</ul>\n<p><strong>Otras noticias:</strong></p>\n<p>Ha pasado ya un tiempo, y sincermente creo que para 2027 no seguiré dando soporte a bedrock debido a:</p>\n<ul>\n<li>No jugadores</li>\n<li>Muchas versiones a actualizar</li>\n<li>Demasiada censura en la app.</li>\n<li>El nuevo menú es...</li>\n<li>Porqué tantas versiones?</li>\n</ul>\n<p>Hay launchers que les permite jugar minecraft java en el móvil. Así que, si logro o consigo que algún jugador frecuente de bedrock entre al server, o bien, alguien logra jugar desde java en el teléfono.</p>\n<p>Cool.</p>\n<p>De lo contrario, nahah.</p>\n<p><strong>Coming soon:</strong></p>\n<ul>\n<li>||Anuncios desde la misma web?||</li>\n</ul>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-12-21_1584694848701730826.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-12-17-jugador-bedrock",
+      "date": "2026-12-17",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "@Jugador Bedrock",
+      "excerpt": "Pueden entrar al servidor si tienen la versión 26.70 en adelante. Información sobre como entrar #│ip-server│",
+      "html": "<p>Pueden entrar al servidor si tienen la versión 26.70 en adelante.</p>\n<p>Información sobre como entrar #│ip-server│</p>"
+    },
+    {
+      "id": "2026-12-11-miembro-btc",
+      "date": "2026-12-11",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "@Miembro BTC",
+      "excerpt": "La página web ha actualizado los pasos a seguir para que eligan otros y nuevos launchers dependiendo de su tipo de cuenta",
+      "html": "<p>La página web ha actualizado los pasos a seguir para que eligan otros y nuevos launchers dependiendo de su tipo de cuenta</p>"
+    },
+    {
+      "id": "2026-12-09-modo-survival",
+      "date": "2026-12-09",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "@Modo Survival",
+      "excerpt": "Felices fantan 15 días para navidad El servidor aumentó sus chunks de renderizado: Chunks de renerizado: 32 Chunks de simulación: 10 El jugador el libre de eleg…",
+      "html": "<p>Felices fantan 15 días para navidad</p>\n<p>El servidor aumentó sus chunks de renderizado:</p>\n<p>Chunks de renerizado: 32</p>\n<p>Chunks de simulación: 10</p>\n<p>El jugador el libre de elegir que tantos chunks necesita en su propio juego.</p>"
+    },
+    {
+      "id": "2026-12-09-miembro-btc",
+      "date": "2026-12-09",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "@Miembro BTC",
+      "excerpt": "Hoy se lanzó la actualización Deep Freeze, la 26.4 En cuánto a los mods que utiliza el servidor, ya va un 39% actualizado Agradecemos su paciencia hasta tener l…",
+      "html": "<p>Hoy se lanzó la actualización Deep Freeze, la 26.4</p>\n<p>En cuánto a los mods que utiliza el servidor, ya va un 39% actualizado</p>\n<p>Agradecemos su paciencia hasta tener la mayoría de mods y datapacks listos</p>"
+    },
+    {
+      "id": "2026-11-10-hey-solo-paso-a-decir-una-cosa",
+      "date": "2026-11-10",
+      "year": "2026",
+      "month": "2026-11",
+      "title": "Hey, solo paso a decir una cosa:",
+      "excerpt": "Si no están interesados en seguir en este servidor, o no van a jugar. Pido amablemente que se vayan, por favor. No quiero números inflados si solo va haber usua…",
+      "html": "<p>Si no están interesados en seguir en este servidor, o no van a jugar. Pido amablemente que se vayan, por favor. No quiero números inflados si solo va haber usuarios inactivos.</p>\n<p>Gracias y espero que los que si les interese realmente este pequeño proyecto, se queden y lo valoren un poco más.</p>\n<p>El servidor está sufriendo cambios internos, así que próximamente daré otros anuncios a los interesados.</p>\n<p>Buenas noches.</p>"
+    },
+    {
+      "id": "2026-10-20-servidor-optimizado",
+      "date": "2026-10-20",
+      "year": "2026",
+      "month": "2026-10",
+      "title": "SERVIDOR OPTIMIZADO",
+      "excerpt": "He detectado unos fallos desde la internet del cliente (el jugador) En teoría, debería de reducir la latencia o el lag unos 50-100ms con los cambios realizados.…",
+      "html": "<p>He detectado unos fallos desde la internet del cliente (el jugador)</p>\n<p>En teoría, debería de reducir la latencia o el lag unos 50-100ms con los cambios realizados. Si sigue fallando, ya es la internet de la persona.</p>\n<p>||@Miembro BTC||</p>"
+    },
+    {
+      "id": "2026-10-08-pagina-web-remodelada-y-optimiza",
+      "date": "2026-10-08",
+      "year": "2026",
+      "month": "2026-10",
+      "title": "PÁGINA WEB REMODELADA Y OPTIMIZADA",
+      "excerpt": "Página web mejorada, optimizada, wiki apta para mortales. Bugs de idiomas solucionados. Soporte al idioma inglés. Sistema de reglas mejorado y optimizado. @Miem…",
+      "html": "<p>Página web mejorada, optimizada, wiki apta para mortales.</p>\n<p>Bugs de idiomas solucionados.</p>\n<p>Soporte al idioma inglés.</p>\n<p>Sistema de reglas mejorado y optimizado.</p>\n<p>||@Miembro BTC||</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-10-08_1557901736285438062.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-10-08_1557901736688226334.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-10-07-servidores-actualizados-a-la-26-",
+      "date": "2026-10-07",
+      "year": "2026",
+      "month": "2026-10",
+      "title": "SERVIDORES ACTUALIZADOS A LA 26.3",
+      "excerpt": "Survival actualizado a la 26.3 Creativo actualizado a la 26.3 Datapacks actualizados. Bedrock no disponible aún (no se ha actualizado el mod, utilizar un launch…",
+      "html": "<ul>\n<li>Survival actualizado a la 26.3</li>\n<li>Creativo actualizado a la 26.3</li>\n<li>Datapacks actualizados.</li>\n<li>Bedrock no disponible aún (no se ha actualizado el mod, utilizar un launcher de java para android como MJlauncher).</li>\n<li>Modpacks actualizados a la 26.3</li>\n<li>Nuevo logo.</li>\n<li>Mejora en explicación de como conectarse en la web.</li>\n<li>URLs de los mapas webs acortados (verlo en la web).</li>\n<li>Mejor explicación textual en la web.</li>\n<li>Página web reordenada para un menú más limpio y fácil de entender.</li>\n</ul>\n<p>Próximamente:</p>\n<ul>\n<li>Acortar las reglas porque hasta a mí me da pereza leerlas</li>\n<li>Wiki mejor ordenada.</li>\n</ul>\n<p>@Miembro BTC</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-10-07_1557510996459782315.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-10-07_1557510997319753728.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-09-10-damas-y-caballeros-tenemos-avanc",
+      "date": "2026-09-10",
+      "year": "2026",
+      "month": "2026-09",
+      "title": "Damas y caballeros: Tenemos avances...",
+      "excerpt": "1. Reintegración de bedrock. Sé que había mencionado anteriormente que bedrock no tendría soporte. Pero, luego de pensarlo mucho... Debido a los requisitos míni…",
+      "html": "<p><strong>1. Reintegración de bedrock.</strong></p>\n<ul>\n<li>Sé que había mencionado anteriormente que bedrock no tendría soporte. Pero, luego de pensarlo mucho...</li>\n<li>Debido a los requisitos mínimos de java, hay algún que otro jugador que no tengan la posibilidad de poderlo jugar.</li>\n<li><em>¿No que se puede jugar java desde el móvil? </em>Si, pero configurarlo hasta lograr algo deseado requiere de tiempo y mucha paciencia, y dudo mucho que los jugadores interesados vayan a tomarse su tiempo en hacer todo ese proceso. <em>¿Es posible?</em> Sí, pero requiere tiempo. Es más facil reintegrar a bedrock en el servidor. <em>¿Se recomienda java en el móvil antes de bedorck?</em> Sí, pero es algo muy técnico y que pocos han logrado hacerlo funcionar y cada móvil funciona diferente.</li>\n<li>Ya hay una ip de prueba en creativo, pero está no se ha hecho pública aún.</li>\n<li>Posdata: Es probable que los jugadores de bedrock vean cosas raras debido a los cambios que se estarán agregando a java.</li>\n</ul>\n<p><strong>2. Datapacks</strong></p>\n<ul>\n<li>Se está trabajando en desarrollar un sistema que permita automatizar y con menos clics tanto el texturepack para java, como para bedrock, como para los datapacks. Esto es para ahorrarnos dolores de cabeza en el futuro y que solo sea cambiar menos cosas al momento de actualizar.</li>\n</ul>\n<p><strong>3. Modelos de bedorck a java</strong></p>\n<ul>\n<li>Se está desarrollando un sistema automatizado que permita trasladas modelos 3d de varios texturepacks y addons a un mismo texturepack para java. No ha sido nada fácil ya que los modelos 3d entre ambas versiones difieren mucho. Y cuando digo mucho, es MUCHO.</li>\n</ul>\n<p><strong>4. Locator bar personalizado</strong></p>\n<ul>\n<li>Se ha conseguido que al tener un único diseño de icono en la locator bar se convierta en sus versiones más pequeñas. Así, el proceso de diseño se hará más corto.</li>\n</ul>\n<p><strong>5. Convertidor de texturepack java a bedrock</strong></p>\n<ul>\n<li>Aunque ya hay herramientas que lo faciliten, no están a la altura de hacerlo a un solo clic para tenerlo a la par con java.</li>\n</ul>\n<p>||@Miembro BTC ||</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-09-10_1547744089535942666.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-09-03-mucho-texto",
+      "date": "2026-09-03",
+      "year": "2026",
+      "month": "2026-09",
+      "title": "Mucho Texto",
+      "excerpt": "Agregados: Rediseño de la wiki por categorías y artículos. Nuevas pinturas: > 4x2 = Dogger_BDay (by Aguila003). > 4x2 = Soshy's Plane (by Soshy). Sistema automa…",
+      "html": "<p><strong>Agregados:</strong></p>\n<ul>\n<li>Rediseño de la wiki por categorías y artículos.</li>\n<li>Nuevas pinturas:</li>\n<li>&gt; 4x2 = Dogger_BDay (by Aguila003).</li>\n<li>&gt; 4x2 = Soshy's Plane (by Soshy).</li>\n<li>Sistema automatizado para el resourcepack más reciente (latest github download): Solo deben entrar al servidor y se les descarga el resourcepack.</li>\n</ul>\n<p><strong>Eliminados:</strong></p>\n<ul>\n<li>Info-tools datapack: Agregaba información a los items reloj, silla de montar, brújula. Removido porque el f3 en day_count resuelve ese problema.</li>\n<li>Re-vault datapack: Reseteaba el loot de un vault cada 3-5 horas. Rompe la exploración del mundo. Alternativa con el comando /player.</li>\n<li>Herobrine.</li>\n</ul>\n<p>|| @Miembro BTC ||</p>"
+    },
+    {
+      "id": "2026-09-03-cambios-en-discord",
+      "date": "2026-09-03",
+      "year": "2026",
+      "month": "2026-09",
+      "title": "CAMBIOS EN DISCORD",
+      "excerpt": "Antigua miembro del staff reincorporado. Bot de tickets de regreso (por fin). Menos canales de chat: Se eliminaron los innecesarios. Roles reestructurados. Role…",
+      "html": "<ul>\n<li>Antigua miembro del staff reincorporado.</li>\n<li>Bot de tickets de regreso (por fin).</li>\n<li>Menos canales de chat: Se eliminaron los innecesarios.</li>\n<li>Roles reestructurados.</li>\n<li>Roles adicionales tipo artista, productor, etc...</li>\n</ul>\n<p><strong>Soon...</strong></p>\n<ul>\n<li>Mejor sistema de experiencia al entrar al servidor de discord.</li>\n</ul>"
+    },
+    {
+      "id": "2026-08-29-anuncio-del-servidor",
+      "date": "2026-08-29",
+      "year": "2026",
+      "month": "2026-08",
+      "title": "Anuncio del servidor",
+      "excerpt": "Sean cautelosos y si pueden, avísen a otros administradores de otros servidores sobre este tipo de jugador llamado La Quinta Columna. Su nombre aparece como Fif…",
+      "html": "<p>Sean cautelosos y si pueden, avísen a otros administradores de otros servidores sobre este tipo de jugador llamado <strong>La Quinta Columna</strong>.</p>\n<p>Su nombre aparece como <strong>FifthColumnMC</strong> (o algún chistoso haciéndose pasar por eso).</p>\n<p>Bien tengo entendido que es un grupo organizado o es un jugador que hace raideos tanto algunos servidores de discord, como a servidores minecraft.</p>\n<p>Sé que últimamente el servidor no ha tenido buenos momentos, han habido problemas, discuciones, y sé que hay gente que podría llegar a odiar por malas desiciones que se hayan tomado en el pasado.</p>\n<p>Pero por el momento, me alegra saber que tenemos una bendita whitelist.</p>\n<p>Esto lo digo porque, NO ES NORMAL que alguien haya encontrado este servidor así de a gratis con los cientos que hay en internet... me es raro y huele mal.</p>\n<p>Me es triste que haya gente malintencionada en internet. Espero que ninguno esté involucrado en este tipo de relaciones porque no es ni nada lindo ni chistoso este tipo cosas.</p>\n<p>Pero si sé una cosa:</p>\n<p><em>\"Cada uno siembra lo que cosecha porque llegará el momento en que el tiempo le dará la razón al que la tiene.\"</em></p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-08-29_1543446848185040916.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-08-29_1543446848558211133.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-08-01-mejores-servidores-menos-lag-bon",
+      "date": "2026-08-01",
+      "year": "2026",
+      "month": "2026-08",
+      "title": "MEJORES SERVIDORES - MENOS LAG - BONITA IP",
+      "excerpt": "Ok, lo admito. Seguir hosteando un servidor que ha estado creciendo durante 2026 ha sido bastante complicado debido a factores externos que no puedo controlar p…",
+      "html": "<p>Ok, lo admito. Seguir hosteando un servidor que ha estado creciendo durante 2026 ha sido bastante complicado debido a factores externos que no puedo controlar por mi cuenta.</p>\n<p>Así que les doy mi ultimatum: Unos mejores servidores, humildes, pero potentes... el nuevo host promete mucho.</p>\n<p><strong>Esto es lo que cambia:</strong></p>\n<ul>\n<li>El mapa web se actualiza cada hora.</li>\n<li>Procesadores mejorados: De un intel i5-8gen 2.4-3.2GHz a 9 9950X – 5.7 GHz</li>\n<li>Memoria ram algo reducida: El survival pasa a tener 12gb ddr3 a 7gb ddr4, El creativo pasa de 8gb ddr3 a 3gb ddr4 (cuando sea necesario mejorar la ram, se mejorará).</li>\n<li>Ip más bonita y elegante (ya no más playit.gg).</li>\n<li>Servidores 24/7.</li>\n<li>Reinicio de los servidores cada 12h.</li>\n</ul>\n<p>Luego subo la versión del modpack para modrinth con otros mods actualizados, recuerden de leer la información por si tienen dudas, está en nuestra web.</p>\n<p>También hay una sección para aportes económicos voluntarios en la web.</p>\n<p><a href=\"https://btc.tarquitet.com/#inicio\" target=\"_blank\" rel=\"noopener noreferrer\">https://btc.tarquitet.com/#inicio</a></p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-08-01_1533164721472016544.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-08-01_1533164721786851338.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-07-31-anuncio-del-servidor",
+      "date": "2026-07-31",
+      "year": "2026",
+      "month": "2026-07",
+      "title": "Anuncio del servidor",
+      "excerpt": "He notado que el servidor ha presentado muchos problemas estos últimos días. Agradecería si ayudarán indicando exactamente los problemas. He realizado una encue…",
+      "html": "<p>He notado que el servidor ha presentado muchos problemas estos últimos días. Agradecería si ayudarán indicando exactamente los problemas. He realizado una encuesta para que los reporten.</p>\n<p>Cualquier duda pueden indicarlo en (canal de Discord)</p>\n<p><a href=\"https://forms.gle/KWoK7SJaxnqCsJWo9\" target=\"_blank\" rel=\"noopener noreferrer\">https://forms.gle/KWoK7SJaxnqCsJWo9</a></p>"
+    },
+    {
+      "id": "2026-07-10-los-guias-y-tutoriales-ahora-est",
+      "date": "2026-07-10",
+      "year": "2026",
+      "month": "2026-07",
+      "title": "Los guías y tutoriales ahora estarán tanto en español como en inglés.",
+      "excerpt": "",
+      "html": "<p><a href=\"https://builtechraft.tarquitet.com/wiki/#01-introduccion\" target=\"_blank\" rel=\"noopener noreferrer\">https://builtechraft.tarquitet.com/wiki/#01-introduccion</a></p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-07-10_1525359563271045120.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-06-23-notificaciones-del-servidor-a-lo",
+      "date": "2026-06-23",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "NOTIFICACIONES DEL SERVIDOR A LOS USUARIOS",
+      "excerpt": "Ahora los servidores darán una indicación cuando estos vayan a iniciar o a detenerse a los usuarios en los canales: #survival-chat #creativo-chat Ojo que eso po…",
+      "html": "<p>Ahora los servidores darán una indicación cuando estos vayan a iniciar o a detenerse a los usuarios en los canales:</p>\n<p>#survival-chat</p>\n<p>#creativo-chat</p>\n<p>Ojo que eso podría llenarse de muchos mensajes, recomendamos tenerlo muteado.</p>"
+    },
+    {
+      "id": "2026-06-22-servidores-actualizados-a-la-26-",
+      "date": "2026-06-22",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "SERVIDORES ACTUALIZADOS A LA 26.2",
+      "excerpt": "Cambios: Mods y mundo actualizados a la versión 26.2 - Chaos Cubes Drop! Casi se cambia de nuevo el sistema de tumbas... casi... Esperemos ningún desastre con l…",
+      "html": "<p><strong>Cambios:</strong></p>\n<ul>\n<li>Mods y mundo actualizados a la versión 26.2 - Chaos Cubes Drop!</li>\n<li>Casi se cambia de nuevo el sistema de tumbas... casi...</li>\n<li>Esperemos ningún desastre con las tumbas como las otras veces</li>\n<li>Ya no se puede regresar a la versión 1.21.11.</li>\n</ul>\n<p><strong>Mods retirados:</strong></p>\n<ul>\n<li><strong>SkinRestorer:</strong> Agregaba el comando /skin. No a todos los jugadores se les actualizaba la skin. Confusiones al momento de usar el comando. Es más fácil cambiar la skin desde la web donde fue creada la cuenta. Volverá si algo ocurre con el sistema premium para los jugadores ely.by.</li>\n</ul>\n<p><strong>Novedades a futuro:</strong></p>\n<ul>\n<li>Se agregarán otros datapacks dependiendo de lo que vaya a necesitar.</li>\n<li>Se creará un sistema para facilitar el manejo del texturepack para todos.</li>\n<li>Se moverán las (canal de Discord) a la página web.</li>\n<li>Renovación a la página web.</li>\n</ul>\n<p><strong>Experimentales:</strong></p>\n<ul>\n<li>Mapa web liviano y rápido que el actual 3D (nadie lo usa?) + externo del servidor principal.</li>\n<li>Sistema de marcadores más sencillo con los banners y mapas sin depender de mods.</li>\n<li>Cartas pokémon decorativas.</li>\n<li>Peluches decorativos.</li>\n<li>Monedas y sistema de tradeo custom (expansión del vanilla).</li>\n<li>Avión en construcción.</li>\n</ul>\n<p>~~||Recuerden que tenemos nuestro servidor neoforge-1.21.1 con un modpack de Create. Capturas en (canal de Discord) .Más información con <strong>Soshyඞ</strong> ||~~</p>"
+    },
+    {
+      "id": "2026-06-22-anuncio-del-servidor",
+      "date": "2026-06-22",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Anuncio del servidor",
+      "excerpt": "Modpack de mdorinth actualizado a la 26.2 en estado alpha.",
+      "html": "<p>Modpack de mdorinth actualizado a la 26.2 en estado alpha.</p>"
+    },
+    {
+      "id": "2026-06-18-sobre-la-actualizacion-26-2",
+      "date": "2026-06-18",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "SOBRE LA ACTUALIZACIÓN 26.2",
+      "excerpt": "Esta semana salió la actualización vanilla 26.2. Algunos mods se actualizaron el mismo día en que salió, PERO, no todos los mods están actualizados. Toca tener…",
+      "html": "<p>Esta semana salió la actualización vanilla 26.2.</p>\n<p>Algunos mods se actualizaron el mismo día en que salió, PERO, no todos los mods están actualizados.</p>\n<p>Toca tener un poco de paciencia. Normalmente entre los 7 a 15 días deben estar todos actualizados; aún así, pueden ver el progreso de la actualización en el google sheets:</p>\n<p><a href=\"https://discord.com/channels/908112152181764097/1364805471848108052\" target=\"_blank\" rel=\"noopener noreferrer\">https://discord.com/channels/908112152181764097/1364805471848108052</a></p>\n<p><strong>Posdata:</strong></p>\n<p>Es posible que el mod SkinRestorer con el comando /skin pueda ser removido. Esto es por confusión y dificultad en su uso.</p>\n<p>Aparte, los jugadores pueden cambiar su skin desde la página en que crearon su cuenta:</p>\n<ul>\n<li>Ely.by: En la página y en su perfil pueden hacer el cambio.</li>\n<li>Mojang: En la página de minecraft, en el launcher oficial, en el mismo prism launcher al gestionar la cuenta/perfil.</li>\n</ul>"
+    },
+    {
+      "id": "2026-06-16-anuncio-del-servidor",
+      "date": "2026-06-16",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Anuncio del servidor",
+      "excerpt": "Se ha agregado un tutorial sobre como usar el datapack de las cabezas custom para decoración.",
+      "html": "<p>Se ha agregado un tutorial sobre como usar el datapack de las cabezas custom para decoración.</p>\n<p><a href=\"https://discord.com/channels/908112152181764097/1516245027612000266\" target=\"_blank\" rel=\"noopener noreferrer\">https://discord.com/channels/908112152181764097/1516245027612000266</a></p>"
+    },
+    {
+      "id": "2026-06-11-una-disculpa-casi-ocurre-el-fin-",
+      "date": "2026-06-11",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "UNA DISCULPA (casi ocurre el fin del mundo)",
+      "excerpt": "Sinceramente, soy el único responsable de esto. Y lo admito: fue por vago y no irme a dormir. Por querer recuperar la información de un jugador, (y mía por una…",
+      "html": "<p>Sinceramente, soy el único responsable de esto. Y lo admito: fue por vago y no irme a dormir.</p>\n<p>Por querer recuperar la información de un jugador, (y mía por una muerte tonta el día 10 de junio en el nether) sin querer y sin revisar correctamente:</p>\n<ul>\n<li>No se hizo una copia de seguridad del servidor actual (hubo copias desaparecidas por que no se realizaron).</li>\n<li>No se revisó una copia de los chunks del servidor en caso de emergencia (no recuperaban la infomación guardada, osea... bruh).</li>\n</ul>\n<p>La supuesta copia de seguridad del día 10 de junio estaba corrupta y eliminó los 6 años del mundo de builtechraft por uno nuevo sin el progreso de ninguno de nosotros. La copia de seguridad más estable y sin errores era del día 7 de junio.</p>\n<p>Una solución fue hacer este plan:</p>\n<ul>\n<li>El servidor cuenta con dos copias de seguridad: Un .zip con todo lo importante del server cuando se inicia el servidor y otro llamado snapshots que solamente guarda los archivos alterados o cambiados cada hora que pasa el servidor (el fallo estuvo con las últimas snapshots). Usaría la copia del día 7 de junio para tener los chunks e inventarios actuales o lo más cercano posible. La copia del día 6 de junio para recuperar otros inventarios perdidos del día 10 de junio. Las snapshots del día 10 de junio para intentar recuperar los chunks de las construcciones de algunos jugadores (no se pudo).</li>\n</ul>\n<p>Ya se habló con los jugadores que estuvieron en el servidor durante los días 7 al 10 de junio. Para pedir disculpas, aclarar las cosas e intentar recuperar sus cosas. Algunos aceptaron rehacer y continuar con las construcciones porque según ellos ·tampoco se perdió mucho\" de su progreso; otros aceptaron la recuperación de sus inventarios con el intercambio y renombramiento de los archivos.</p>\n<p>Solo puedo decir: Perdón por los problemas. Mejoraré ese sistema de respaldos en lo posible para recuperar alguna mala desición y evitar estos problemas en el futuro.</p>\n<ul>\n<li>Tarquitet</li>\n</ul>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-06-11_1514703971888009247.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-06-11-anuncio-del-servidor",
+      "date": "2026-06-11",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Anuncio del servidor",
+      "excerpt": "Extra: Disfruten del mundial. No tengo mucho interés en el fútbol pero que lo disfruten",
+      "html": "<p>Extra: Disfruten del mundial. No tengo mucho interés en el fútbol pero que lo disfruten</p>"
+    },
+    {
+      "id": "2026-06-10-se-han-realizado-mini-cambios-in",
+      "date": "2026-06-10",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Se han realizado mini cambios internos al servidor.",
+      "excerpt": "Cambios internos al servidor: EasyWhitelist eliminado: Ahora se estará utilizando la whitelist oficial de vanilla para permitir el ingreso. Permitiendo también…",
+      "html": "<p><strong>Cambios internos al servidor:</strong></p>\n<p><strong>- EasyWhitelist eliminado:</strong> Ahora se estará utilizando la whitelist oficial de vanilla para permitir el ingreso. Permitiendo también el ingreso a los jugadores no premium con ely.by. Esto facilita aún más el trabajo del staff.</p>\n<p><strong>- Discord bot mod cambiado:</strong> Muchas novedades, poco uso. Los jugadores han visto un mensaje molesto solicitando una vinculación de sus cuentas de minecraft con el servidor de discord. Se intentó remover el mensaje pero no se pudo. Solución? Cambiar de mod. Ahora este bot puede reportar incluso actividades de los jugadores en el mundo, como colocar tnt o lava</p>\n<ul>\n<li><strong>Datapack silence me - eliminado:</strong> Ningún jugador lo ha utilizado. Este datapack te permitía usar una nametag renombrada como silence_me callar al mob.</li>\n<li><strong>Datapack Players drop heads - eliminado: </strong>Si, que chistoso tener la cabeza del jugador al ser asesinado por otro jugador. Pero cuando se acumulan las muertes, se acumulan las cabezas. Llega a ser molesto para el inventario.</li>\n<li><strong>Return my quartz items from my quartz blocks - eliminado:</strong> Ni idea del porqué mojang no lo ha hecho oficial, pero, el cuarzo se puede farmear tradeando con los piglins y se pueden comprar bloques de cuarzo con el aldeano encargado de la afiladora (el cuarzo solo se utiliza para sus bloques o las armor trims, no tiene otra utilidad).</li>\n</ul>\n<p><strong>Posiblemente se eliminen estos mods:</strong></p>\n<ul>\n<li><strong>SkinRestorer:</strong> Teóricamente, cuando un jugador entra, ya coloca su skin. Si no, puede cambiarla en la misma página web donde creó su cuenta, se desconecta y entra y listo. Aparte, esos comandos están confundiendo algunos jugadores(¿</li>\n</ul>\n<p>Si algún jugador tiene algún problema para entrar, experiencia en el servidor, lag, problema en el mundo, o bien, quiere recuperar algunas de las características eliminadas (debe usar buenos argumentos y fundamentos), puede repotarlo en (canal de Discord)</p>"
+    },
+    {
+      "id": "2026-06-10-anuncio-del-servidor",
+      "date": "2026-06-10",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Anuncio del servidor",
+      "excerpt": "Postada: Si a alguien le aparece el error de no estar en la whitelist al momento de ingresar. Por favor, avisarme que parece ser que accidentalmente, se elimina…",
+      "html": "<p>Postada: Si a alguien le aparece el error de no estar en la whitelist al momento de ingresar. Por favor, avisarme que parece ser que accidentalmente, se eliminaron algunos nombres.</p>"
+    },
+    {
+      "id": "2026-06-04-aqui-su-zorrolobo-favorito-y-de-",
+      "date": "2026-06-04",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Aquí su zorrolobo favorito y de confianza",
+      "excerpt": "Como muchos saben, Builtechraft corre desde mi laptop, y después de llevar tanto tiempo encendida, necesito darle un respiro (¡y también a mis oídos con los ven…",
+      "html": "<p>Como muchos saben, <strong>Builtechraft</strong> corre desde mi laptop, y después de llevar tanto tiempo encendida, necesito darle un respiro (¡y también a mis oídos con los ventiladores! ). La idea es no superar las 16 horas con los servidores activos diarios para cuidar el equipo.</p>\n<p>Además, he ajustado los horarios basándome en los patrones de entrada de ustedes, a ver si así logramos coincidir más (aunque he notado que son más nocturnos, eh?).</p>\n<p>Por lo tanto, los <strong>nuevos horarios y configuraciones automáticas</strong> aplicarán tanto para el servidor <strong>Survival</strong> como para el <strong>Creativo</strong>.</p>\n<p><strong>HORARIOS DE APERTURA Y CIERRE (Hora Colombia - GMT-5)</strong></p>\n<p>&gt; <strong>Lunes a Viernes:</strong></p>\n<p>&gt; <strong>Abre:</strong> 12:00 p. m.</p>\n<p>&gt; <strong>Cierra:</strong> 12:30 a. m.</p>\n<p>&gt; <strong>Sábados y Domingos:</strong></p>\n<p>&gt; <strong>Abre:</strong> 9:00 a. m.</p>\n<p>&gt; <strong>Cierra:</strong> 12:30 a. m.</p>\n<p><strong>SISTEMA DE RESPALDOS</strong></p>\n<p>&gt; <strong>Respaldo Completo:</strong> Todos los días a las 10:00 a. m. .</p>\n<p>&gt; <strong>Snapshots por hora:</strong> Desde las 10:00 a. m. hasta las 12:30 a. m. se guarda una copia rápida.</p>\n<p><strong>ACTUALIZACIONES EXTRAS</strong></p>\n<ul>\n<li><strong>Página web actualizada:</strong> Le he hecho algunos mini cambios a nuestra web <a href=\"https://builtechraft.tarquitet.com\" target=\"_blank\" rel=\"noopener noreferrer\">builtechraft.tarquitet.com</a>. ¡Pásense a ver!</li>\n<li><strong>¡Nuestro Servidor de Mods!</strong> Para los que buscan algo diferente, tenemos un servidor de mods con <strong>Create</strong> para <strong>NeoForge 1.21.1</strong>. Si quieren más información o los mods necesarios, pueden hablar con <strong>Soshyඞ</strong> .</li>\n</ul>\n<p><strong>SOPORTE Y SUGERENCIAS</strong></p>\n<p>Si tienen dudas, ideas o necesitan ayuda, recuerden usar los canales correspondientes:</p>\n<ul>\n<li>Canal de sugerencias #│sugerencias│</li>\n<li>Canal de soporte (canal de Discord)</li>\n<li>Si es algo urgente, pueden hacer ping al rol de <strong>Staff</strong></li>\n<li>Canal de create (canal de Discord)</li>\n</ul>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-06-04_1512296268536483960.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-06-04-anuncio-del-servidor",
+      "date": "2026-06-04",
+      "year": "2026",
+      "month": "2026-06",
+      "title": "Anuncio del servidor",
+      "excerpt": "Ajustado para que la hora esté ajustada al horario de cada usuario.",
+      "html": "<p>Ajustado para que la hora esté ajustada al horario de cada usuario.</p>"
+    },
+    {
+      "id": "2026-05-27-novedades-poco-novedosas",
+      "date": "2026-05-27",
+      "year": "2026",
+      "month": "2026-05",
+      "title": "NOVEDADES POCO NOVEDOSAS",
+      "excerpt": "Verán, he tratado de tomar las mejores decisiones para este servidor, escenarios posibles, variables a considerar, que pasaría si Cambios internos al servidor:…",
+      "html": "<p>Verán, he tratado de tomar las mejores decisiones para este servidor, escenarios posibles, variables a considerar, que pasaría si</p>\n<p><strong>Cambios internos al servidor:</strong></p>\n<ul>\n<li>*<em>Se ha removido el mod </em>Krypton<em>:</em>* Permite optimizar las acciones que realiza el jugador entre servidor y jugador. hay bugs reportados donde desaparecen algunos mobs, items, y errores de renderizado. Algunas veces hasta expulsaba a los jugadores de maneras aleatorias y extrañas.</li>\n<li>*<em>El mod </em>GeyserMC<em> removido:</em>* Sinceramente, son muy pocos los de bedorck y así mismo, creo y me atrevo a decir que @Jugador Java está mejor optimizado que @Jugador Bedrock . Hoy en día, considero que NO es cómodo jugar en bedrock como en java, y java se puede jugar hasta en un teléfono móvil (no es broma, si se puede xd). Pueden intentar pasarse de bedrock a java.</li>\n<li><strong>Simple Voice Chat:</strong> No es que sea inutil, pero todos usan discord, algunos discord desde el móvil, otros juegan sin mods. Así que... aja.</li>\n</ul>\n<p><strong>Mods como:</strong></p>\n<ul>\n<li><strong>Syncmatica</strong>, un mod que permite ver a todos los usuarios con el mod litematica el mismo plano sin la necesidad de compartir el archivo. Bueno, ese archivo no es muy pesado y creo que aprendiendo a usar el mod se puede dominar su uso. Sigue en cuerda floja.</li>\n</ul>\n<p><strong>Respecto a Bedorck:</strong></p>\n<ul>\n<li>Para los que no esten enterados: Minecraft Java esta mejorando poco a poco su optimización en lo posible y eso ha hecho un cambio interno en su código que provoca que a futuro, cualquier dispositivo antiguo no tenga soporte. Si algo como eso pasa, reconsideraré a bedrock. Pero por el momento, no.</li>\n</ul>\n<p>Actualmente contamos con menos de 30 mods/datapacks para poder actualizar el servidor a las futuras versiones.</p>\n<ul>\n<li>Sugerencias en #│sugerencias│</li>\n<li>Problemas en (canal de Discord)</li>\n<li>Pueden invocar al staff si necesitan ayuda.</li>\n<li>Información del servidor en <a href=\"https://builtechraft.tarquitet.com\" target=\"_blank\" rel=\"noopener noreferrer\">aquí</a> (página con reajustes en progreso).</li>\n</ul>"
+    },
+    {
+      "id": "2026-05-25-anuncio-del-servidor",
+      "date": "2026-05-25",
+      "year": "2026",
+      "month": "2026-05",
+      "title": "Anuncio del servidor",
+      "excerpt": "Ｔａｒｑｕｉｔｅｔ》ターキテト's poll Si por algún motivo bedrock dejaría de tener soporte en Builtechraft (por razones técnicas e internas) ¿Estarías dispuesto en cambiarte a…",
+      "html": "<p>Ｔａｒｑｕｉｔｅｔ》ターキテト's poll Si por algún motivo bedrock dejaría de tener soporte en Builtechraft (por razones técnicas e internas) ¿Estarías dispuesto en cambiarte a java para una experiencia más decente sin los problemas que da bedrock? has closed.</p>"
+    },
+    {
+      "id": "2026-05-18-anuncio-del-servidor",
+      "date": "2026-05-18",
+      "year": "2026",
+      "month": "2026-05",
+      "title": "Anuncio del servidor",
+      "excerpt": "Los servidores estarán en mantenimiento el día de hoy para preparar la actualización 26.1.2 Mientras tanto",
+      "html": "<p>Los servidores estarán en mantenimiento el día de hoy para preparar la actualización 26.1.2</p>\n<p>Mientras tanto</p>"
+    },
+    {
+      "id": "2026-05-18-servidor-actualizado-a-la-26-1-2",
+      "date": "2026-05-18",
+      "year": "2026",
+      "month": "2026-05",
+      "title": "Servidor actualizado a la 26.1.2",
+      "excerpt": "Modpack para los jugadores que jueguen y les interese jugar con mods. Estos son los cambios técnicos en el servidor: Java 21 a Java 25. Se ha eliminado el datap…",
+      "html": "<p>Modpack para los jugadores que jueguen y les interese jugar con mods.</p>\n<p><a href=\"https://modrinth.com/modpack/builtechraft-client-mods\" target=\"_blank\" rel=\"noopener noreferrer\">https://modrinth.com/modpack/builtechraft-client-mods</a></p>\n<p>Estos son los cambios técnicos en el servidor:</p>\n<ul>\n<li>Java 21 a Java 25.</li>\n<li>Se ha eliminado el datapack que retorna los días cuando un jugador duerme: Habían comandos para cambiar sus estilos en chat, titulo en pantalla, hotbar. Pero, era algo molesto.</li>\n<li>Se ha eliminado el mod Audioplayer, este permitía agregar canciones custom en discord usando comandos y links. Prefiero dar prioridad a los texturepacks, es más fácil de controlar y los comandos con confusos. Estaré al tanto si alguien le interesa probarlo a futuro.</li>\n<li>Datapack que permite descraftear los bloques de cuarzo al mineral de cuarzo.</li>\n<li>Se ha eliminado el soporte de versiones múltiples: Algunos jugadores tenían problemas al jugar en una versión distinta a la versión principal, ya sea que los saque el servidor o incompatiblidad con algún mod.</li>\n<li>Lo anterio hace referencia a que SÍ o Sí solo podrán entrar al servidor con la versón indicada.</li>\n</ul>\n<p>Próximamente videos guía y tutorial para usar otros datapacks de cabezas custom.</p>\n<p>Cualquier duda en (canal de Discord)</p>\n<p>Sugerencias e ideas en #│sugerencias│</p>\n<p>Cualquier duda pueden hacer ping al staff</p>\n<p>Cualquier problema encontrado, reportarlo por los canales del servidor o por (canal de Discord)</p>\n<p>Posdata:</p>\n<ul>\n<li>Se ha removido un mod que permitía a los jugadores no premium de bedrock entrar al servidor, esto es por un bug en la última versión DEL MOD. Toca ser pacientes hasta que lo solucionen.</li>\n<li>Lo anterior podría provocar que jugadores que no tengan el juego comprado tengan dificultades para entrar, o bien, les pidan una cuenta premium para entrar (no nos hacemos responsables por lo anteriormente mencionado).</li>\n</ul>"
+    },
+    {
+      "id": "2026-04-24-modpack-actualizado",
+      "date": "2026-04-24",
+      "year": "2026",
+      "month": "2026-04",
+      "title": "Modpack actualizado",
+      "excerpt": "Ahora tenemos disponible la versión del modpack en la 1.2.3 para la versión de java 1.21.11. pueden seguir jugando con la versión que ya tienen, con sus mods ac…",
+      "html": "<p>Ahora tenemos disponible la versión del modpack en la 1.2.3 para la versión de java 1.21.11. pueden seguir jugando con la versión que ya tienen, con sus mods actuales o elegir o descargar/ actualizarse.</p>\n<p>He aquí algunos datos relevantes:</p>\n<ul>\n<li>Mods de optimización actualizados.</li>\n<li>Super chunks del mod Bobby actualizados con las nuevas ips.</li>\n<li>Minimapa voxelmap agregado: Journeymap no es malo, pero tener un mapa de 3gb no vale la pena. Si tienen problemas con el minimapa hay una versión donde dice \"No Voxelmap\", agrega los mods pero sin el mod de minimapa para que lo instalen cada uno por su cuenta.</li>\n<li>Mod para escribir con distintas fuentes de letra en los carteles.</li>\n<li>Mod que mejora la interfaz y edición del libro.</li>\n<li>Mod que optimiza los cofres como si fuesen bloques.</li>\n<li>Mod que mejora la interfaz de la bundle/mochilita/bolsita.</li>\n<li>Mod que esconde ese mensaje de mensajes no verificados al entrar al servidor.</li>\n<li>Mod que permite tener personalizaciones locas con los armorstands</li>\n</ul>\n<p>Gracias a <strong>Kasumi kas</strong> por la sugerencia y de notificar el problema sobre qué o cuál versión es la correcta para utilizarse.</p>\n<p>Gracias a <strong>Soshyඞ</strong> por dejarme ver la complejidad del uso de los mods y su confusión. Próximamente agregaré un mapa guía de las teclas y tutoriales sobre como utilizar algunos de los mods (en progreso).</p>\n<p>Pueden encontrar más información en:</p>\n<p><a href=\"https://discord.com/channels/908112152181764097/1468775955442172068\" target=\"_blank\" rel=\"noopener noreferrer\">https://discord.com/channels/908112152181764097/1468775955442172068</a></p>\n<p><a href=\"https://discord.com/channels/908112152181764097/1477417254428610691\" target=\"_blank\" rel=\"noopener noreferrer\">https://discord.com/channels/908112152181764097/1477417254428610691</a></p>\n<p>Cualquier ayuda pueden reportarlo al</p>\n<p>Recuerden seleccionar sus roles en &lt;id:customize&gt;</p>\n<p>Cualquier duda en (canal de Discord)</p>\n<p>Información y guías (canal de Discord)</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-04-24_1497348864724959313.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-04-21-anuncio-del-servidor",
+      "date": "2026-04-21",
+      "year": "2026",
+      "month": "2026-04",
+      "title": "Anuncio del servidor",
+      "excerpt": "Ahora los mapas webs tratarán de actualizar los cambios realizados en el mundo cada hora. Gracias a Soshyඞ por la sugerencia. Ahora (y probablemente) al spawnea…",
+      "html": "<ul>\n<li>Ahora los mapas webs tratarán de actualizar los cambios realizados en el mundo cada hora. Gracias a <strong>Soshyඞ</strong> por la sugerencia.</li>\n<li>Ahora (y probablemente) al spawnear jugadores tipo bots aparezcan con los nombres <em>bot_nombre_fake</em>. Gracias a <strong>𝔜𝔞𝔯𝔢𝔩</strong> por la idea</li>\n</ul>\n<p>Posiblemente pronto (puede ser descartado):</p>\n<ul>\n<li>||Happy ghast más rápidos?||</li>\n</ul>"
+    },
+    {
+      "id": "2026-04-21-modo-survival",
+      "date": "2026-04-21",
+      "year": "2026",
+      "month": "2026-04",
+      "title": "@Modo Survival",
+      "excerpt": "Se ha agregado el datapack que permite que, al matar un jugador (confío que no sea automorision), este suelte su cabeza. Esto permite farmear cabezas incluso si…",
+      "html": "<p>Se ha agregado el datapack que permite que, al matar un jugador (confío que no sea automorision), este suelte su cabeza. Esto permite farmear cabezas incluso si el jugador cambia de skin.</p>\n<p>Gracias a <strong>Soshyඞ</strong> por la sugerencia</p>\n<p>Próximamente se hará un tutorial explicando como obtener los cabezas, como usar las tumbas (no hay tuto aunque ya muchos lo saben usar), jugadores bots... etc</p>\n<p>Cualquier ayuda pueden reportarlo al</p>\n<p>Recuerden seleccionar sus roles en &lt;id:customize&gt;</p>\n<p>Cualquier duda en (canal de Discord)</p>\n<p>Información y guías (canal de Discord)</p>"
+    },
+    {
+      "id": "2026-04-08-mapas-en-linea",
+      "date": "2026-04-08",
+      "year": "2026",
+      "month": "2026-04",
+      "title": "MAPAS EN LÍNEA",
+      "excerpt": "Se realizaron muchos cambios a la página web del servidor Ahora podrán leer mejor la información sin confundirse. Mejor estructura del contenido. Mapas web inte…",
+      "html": "<p>Se realizaron muchos cambios a la página web del servidor <a href=\"https://discord.com/channels/908112152181764097/1479584068113924277\" target=\"_blank\" rel=\"noopener noreferrer\">https://discord.com/channels/908112152181764097/1479584068113924277</a></p>\n<ul>\n<li>Ahora podrán leer mejor la información sin confundirse.</li>\n<li>Mejor estructura del contenido.</li>\n<li>Mapas web integrados, solo tienen que ir al menú para ver el mapa de cada mundo.</li>\n</ul>\n<p>Posdata: El banner que ven en la segunda imagen, es una mini novedad que estaremos comentando próximamente.|| <em>En vez de usar comandos complejos para guardar puntos especiales o waypoints, utilizaremos una mecánica vanilla que ya tienen los mismos mapas del juego: Los banners renombrados (creo que soportan con diseño, no lo recuerdo), se guardan como un waypoint en tu mapa vanilla; a su vez, también se podrá guardar como un waypoint en el mapa web.</em>||</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-04-08_1491639484121485413.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-04-08_1491639484997959781.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-04-07-se-me-olvido-mencionar-estos-cam",
+      "date": "2026-04-07",
+      "year": "2026",
+      "month": "2026-04",
+      "title": "Se me olvidó mencionar estos cambios. Una disculpa.",
+      "excerpt": "Volvimos al método anterior que teníamos con builtechraft: Mundos separados para cada mundo y sus respectivas ips para @Jugador Java @Jugador Bedrock Esto se hi…",
+      "html": "<p>Volvimos al método anterior que teníamos con builtechraft:</p>\n<p>Mundos separados para cada mundo y sus respectivas ips para @Jugador Java @Jugador Bedrock</p>\n<p>Esto se hizo con el fin de agilizar un poquito las actualizaciones y que, desafortunadamente, uno de los plugins que utilizabamos para evitar el uso de contraseñas se ha dejado de actualizar.</p>\n<p>Si se consgiue hacerlo funcionar nuevamente, me lo pienso. Pero después de todo, ese comando tal /server confundía a otros jugadores y al final es lo mismo: Desconectarse e ir a otro servidor.</p>\n<p>Más información en:</p>\n<p>(canal de Discord)</p>\n<p>#│ip-server│</p>\n<p>Cualquier duda:</p>\n<p>(canal de Discord)</p>"
+    },
+    {
+      "id": "2026-04-01-chicos-noticias",
+      "date": "2026-04-01",
+      "year": "2026",
+      "month": "2026-04",
+      "title": "CHICOS!! NOTICIAS",
+      "excerpt": "SE VA MORIR EL SERVIDOR DE MINECRAFT YNOS DEDICAREMOS A USAR CRYPTOS Gracias por acompañarnos",
+      "html": "<p>SE VA MORIR EL SERVIDOR DE MINECRAFT YNOS DEDICAREMOS A USAR CRYPTOS</p>\n<p>Gracias por acompañarnos</p>"
+    },
+    {
+      "id": "2026-03-20-anuncio-del-servidor",
+      "date": "2026-03-20",
+      "year": "2026",
+      "month": "2026-03",
+      "title": "Anuncio del servidor",
+      "excerpt": "El día de hoy, en unas horas, estaré fuera de casa para visitar a mis padres este fin de semana. Me llevaré la laptop con los servidores y los dejaré encendidos…",
+      "html": "<p>El día de hoy, en unas horas, estaré fuera de casa para visitar a mis padres este fin de semana.</p>\n<p>Me llevaré la laptop con los servidores y los dejaré encendidos allá hasta que regrese nuevamente a mi casa</p>"
+    },
+    {
+      "id": "2026-03-18-cambio-de-internet",
+      "date": "2026-03-18",
+      "year": "2026",
+      "month": "2026-03",
+      "title": "Cambio de internet",
+      "excerpt": "Mi gente! El día de hoy se va hacer un cambio en el router y los cables de la internet de mi casa. Simplemente diré: Paciencia",
+      "html": "<p>Mi gente!</p>\n<p>El día de hoy se va hacer un cambio en el router y los cables de la internet de mi casa.</p>\n<p>Simplemente diré: Paciencia</p>"
+    },
+    {
+      "id": "2026-03-15-mantenimiento-de-servidores",
+      "date": "2026-03-15",
+      "year": "2026",
+      "month": "2026-03",
+      "title": "Mantenimiento de servidores",
+      "excerpt": "El día 16 de marzo no estarán los servidores activos por temas de mantenimiento. Posiblemente vuelvan a la actividad por la noche o bien, el día 17 de marzo.",
+      "html": "<p>El día 16 de marzo no estarán los servidores activos por temas de mantenimiento. Posiblemente vuelvan a la actividad por la noche o bien, el día 17 de marzo.</p>"
+    },
+    {
+      "id": "2026-03-13-temas-a-tratar-para-la-proxima-s",
+      "date": "2026-03-13",
+      "year": "2026",
+      "month": "2026-03",
+      "title": "Temas a tratar para la próxima semana:",
+      "excerpt": "1. El día miércoles 18 de marzo me harán un cambio en la internet de mi casa: De pasar a tener menos de 500mb ⬇ + 50mb ⬆ de velocidad en internet -> Ahora tendr…",
+      "html": "<p><strong>1. El día miércoles 18 de marzo me harán un cambio en la internet de mi casa:</strong></p>\n<p>De pasar a tener menos de 500mb ⬇ + 50mb ⬆ de velocidad en internet -&gt; Ahora tendré 900mb ⬇ ⬆ simétricas con fibra óptica.</p>\n<p><strong>2. No quiero dormir más al lado de un tractor, por favor:</strong></p>\n<p>El día lunes de la próxima semana.</p>\n<p>El computador está haciendo un ruido horrible, pero es por el ventilador... xd</p>\n<p>Este es el ruido por cierto: <a href=\"https://discord.com/channels/908112152181764097/1358121046263332891/1481121221327196281\" target=\"_blank\" rel=\"noopener noreferrer\">ruido</a></p>\n<p>Lleva más de 5 años sin lubricar esas aspas del ventilador, así que de paso, se hará limpieza</p>\n<p>Si se preguntan porque estan en desorden los días, meh.... aveces recuerdo las cosas así</p>"
+    },
+    {
+      "id": "2026-03-10-mini-correccion",
+      "date": "2026-03-10",
+      "year": "2026",
+      "month": "2026-03",
+      "title": "MINI CORRECCIÓN",
+      "excerpt": "Debido a algunos ajustes que se estuvieron realizando estos últimos días, algunos links están desactualizados. La información actualizada la van a poder encontr…",
+      "html": "<p>Debido a algunos ajustes que se estuvieron realizando estos últimos días, algunos links están desactualizados.</p>\n<p>La información actualizada la van a poder encontrar en (canal de Discord)</p>\n<p>Más específicos:</p>\n<p>Sobre la página web: (canal de Discord)</p>\n<p>Sobre el modpack: (canal de Discord)</p>\n<p>Como tener el modpack: <a href=\"https://discord.com/channels/908112152181764097/1477435957593772235\" target=\"_blank\" rel=\"noopener noreferrer\">14. Video tutorial</a></p>\n<p>Addons del modpack (java): (canal de Discord)</p>"
+    },
+    {
+      "id": "2026-02-28-addons-para-el-modpack-de-builte",
+      "date": "2026-02-28",
+      "year": "2026",
+      "month": "2026-02",
+      "title": "ADDONS PARA EL MODPACK DE BUILTECHRAFT",
+      "excerpt": "Para los que no sepan. Ｔａｒｑｕｉｔｅｔ》ターキテト lleva mucho tiempo revisando una manera de como mejorar el lag con este proyecto de Builtechraft. Entre eso, nuestro modp…",
+      "html": "<p>Para los que no sepan. <strong>Ｔａｒｑｕｉｔｅｔ》ターキテト</strong> lleva mucho tiempo revisando una manera de como mejorar el lag con este proyecto de Builtechraft.</p>\n<p>Entre eso, nuestro modpack oficial!!!</p>\n<ul>\n<li>Lo pueden descargar tanto en el prism launcher como en elyprism si no tienes una cuenta premium.</li>\n<li>Si no, debes descargar los mods manualmente</li>\n</ul>\n<p>El caso, estos addons son recursos extra que pueden descargar OPCIONALMENTE por si quieres jugar con una mejor experiencia:</p>\n<p>Encontrar otras zonas de nuestro mundo survival y creativo, carga de chunks muy acelerada para que no se fatiguen al volar con esas elytras e incluso ver a 32 chunks de renderizado (el servidor está limitado a 12 chunks por defecto).</p>\n<p>Desafortunadamente, bedrock no tiene soporte para este tipo de cosas.</p>\n<p>La información la pueden encontrar en (canal de Discord)</p>\n<p>Por cierto, se recomiendadescargarlo directamente en los launchers, pero si no quieren, pues... que se le va hacer??</p>\n<p><a href=\"https://modrinth.com/modpack/builtechraft-mods\" target=\"_blank\" rel=\"noopener noreferrer\">Link del modpack en web</a></p>\n<p>Recomendamos echarle un ojo a nuestra <a href=\"https://builtechraft.tarquitet.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Página Web</a> para más información</p>"
+    },
+    {
+      "id": "2026-02-22-nuestra-pagina-web",
+      "date": "2026-02-22",
+      "year": "2026",
+      "month": "2026-02",
+      "title": "NUESTRA PAGINA WEB",
+      "excerpt": "Hey chicos Aquí les presento la página web del servidor donde estarán las detalles sobre el proyecto, historia, objetivos, normas, algunas capturas, etc... Así…",
+      "html": "<p>Hey chicos</p>\n<p>Aquí les presento la página web del servidor donde estarán las detalles sobre el proyecto, historia, objetivos, normas, algunas capturas, etc...</p>\n<p>Así mismo, para dar información a personas que lleguen a estar interesadas en el proyecto o bien, de estar en un lugar de chill</p>\n<p>(ahora el problema será hacer publicidad y hacer videos en el servidor )</p>\n<p><a href=\"https://builtechraft.tarquitet.com/\" target=\"_blank\" rel=\"noopener noreferrer\">https://builtechraft.tarquitet.com/</a></p>"
+    },
+    {
+      "id": "2026-02-09-anuncio-del-servidor",
+      "date": "2026-02-09",
+      "year": "2026",
+      "month": "2026-02",
+      "title": "Anuncio del servidor",
+      "excerpt": "Se ha agregado en la tablist, la lista de jugadores que se puede ver con el tab, en qué servidor se encuentra. Con eso, los servidores no se sentiran \"tan solit…",
+      "html": "<p>Se ha agregado en la tablist, la lista de jugadores que se puede ver con el tab, en qué servidor se encuentra. Con eso, los servidores no se sentiran \"tan solitarios\" si alguien se mueve de un servidor a otro.</p>\n<p>Bedrock no puede ver esta novedad.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-02-09_1470604372969787476.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2026-02-03-anuncio-del-servidor",
+      "date": "2026-02-03",
+      "year": "2026",
+      "month": "2026-02",
+      "title": "Anuncio del servidor",
+      "excerpt": "Los servidores ahora estarán activos desde las 10 AM hasta la 1 AM",
+      "html": "<p>Los servidores ahora estarán activos desde las 10 AM hasta la 1 AM</p>"
+    },
+    {
+      "id": "2026-01-09-queridos-usuarios-queridos-herma",
+      "date": "2026-01-09",
+      "year": "2026",
+      "month": "2026-01",
+      "title": "Queridos usuarios... queridos hermanos.",
+      "excerpt": "Les aconsejo encarecidamente que por favor seleccionen sus roles <id:customize> Esto nos ayuda a tener informacion imporante y evitar preguntas innecesarias en…",
+      "html": "<p>Les aconsejo encarecidamente que por favor seleccionen sus roles &lt;id:customize&gt;</p>\n<p>Esto nos ayuda a tener informacion imporante y evitar preguntas innecesarias en el chat o atención por parte del</p>\n<p>Así mismo, les recomiendo que amablemente se tomen el timempo de leer la información en (canal de Discord) para conocer mucho más del servidor.</p>\n<p>Cualquier duda, pueden dejarla en (canal de Discord) o por algunos de nuestros canales disponibles (la idea del foro es evitar eso).</p>"
+    }
+  ]
+}
