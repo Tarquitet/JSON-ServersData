@@ -1,0 +1,213 @@
+{
+  "updatedAt": "2026-12-22T22:11:14.106Z",
+  "year": "2021",
+  "items": [
+    {
+      "id": "2021-12-25-server-under-maintenance-and",
+      "date": "2021-12-25",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SERVER UNDER MAINTENANCE AND...",
+      "excerpt": "The server will be temporarily offline for quick maintenance. It will be back online soon. Happy holidays!",
+      "html": "<p>The server will be temporarily offline for quick maintenance.</p>\n<p>It will be back online soon.</p>\n<p>Happy holidays!</p>"
+    },
+    {
+      "id": "2021-12-23-texture-pack-updated-java-pc",
+      "date": "2021-12-23",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "TEXTURE PACK UPDATED - JAVA/PC",
+      "excerpt": "The resource pack has been updated to simplify it a bit. What's in the pack: Colorful XP bar. Spyglass surprise. Remember the screaming goat meme? A reference f…",
+      "html": "<p>The resource pack has been updated to simplify it a bit.</p>\n<p><strong>What's in the pack:</strong></p>\n<ul>\n<li>Colorful XP bar.</li>\n<li>Spyglass surprise.</li>\n<li>Remember the screaming goat meme?</li>\n<li>A reference for anyone who knows <em>Keralis</em>.</li>\n<li>Adjusted some overly loud sounds.</li>\n<li>Built-in food indicator without needing a mod.</li>\n<li>Slightly optimized rain and snow.</li>\n<li>New Moon and new Sun.</li>\n<li>Happy Axolotl.</li>\n</ul>"
+    },
+    {
+      "id": "2021-12-15-it-asks-me-about-a-resource-pack",
+      "date": "2021-12-15",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "IT ASKS ME ABOUT A RESOURCE PACK - WHAT DO I DO???",
+      "excerpt": "The fix is simple (for Java players): Add the server to your server list instead of using Direct Connect, and set Server Resource Packs to Enabled (YES). It wil…",
+      "html": "<p>The fix is simple (for Java players):</p>\n<p>Add the server to your server list instead of using Direct Connect, and set Server Resource Packs to <strong>Enabled (YES)</strong>.</p>\n<p>It will download and install automatically.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2021-12-15_920720492850192384.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2021-12-14-server-connection-outage",
+      "date": "2021-12-14",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SERVER CONNECTION OUTAGE",
+      "excerpt": "As you may have noticed, nobody has been able to connect since yesterday at 8 PM due to an external issue with the internet provider. The server will remain clo…",
+      "html": "<p>As you may have noticed, nobody has been able to connect since yesterday at 8 PM due to an external issue with the internet provider.</p>\n<p>The server will remain closed until further notice here, as there's no point keeping it running without internet.</p>\n<p>Apologies for the inconvenience—I manage the server and its files, not the ISP.</p>\n<p>Until further notice.</p>"
+    },
+    {
+      "id": "2021-12-14-server-online-status-notificatio",
+      "date": "2021-12-14",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SERVER ONLINE - STATUS NOTIFICATION",
+      "excerpt": "The server is back! You might still experience a bit of lag or another disconnect—let me know in (Discord channel) if you do. We also added a status notificatio…",
+      "html": "<p>The server is back!</p>\n<p>You might still experience a bit of lag or another disconnect—let me know in (Discord channel) if you do.</p>\n<p>We also added a status notification on Discord showing whether the Minecraft server is online or offline. It has a slight delay, but it's a useful tool.</p>\n<p>Have a great day and have fun!</p>"
+    },
+    {
+      "id": "2021-12-14-mini-texture-pack",
+      "date": "2021-12-14",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "MINI TEXTURE PACK",
+      "excerpt": "A small resource pack (under 5MB) has been added to the server. It tweaks a few sounds, common block textures, and the XP bar. Let me know in --> (Discord chann…",
+      "html": "<p>A small resource pack (under 5MB) has been added to the server.</p>\n<p>It tweaks a few sounds, common block textures, and the XP bar.</p>\n<p>Let me know in <strong>--&gt;</strong> (Discord channel) if you like it and what changes you'd suggest.</p>"
+    },
+    {
+      "id": "2021-12-12-player-support",
+      "date": "2021-12-12",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "PLAYER SUPPORT",
+      "excerpt": "A support channel is now available to answer questions or help with whatever you need. You can still ask in in-game chat or regular Discord chat, but now there'…",
+      "html": "<p>A support channel is now available to answer questions or help with whatever you need.</p>\n<p>You can still ask in in-game chat or regular Discord chat, but now there's a dedicated channel for more serious issues: (Discord channel).</p>"
+    },
+    {
+      "id": "2021-12-10-server-under-maintenance",
+      "date": "2021-12-10",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SERVER UNDER MAINTENANCE",
+      "excerpt": "Fixing a few minor bugs on the server. It will be back soon.",
+      "html": "<p>Fixing a few minor bugs on the server.</p>\n<p>It will be back soon.</p>"
+    },
+    {
+      "id": "2021-12-10-maintenance-complete",
+      "date": "2021-12-10",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "MAINTENANCE COMPLETE",
+      "excerpt": "You can play now. Issues encountered: 1.18.1 just came out... Waiting on 1.18.1 updates. Waiting on Java/Bedrock compatibility updates. Bedrock players (non-pre…",
+      "html": "<p>You can play now.</p>\n<p><strong>Issues encountered:</strong></p>\n<ul>\n<li>1.18.1 just came out...</li>\n<li>Waiting on 1.18.1 updates.</li>\n<li>Waiting on Java/Bedrock compatibility updates.</li>\n</ul>\n<p>Bedrock players (non-premium) are advised not to update yet until the server is 100% updated.</p>\n<p>The server is back to restarting daily at 6 AM (GMT-5).</p>"
+    },
+    {
+      "id": "2021-12-10-update-to-1-18-1",
+      "date": "2021-12-10",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "UPDATE TO 1.18.1",
+      "excerpt": "From now on, older versions will no longer be supported on the Survival server. The video below explains the reason for this urgent security update. In short, w…",
+      "html": "<p>From now on, older versions will no longer be supported on the Survival server.</p>\n<p>The video below explains the reason for this urgent security update. In short, we will be playing on 1.18.1 while I update the server.</p>\n<div class=\"my-4 aspect-video w-full overflow-hidden rounded-lg border border-theme-1\"><iframe src=\"https://www.youtube.com/embed/7ubObTX0xM8\" class=\"w-full h-full\" frameborder=\"0\" allowfullscreen loading=\"lazy\"></iframe></div>"
+    },
+    {
+      "id": "2021-12-10-update-applied",
+      "date": "2021-12-10",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "UPDATE APPLIED",
+      "excerpt": "You can play now! Bedrock players on the latest 1.18.2, and Java players on 1.18 or 1.18.1 (the server itself is running 1.18.1). Temporary issues: Skins betwee…",
+      "html": "<p>You can play now!</p>\n<p>Bedrock players on the latest <strong>1.18.2</strong>, and Java players on <strong>1.18</strong> or <strong>1.18.1</strong> (the server itself is running <strong>1.18.1</strong>).</p>\n<p><strong>Temporary issues:</strong></p>\n<ul>\n<li>Skins between Java players.</li>\n</ul>"
+    },
+    {
+      "id": "2021-12-09-emergency-restart",
+      "date": "2021-12-09",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "EMERGENCY RESTART!!",
+      "excerpt": "For players currently online: the server is restarting to apply an urgent update. More info...",
+      "html": "<p>For players currently online: the server is restarting to apply an urgent update.</p>\n<p>More info...</p>\n<p><a href=\"https://discord.com/channels/289587909051416579/492517675680006144/918581596825718815\" target=\"_blank\" rel=\"noopener noreferrer\">https://discord.com/channels/289587909051416579/492517675680006144/918581596825718815</a></p>"
+    },
+    {
+      "id": "2021-12-09-server-updated",
+      "date": "2021-12-09",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SERVER UPDATED",
+      "excerpt": "The server has restarted to fix the internal issue affecting Survival. Enjoy the server!",
+      "html": "<p>The server has restarted to fix the internal issue affecting Survival.</p>\n<p>Enjoy the server!</p>"
+    },
+    {
+      "id": "2021-12-08-big-changes-working-to-improve-t",
+      "date": "2021-12-08",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "Big changes... working to improve the server...",
+      "excerpt": "IP Change The server now has a unified IP for both Java and Bedrock players. See (Discord channel). Skins plugin updated The skins plugin has been updated. Chec…",
+      "html": "<p><strong>IP Change</strong></p>\n<p>The server now has a unified <strong>IP</strong> for both Java and Bedrock players. See (Discord channel).</p>\n<p><strong>Skins plugin updated</strong></p>\n<p>The skins plugin has been updated. Check the tutorial in (Discord channel) if your skin isn't showing up.</p>\n<p><strong>Server restarts</strong></p>\n<p>The server will no longer restart daily—it will now restart on Mondays and Thursdays at <strong>6 AM (GMT-5)</strong>.</p>\n<p>World time reference:</p>\n<p><a href=\"https://www.freeformatter.com/cron-expression-generator-quartz.html\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.freeformatter.com/cron-expression-generator-quartz.html</a></p>"
+    },
+    {
+      "id": "2021-12-05-testing-new-ip",
+      "date": "2021-12-05",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "TESTING NEW IP",
+      "excerpt": "I'm testing a solution to use a single IP for both Java and Bedrock. Try it out and report any issues in (Discord channel). New IP: Java: btcsmp.uk.to:39002 Bed…",
+      "html": "<p>I'm testing a solution to use a single IP for both Java and Bedrock.</p>\n<p>Try it out and report any issues in (Discord channel).</p>\n<p><strong>New IP:</strong></p>\n<p><strong>Java:</strong> btcsmp.uk.to:39002</p>\n<p><strong>Bedrock IP:</strong> btcsmp.uk.to</p>\n<p><strong>Port:</strong> 39002</p>\n<p>Let me know if it lets you connect.</p>"
+    },
+    {
+      "id": "2021-12-04-server-ip",
+      "date": "2021-12-04",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SERVER IP",
+      "excerpt": "The IP has been updated so Bedrock players can join. Temporary issues: Skins aren't showing yet. Chunks not loading? Wait a few minutes and they will load norma…",
+      "html": "<p>The <strong>IP</strong> has been updated so Bedrock players can join.</p>\n<p><strong>Temporary issues:</strong></p>\n<ul>\n<li>Skins aren't showing yet.</li>\n<li>Chunks not loading? Wait a few minutes and they will load normally.</li>\n</ul>\n<p>Any issues <strong>--&gt;</strong> (Discord channel)</p>"
+    },
+    {
+      "id": "2021-12-04-support-system",
+      "date": "2021-12-04",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SUPPORT SYSTEM",
+      "excerpt": "A ticket system has been added in (Discord channel) so you can select your topic and ask any questions or request staff help.",
+      "html": "<p>A ticket system has been added in (Discord channel) so you can select your topic and ask any questions or request staff help.</p>"
+    },
+    {
+      "id": "2021-12-04-how-to-use-discord-channels",
+      "date": "2021-12-04",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "HOW TO USE DISCORD CHANNELS",
+      "excerpt": "All information about the channels and how to use them is in --> (Discord channel).",
+      "html": "<p>All information about the channels and how to use them is in <strong>--&gt;</strong> (Discord channel).</p>"
+    },
+    {
+      "id": "2021-12-04-skins-are-back",
+      "date": "2021-12-04",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SKINS ARE BACK",
+      "excerpt": "1.18 is a recent update and several plugins still need to be updated. Fixed: Premium skins. URL skins. Untested / pending: Bedrock skins. Skins between Java and…",
+      "html": "<p>1.18 is a recent update and several plugins still need to be updated.</p>\n<p><strong>Fixed:</strong></p>\n<ul>\n<li>Premium skins.</li>\n<li>URL skins.</li>\n</ul>\n<p><strong>Untested / pending:</strong></p>\n<ul>\n<li>Bedrock skins.</li>\n<li>Skins between Java and Bedrock players.</li>\n</ul>\n<p><strong>How do I set my skin on the server?</strong></p>\n<p>Check (Discord channel). Any questions <strong>--&gt;</strong> (Discord channel).</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2021-12-04_916785949353062440.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
+    {
+      "id": "2021-12-02-suspicious-surprise",
+      "date": "2021-12-02",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "SUSPICIOUS SURPRISE",
+      "excerpt": "Something cool about the server is that you can join on older versions like 1.16 or 1.17 and still see the new 1.18 world generation. Still, we recommend playin…",
+      "html": "<p>Something cool about the server is that you can join on older versions like <strong>1.16</strong> or <strong>1.17</strong> and still see the new <strong>1.18</strong> world generation.</p>\n<p>Still, we recommend playing on <strong>1.18</strong>.</p>\n<p><strong>Temporary issues:</strong></p>\n<ul>\n<li>Skins aren't showing.</li>\n<li>Username bug for Bedrock players—not recommended to join yet.</li>\n</ul>"
+    },
+    {
+      "id": "2021-12-01-update-1-18",
+      "date": "2021-12-01",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "UPDATE 1.18",
+      "excerpt": "The server has been updated and world generation has changed... a lot. Remember this is currently available for Java players only; Bedrock isn't confirmed yet.…",
+      "html": "<p>The server has been updated and world generation has changed... <strong>a lot</strong>.</p>\n<p>Remember this is currently available for Java players only; Bedrock isn't confirmed yet.</p>\n<p><strong>Temporary issue:</strong> Skins aren't showing.</p>"
+    },
+    {
+      "id": "2021-12-01-mining-in-minecraft-1-18",
+      "date": "2021-12-01",
+      "year": "2021",
+      "month": "2021-12",
+      "title": "MINING IN MINECRAFT 1.18+",
+      "excerpt": "This video can be very helpful if you're on the server and aren't finding as many diamonds at the classic y=13 level:",
+      "html": "<p>This video can be very helpful if you're on the server and aren't finding as many diamonds at the classic <strong>y=13</strong> level:</p>\n<div class=\"my-4 aspect-video w-full overflow-hidden rounded-lg border border-theme-1\"><iframe src=\"https://www.youtube.com/embed/xvkKEYam2pQ\" class=\"w-full h-full\" frameborder=\"0\" allowfullscreen loading=\"lazy\"></iframe></div>"
+    },
+    {
+      "id": "2021-11-30-new-update-1-18-caves-cliffs-par",
+      "date": "2021-11-30",
+      "year": "2021",
+      "month": "2021-11",
+      "title": "NEW UPDATE: 1.18 - CAVES & CLIFFS PART II",
+      "excerpt": "This update brings huge changes to the world we know—mountains, caves, ores, and world optimization. We expect the server updates to be ready in less than a wee…",
+      "html": "<p>This update brings huge changes to the world we know—mountains, caves, ores, and world optimization.</p>\n<p>We expect the server updates to be ready in less than a week since there are several details to update.</p>"
+    }
+  ]
+}
