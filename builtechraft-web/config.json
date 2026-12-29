@@ -9,7 +9,10 @@
   "MapaCreativo": "https://btccreativemap.tarquitet.com",
   "JavaMin": "26.3",
   "JavaMax": "26.4.1",
-  "BedrockVer": "26.40 hasta la 26.71",
+  "BedrockVer": "Bedrock soporta 26.4.1",
   "WikiURL": "null",
-  "DonacionURL": "https://ko-fi.com/tarquitet"
+  "DonacionURL": "https://ko-fi.com/tarquitet",
+  "TotalMods": "",
+  "BedrockOn": "",
+  "ViaverOn": ""
 }
