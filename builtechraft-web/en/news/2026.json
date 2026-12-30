@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T22:55:33.785Z",
+  "updatedAt": "2026-12-30T00:54:18.465Z",
   "year": "2026",
   "items": [
+    {
+      "id": "2026-12-29-update-26-4-1-server-streamlinin",
+      "date": "2026-12-29",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "Update 26.4.1, server streamlining, and build returns",
+      "excerpt": "Honestly, I'm burned out. Running Builtechraft entirely on my own, along with more important personal and work responsibilities that need my focus soon, has led…",
+      "html": "<p>Honestly, I'm burned out. Running Builtechraft entirely on my own, along with more important personal and work responsibilities that need my focus soon, has led me to restructure the server. I don't want to kill the project, but I need to make it manageable for myself and stop carrying everything alone. The server is moving to version 26.4.1 with a much lighter, closer-to-vanilla setup.</p>\n<ul>\n<li>Updated to version 26.4.1 with a leaner, easier-to-maintain core setup.</li>\n<li>Removal of the creative world to streamline management and reduce administrative overhead.</li>\n<li>Returning builds: I will gradually return builds that don't belong to me to their respective players. In the original creative world, every build not owned by Tarquitet will be marked with a red frame and a sign or book explaining who it belongs to (or whatever is remembered). Each build will then be exported as a .litematica file and uploaded to a Google Drive folder once ready, so owners can do whatever they want with their files.</li>\n<li>Server status decoupled from Discord: official updates, changes, and status will now be checked directly on the website.</li>\n<li>Removal of 16 mods and datapacks: Bookshelf Inspector, Carpet Discarpet, FAWE-BIM, FerriteCore, Floodgate, Geyser, Krypton, Mobs Drop Heads, No Chat Reports, Percy's Display Kit, Percy's Locator Kit, ScalableLux, Servux, Skin Restorer, Skull [Portable], and Syncmatica.</li>\n<li>Final list of 15 active add-ons: Alternative Authentication, Armor Statues Datapack, Armor Statues Extra Datapack, Carpet, Custom Trades, Durability Ping, Fabric API, Fabric Language Kotlin, Keep Inventory Orbs, Ledger, Lithium, LodestoneTP, Percy's Annotation Kit, Percy's Sewing Kit, and TAERRA.</li>\n</ul>"
+    },
+    {
+      "id": "2026-12-24-merry-christmas-better-late-than",
+      "date": "2026-12-24",
+      "year": "2026",
+      "month": "2026-12",
+      "title": "Merry Christmas (better late than never)!",
+      "excerpt": "I know I'm late with this message, but better late than never. Wishing a Merry Christmas to everyone who has been part of Builtechraft—hope you had a wonderful…",
+      "html": "<p>I know I'm late with this message, but better late than never. Wishing a Merry Christmas to everyone who has been part of Builtechraft—hope you had a wonderful night, some well-deserved rest, and a great end to the year.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-12-24_1798592039880_1.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+    },
     {
       "id": "2026-12-22-yearly-news-archive-unified-sync",
       "date": "2026-12-22",
@@ -216,7 +234,7 @@
       "month": "2026-06",
       "title": "Server Announcement",
       "excerpt": "Extra: Enjoy the World Cup. I'm not really into football, but hope you all enjoy it!",
-      "html": "<p>Extra: Enjoy the World Cup. I'm not really into football, but hope you all enjoy it!</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-06-11_1514703971888009247.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+      "html": "<p>Extra: Enjoy the World Cup. I'm not really into football, but hope you all enjoy it!</p>"
     },
     {
       "id": "2026-06-10-minor-internal-server-changes-ha",
@@ -252,7 +270,7 @@
       "month": "2026-06",
       "title": "Server Announcement",
       "excerpt": "Adjusted so the time displays in each user's local timezone.",
-      "html": "<p>Adjusted so the time displays in each user's local timezone.</p>\n<img src=\"https://cdn.jsdelivr.net/gh/Tarquitet/JSON-ServersData@main/builtechraft-web/news-images/2026-06-04_1512296268536483960.png\" alt=\"\" loading=\"lazy\" class=\"rounded-lg my-4 max-w-full\" />"
+      "html": "<p>Adjusted so the time displays in each user's local timezone.</p>"
     },
     {
       "id": "2026-05-27-not-so-new-news",
