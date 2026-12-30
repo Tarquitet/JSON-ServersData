@@ -1,18 +1,18 @@
 {
   "JavaSmp": "btcsmp.tarquitet.com",
-  "JavaCreative": "btccreative.tarquitet.com",
-  "BedrockSmp": "btcbed.tarquitet.com",
+  "JavaCreative": "null",
+  "BedrockSmp": "null",
   "BedrockCreative": "null",
-  "BedrockPort": "25616",
+  "BedrockPort": "null",
   "DiscordURL": "https://discord.gg/4KzRH5DPzx",
-  "MapaSurvival": "https://btcsmpmap.tarquitet.com",
-  "MapaCreativo": "https://btccreativemap.tarquitet.com",
-  "JavaMin": "26.3",
+  "MapaSurvival": "https://btcmap.tarquitet.com",
+  "MapaCreativo": "null",
+  "JavaMin": "26.4.1",
   "JavaMax": "26.4.1",
-  "BedrockVer": "Bedrock soporta 26.4.1",
+  "BedrockVer": "26.40 hasta la 26.71",
   "WikiURL": "null",
   "DonacionURL": "https://ko-fi.com/tarquitet",
-  "TotalMods": "",
-  "BedrockOn": "",
-  "ViaverOn": ""
+  "TotalMods": "15",
+  "BedrockOn": "false",
+  "ViaverOn": "false"
 }
